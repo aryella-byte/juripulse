@@ -5,22 +5,68 @@
       "titleCN": "In-house lawyers return to BigLaw as firms search for senior talent",
       "url": "https://www.abajournal.com/news/article/in-house-lawyers-returning-to-big-law/",
       "date": "2026-11-25",
-      "addedAt": "2026-11-28T08:14:11.371Z",
-      "summaryCN": "美国大型律所正加大从企业法务部门招聘资深律师的力度，以拓展客户关系并弥补高级人才缺口。报道显示，越来越多具有in-house经验的律师回流BigLaw，担任合伙人或高级顾问角色。这一趋势反映律所对具备商业理解与客户视角人才的需求上升，也折射出企业法务与外部律所之间人才流动的新格局。",
+      "addedAt": "2026-11-29T07:48:11.789Z",
+      "summaryCN": "随着大型律所寻求深化客户关系并拓展业务，越来越多具有公司法务部门经验的律师正被重新招募回BigLaw担任高级职位。这一趋势反映出律所对兼具内部合规视角与外部执业能力的资深人才的需求上升，也意味着公司法务与外部律所之间的人才流动正在加强。报道未涉及具体监管变化或法院判决，但揭示了法律服务市场中人才配置与客户关系管理策略的结构性调整。",
       "summaryEN": "",
-      "whyMattersCN": "该趋势涉及律师职业流动与律所人才竞争规则，可能影响利益冲突审查、客户保密义务及律所治理结构。具有in-house背景的律师回流，需关注其对企业前雇主的忠诚义务与保密责任，以及律所在承接相关客户时的冲突筛查机制。对中国律所而言，企业法务与外部律师的双向流动同样涉及执业规范与客户信息保护，值得比较法借鉴。",
+      "whyMattersCN": "该趋势对中国法律市场具有比较法启发：企业法务与外部律所之间的人才双向流动，有助于提升律所对公司合规需求的理解，也可能影响利益冲突审查、客户保密与职业伦理边界。对中国律所而言，吸纳具有企业法务经验的高级人才，可增强在合规、数据治理与跨境监管等领域的服务能力，但需注意《律师法》及律师执业规范中关于兼职、保密义务和利益冲突的约束。该新闻虽无直接制度增量，但涉及法律服务组织形态与职业流动的规范议题。",
       "whyMattersEN": "",
       "tags": [
         {
-          "name": "律师职业流动",
+          "name": "法律服务市场",
           "class": "constitutional"
         },
         {
-          "name": "律所人才竞争",
+          "name": "公司法务",
           "class": "constitutional"
         }
       ],
       "quality_score": 6,
+      "source": "ABA Journal"
+    },
+    {
+      "title": "The World Must Act to Deliver on the “World Court’s” Rohingya Ruling",
+      "titleCN": "The World Must Act to Deliver on the “World Court’s” Rohingya Ruling",
+      "url": "https://www.justsecurity.org/165872/icj-rohingya-ruling-world-must-act/?utm_source=rss&utm_medium=rss&utm_campaign=icj-rohingya-ruling-world-must-act",
+      "date": "2026-11-25",
+      "addedAt": "2026-11-29T07:48:11.789Z",
+      "summaryCN": "一名曾出席庭审的罗兴亚难民呼吁国际社会采取协调行动，执行国际法院（ICJ）就缅甸对罗兴亚人实施种族灭绝作出责任的裁决。文章聚焦ICJ判决的执行困境，指出该裁决虽确认缅甸的国家责任，但缺乏强制执行力，需依赖联合国安理会及缔约国配合。作者主张通过外交施压、经济制裁和普遍管辖权诉讼等途径推动落实，并强调国际社会不作为将削弱国际法院的权威与国际法体系的可信度。",
+      "summaryEN": "",
+      "whyMattersCN": "该文触及国际法执行机制的核心难题：ICJ判决仅具宣告性，执行依赖安理会政治意愿与缔约国合作。文章梳理了从ICJ诉讼到普遍管辖权国内刑事追诉的多元执行路径，对理解国际法院判决的效力边界、国家责任追究机制及国际刑事司法协作具有参考价值。对中国而言，涉及安理会制裁决策立场、普遍管辖权与主权豁免的张力，以及中国在国际法院相关案件中的程序参与策略，可为国际法实践与比较研究提供分析素材。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "国际法院",
+          "class": "international"
+        },
+        {
+          "name": "罗兴亚种族灭绝",
+          "class": "international"
+        }
+      ],
+      "quality_score": 8,
+      "source": "Just Security"
+    },
+    {
+      "title": "Senators renew bill to increase number of federal judges",
+      "titleCN": "Senators renew bill to increase number of federal judges",
+      "url": "https://www.abajournal.com/news/article/senators-renewing-bill-to-increase-number-of-federal-judges/",
+      "date": "2026-11-23",
+      "addedAt": "2026-11-29T07:48:11.789Z",
+      "summaryCN": "美国两党参议员团体于周五重新提出一项法案，拟在联邦法院系统增设71个法官职位，以缓解联邦法院案件积压与负担过重问题。该法案延续了此前类似立法努力，旨在通过增加司法人力供给应对长期存在的案件量增长与法官编制停滞之间的矛盾。最新进展为法案重新引入，尚待国会审议。",
+      "summaryEN": "",
+      "whyMattersCN": "该法案直接触及联邦司法系统的编制与资源配置规则，属于司法制度结构性改革议题。增设法官席位涉及法院管辖权分配、案件审理效率及司法独立保障等制度安排，并可能影响联邦法院的判例产出节奏与巡回区划分。对中国法而言，可比较司法员额制改革中案件负荷测算与编制动态调整机制，为司法资源配置的法定化与科学化提供参考。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "联邦司法",
+          "class": "constitutional"
+        },
+        {
+          "name": "法官编制",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
       "source": "ABA Journal"
     },
     {
@@ -7247,6 +7293,52 @@
   ],
   "research": [
     {
+      "title": "The good, the bad, the ugly: A qualitative exploration of life‐course posttraumatic growth for individuals formerly sentenced to juvenile life without parole",
+      "titleCN": "The good, the bad, the ugly: A qualitative exploration of life‐course posttraumatic growth for individuals formerly sentenced to juvenile life without parole",
+      "url": "https://doi.org/10.1111/1745-9125.70051",
+      "date": "2026-11-06",
+      "addedAt": "2026-11-29T07:48:22.888Z",
+      "summaryCN": "本文基于30名曾被判处未成年终身不得假释（JLWOP）后获释者的生命史访谈，考察其在长期监禁累积创伤中实现个人成长的历程。研究发现，参与者的发展路径与创伤后成长框架相契合，即在缺乏制度性支持的情况下，监禁仍重塑了其身份、价值观与人生目标。研究挑战了将JLWOP单纯视为惩罚的立场，揭示其 developmental 后果与改造可能，为重新审视未成年终身刑的正当性提供了实证依据。",
+      "summaryEN": "",
+      "whyMattersCN": "该研究直接触及未成年终身不得假释制度的正当性根基。美国最高法院在Miller v. Alabama（2012）与Montgomery v. Louisiana（2016）中已限制JLWOP适用，但多数州仍保留该刑。本文以生命史方法揭示，即便在缺乏制度支持时，个体仍可经历创伤后成长，这为量刑中‘不可改造’推定提供了反证，并支持追溯性救济与假释审查。对中国而言，虽无JLWOP，但未成年人无期徒刑的适用与减刑假释条件同样需要发展心理学与实证研究支撑，本文的方法论与成长视角具有比较法启发。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "未成年终身刑",
+          "class": "criminal"
+        },
+        {
+          "name": "创伤后成长",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Criminology"
+    },
+    {
+      "title": "Optimizing patrol time in crime hot spots: Replicating the “Koper Curve”",
+      "titleCN": "Optimizing patrol time in crime hot spots: Replicating the “Koper Curve”",
+      "url": "https://doi.org/10.1111/1745-9133.70039",
+      "date": "2026-09-11",
+      "addedAt": "2026-11-29T07:48:22.888Z",
+      "summaryCN": "该论文复现并拓展了30年前Koper基于明尼阿波利斯预防性巡逻实验提出的“Koper曲线”发现，即警察在犯罪热点停留11至15分钟时威慑犯罪与 disorder 的效果最佳。研究利用新场景的实地数据，检验该时间阈值的初始威慑与残余威慑模式，旨在验证该策略在不同警务环境中的可复制性。论文为热点警务的巡逻时长优化提供了实证依据，并讨论了复现研究对警务实践与犯罪学理论的意义。",
+      "summaryEN": "",
+      "whyMattersCN": "该研究直接回应了热点警务中巡逻时长这一可操作制度参数，其复现设计对警务策略的循证化具有方法论示范意义。若Koper曲线在不同辖区可复制，则可为警力调度、巡逻路线设计与绩效评估提供明确的时间标准，避免过度巡逻或威慑不足。对中国而言，街面巡防与重点地区整治同样面临警力配置效率问题，该研究的复现框架与残余威慑概念可启发本土实验评估，推动警务决策从经验判断转向可检验的时间规则。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "热点警务",
+          "class": "criminal"
+        },
+        {
+          "name": "复现研究",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Criminology & Public Policy"
+    },
+    {
       "title": "Eviction Reduction Policies: Do More Courts Reduce Defaults in LA County?",
       "titleCN": "Eviction Reduction Policies: Do More Courts Reduce Defaults in LA County?",
       "url": "https://doi.org/10.1111/jels.70042",
@@ -11435,11 +11527,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-11-28T08:14:38.915Z",
+    "updatedAt": "2026-11-29T07:48:42.662Z",
     "generator": "ai",
-    "checkedAt": "2026-11-28T08:14:38.915Z"
+    "checkedAt": "2026-11-29T07:48:42.662Z"
   },
   "digests": [
+    {
+      "date": "2026-11-29",
+      "generatedAt": "2026-11-29T07:48:42.654Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "研究复现Koper曲线，检验警察在犯罪热点停留11至15分钟是否产生最佳威慑效果，并考察初始威慑与残余威慑模式在不同警务环境中的可复制性。该发现为巡逻时长这一可操作参数提供实证依据，涉及警力调度与绩效评估规则的设计。",
+          "refs": [
+            "https://doi.org/10.1111/1745-9133.70039"
+          ],
+          "relevance": "属法律实证研究方法与警务策略评估，可提供复现设计与残余威慑测量的材料。"
+        },
+        {
+          "text": "论文基于30名曾被判未成年终身不得假释后获释者的生命史访谈，发现其在长期监禁创伤中仍出现身份与价值观的重塑，与创伤后成长框架相符。这为量刑中不可改造推定提供反证，并支持假释审查与追溯性救济的讨论。",
+          "refs": [
+            "https://doi.org/10.1111/1745-9125.70051"
+          ],
+          "relevance": "涉及未成年终身刑的量刑正当性与监狱矫正效果，可提供成长视角的实证材料。"
+        },
+        {
+          "text": "美国两党参议员重新提出法案，拟增设71个联邦法官职位，以缓解案件积压与法官编制停滞之间的矛盾。增设席位涉及管辖权分配、审理效率与司法独立保障等制度安排，也可能影响判例产出节奏与巡回区划分。",
+          "refs": [
+            "https://www.abajournal.com/news/article/senators-renewing-bill-to-increase-number-of-federal-judges/"
+          ],
+          "relevance": "涉及法官编制与案件负荷配置，可提供司法资源配置规则的材料。"
+        },
+        {
+          "text": "罗兴亚难民呼吁国际社会执行国际法院关于缅甸种族灭绝责任的裁决。文章指出该裁决仅具宣告性，执行依赖安理会政治意愿与缔约国配合，并梳理外交施压、经济制裁与普遍管辖权追诉等路径，涉及主权豁免与普遍管辖的张力。",
+          "refs": [
+            "https://www.justsecurity.org/165872/icj-rohingya-ruling-world-must-act/?utm_source=rss&utm_medium=rss&utm_campaign=icj-rohingya-ruling-world-must-act"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "报道显示，具有公司法务经验的律师正被重新招募回大型律所担任高级职位，反映律所对兼具内部合规视角与外部执业能力人才的需求上升。该趋势涉及人才双向流动中的利益冲突审查、客户保密与职业伦理边界问题。",
+          "refs": [
+            "https://www.abajournal.com/news/article/in-house-lawyers-returning-to-big-law/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.justsecurity.org/165872/icj-rohingya-ruling-world-must-act/?utm_source=rss&utm_medium=rss&utm_campaign=icj-rohingya-ruling-world-must-act",
+        "https://doi.org/10.1111/1745-9133.70039",
+        "https://www.abajournal.com/news/article/senators-renewing-bill-to-increase-number-of-federal-judges/",
+        "https://doi.org/10.1111/1745-9125.70051",
+        "https://www.abajournal.com/news/article/in-house-lawyers-returning-to-big-law/"
+      ]
+    },
     {
       "date": "2026-11-28",
       "generatedAt": "2026-11-28T08:14:38.910Z",
