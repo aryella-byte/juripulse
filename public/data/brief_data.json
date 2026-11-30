@@ -1,14 +1,37 @@
 {
   "news": [
     {
+      "title": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike",
+      "titleCN": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike",
+      "url": "https://www.justsecurity.org/166124/russia-warship-libya-neutral-port-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=russia-warship-libya-neutral-port-ukraine",
+      "date": "2026-11-29",
+      "addedAt": "2026-11-30T08:49:04.616Z",
+      "summaryCN": "文章分析乌克兰在利比亚班加西港袭击俄罗斯军舰水星号事件，该港属利比亚内水，利比亚为中立国。核心问题是该攻击是否违反中立国领土不可侵犯及中立水域内敌对行动限制。作者结论认为，攻击发生在中立国港口，构成对中立法的违反，与在利比亚内水或领海任何地点发动攻击性质相同。文章还讨论了自卫权与中立义务的紧张关系，以及军舰作为攻击目标的法律地位。",
+      "summaryEN": "",
+      "whyMattersCN": "该文对国际法中的中立制度作出重要澄清：中立国港口和内水不得成为交战方攻击目标，即使目标为军舰。这涉及《海牙公约》中立规则和《联合国宪章》自卫权解释，对理解当代混合战争中第三国领土被卷入的合法性边界具有判例参考价值。对中国而言，在台海或南海潜在冲突中，周边中立国港口地位及我方行动合法性论证可借鉴该分析框架，提示需严格区分中立水域与敌对行动区域，避免扩大解释自卫权而引发国际责任。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "国际法",
+          "class": "international"
+        },
+        {
+          "name": "中立制度",
+          "class": "international"
+        }
+      ],
+      "quality_score": 8,
+      "source": "Just Security"
+    },
+    {
       "title": "In-house lawyers return to BigLaw as firms search for senior talent",
       "titleCN": "In-house lawyers return to BigLaw as firms search for senior talent",
       "url": "https://www.abajournal.com/news/article/in-house-lawyers-returning-to-big-law/",
       "date": "2026-11-25",
-      "addedAt": "2026-11-29T07:48:11.789Z",
-      "summaryCN": "随着大型律所寻求深化客户关系并拓展业务，越来越多具有公司法务部门经验的律师正被重新招募回BigLaw担任高级职位。这一趋势反映出律所对兼具内部合规视角与外部执业能力的资深人才的需求上升，也意味着公司法务与外部律所之间的人才流动正在加强。报道未涉及具体监管变化或法院判决，但揭示了法律服务市场中人才配置与客户关系管理策略的结构性调整。",
+      "addedAt": "2026-11-30T08:49:04.616Z",
+      "summaryCN": "美国大型律所正加大从企业法务部门招聘资深律师的力度，以拓展客户关系并补充高级人才。报道指出，越来越多具有in-house经验的法律人回流BigLaw，反映出律所对具备客户视角和行业理解能力人才的需求上升，也折射出企业法务与外部律所之间人才流动的新趋势。",
       "summaryEN": "",
-      "whyMattersCN": "该趋势对中国法律市场具有比较法启发：企业法务与外部律所之间的人才双向流动，有助于提升律所对公司合规需求的理解，也可能影响利益冲突审查、客户保密与职业伦理边界。对中国律所而言，吸纳具有企业法务经验的高级人才，可增强在合规、数据治理与跨境监管等领域的服务能力，但需注意《律师法》及律师执业规范中关于兼职、保密义务和利益冲突的约束。该新闻虽无直接制度增量，但涉及法律服务组织形态与职业流动的规范议题。",
+      "whyMattersCN": "该趋势涉及律所人才竞争、客户关系管理及法律服务市场结构变化，对中国律所人才战略与公司法务职业路径具有比较法启发。虽非直接监管或判例，但反映法律服务供给端对合规与客户导向能力的制度性调整，值得关注律所治理与法务职业流动规则。",
       "whyMattersEN": "",
       "tags": [
         {
@@ -16,12 +39,35 @@
           "class": "constitutional"
         },
         {
-          "name": "公司法务",
+          "name": "人才流动",
           "class": "constitutional"
         }
       ],
       "quality_score": 6,
       "source": "ABA Journal"
+    },
+    {
+      "title": "What do these Supreme Court plaintiffs have in common?",
+      "titleCN": "What do these Supreme Court plaintiffs have in common?",
+      "url": "https://www.scotusblog.com/2026/11/what-do-these-supreme-court-plaintiffs-have-in-common/",
+      "date": "2026-11-24",
+      "addedAt": "2026-11-30T08:49:04.616Z",
+      "summaryCN": "SCOTUSblog 的 Closer Look 专栏聚焦最高法院诉讼中具名原告的处境。文章以 Little v. Hecox 案为切入点，该案涉及各州能否禁止跨性别女性参加女子体育比赛。原告 Hecox 请求最高法院驳回案件，理由之一是诉讼带来的负面公众审视。大法官 Sotomayor 在庭上询问爱达荷州总检察长，案件以个人命名是否使其恶名永存，并提及 Brown 等著名案件具名原告因诉讼而受到关注。文章由此探讨具名原告在宪政诉讼中承受的公众压力及其对司法制度的影响。",
+      "summaryEN": "",
+      "whyMattersCN": "该报道触及美国宪政诉讼中具名原告制度的具体运作。Little v. Hecox 涉及平等保护与跨性别运动员参赛的州法争议，而原告因诉讼遭受负面公众审视并请求撤案，凸显具名诉讼对个人造成的声誉与心理负担。这关系到法院是否应允许匿名诉讼、原告保护机制以及公益诉讼的可持续性。对中国法而言，公益诉讼与宪政性争议中当事人权益保护、诉讼参加人隐私与舆论压力的平衡具有比较法启发，也提示研究司法制度时需关注诉讼参与人的实际处境，而非仅聚焦规则本身。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "美国最高法院",
+          "class": "constitutional"
+        },
+        {
+          "name": "跨性别运动员",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "SCOTUSblog"
     },
     {
       "title": "The World Must Act to Deliver on the “World Court’s” Rohingya Ruling",
@@ -7293,6 +7339,52 @@
   ],
   "research": [
     {
+      "title": "From Power to Rights in Public Law",
+      "titleCN": "From Power to Rights in Public Law",
+      "url": "https://nyulawreview.org/issues/volume-101-number-5/from-power-to-rights-in-public-law/",
+      "date": "2026-11-30",
+      "addedAt": "2026-11-30T08:49:20.825Z",
+      "summaryCN": "本文揭示美国公法思想史中一个被忽视的关键转折：十九世纪末，公法从关于管辖权的规则体系转向以个人权利为核心的法律体。法院在多个领域否弃了当时主导的司法审查理论，该理论将审查限于权力边界而非权利保护。文章通过思想史梳理，论证这一转变如何重塑公法教义与司法审查的正当性基础，并揭示权力话语与权利话语之间的深层张力。",
+      "summaryEN": "",
+      "whyMattersCN": "该文对理解美国司法审查的正当性基础演变具有重要教义史价值，尤其涉及洛克纳时代前后法院对警察权与个人权利的重新界定。其思想史方法可为比较法研究提供参照，启发中国法学者反思公法体系中权力配置与权利保障的关系。对宪法学教学而言，该文挑战了将司法审查视为静态权力监督的传统叙事，强调权利话语兴起的历史偶然性与制度后果，有助于深化对公法范式转型的认识。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "公法思想史",
+          "class": "constitutional"
+        },
+        {
+          "name": "司法审查",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "NYU Law Review"
+    },
+    {
+      "title": "Safeguarding Aggregation: Direct Filing and the Remand Requirement",
+      "titleCN": "Safeguarding Aggregation: Direct Filing and the Remand Requirement",
+      "url": "https://nyulawreview.org/issues/volume-101-number-5/safeguarding-aggregation-direct-filing-and-the-remand-requirement/",
+      "date": "2026-11-30",
+      "addedAt": "2026-11-30T08:49:20.825Z",
+      "summaryCN": "本文聚焦美国联邦多区诉讼（MDL）中的直接立案实践与发回重审要求之间的张力。MDL的效率导向促使受让法官创新程序，允许当事人在受让法院直接立案，但这一做法可能规避了法定发回重审机制。论文系统考察直接立案的兴起、其与《美国法典》第28编第1407条发回重审条款的冲突，以及其对当事人程序权利和司法管理的影响，主张在保障聚合诉讼效率的同时应维护发回重审的制度约束。",
+      "summaryEN": "",
+      "whyMattersCN": "MDL已成为美国联邦民事司法的核心装置，直接立案与发回重审之争触及受让法官程序创新权的边界、第1407条法定文本的约束力以及当事人选择法院的程序利益。该研究为评估MDL程序改革的合法性提供了教义学框架，对理解大规模侵权与产品责任聚合诉讼中的司法治理有直接价值。对中国而言，代表人诉讼与示范诉讼的程序聚合设计可借鉴其效率与程序保障平衡的思路，尤其关涉集中管辖与当事人程序选择权的制度安排。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "多区诉讼",
+          "class": ""
+        },
+        {
+          "name": "直接立案",
+          "class": ""
+        }
+      ],
+      "quality_score": 8,
+      "journal": "NYU Law Review"
+    },
+    {
       "title": "The good, the bad, the ugly: A qualitative exploration of life‐course posttraumatic growth for individuals formerly sentenced to juvenile life without parole",
       "titleCN": "The good, the bad, the ugly: A qualitative exploration of life‐course posttraumatic growth for individuals formerly sentenced to juvenile life without parole",
       "url": "https://doi.org/10.1111/1745-9125.70051",
@@ -11527,11 +11619,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-11-29T07:48:42.662Z",
+    "updatedAt": "2026-11-30T08:49:41.196Z",
     "generator": "ai",
-    "checkedAt": "2026-11-29T07:48:42.662Z"
+    "checkedAt": "2026-11-30T08:49:41.196Z"
   },
   "digests": [
+    {
+      "date": "2026-11-30",
+      "generatedAt": "2026-11-30T08:49:41.188Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "SCOTUSblog 报道 Little v. Hecox 案中具名原告因诉讼承受负面公众审视而请求最高法院驳回案件，Sotomayor 在庭上询问以个人命名案件是否使其恶名永存。该案涉及各州禁止跨性别女性参加女子体育比赛的平等保护争议，报道由此提出法院是否应允许匿名诉讼、如何保护原告以及公益诉讼可持续性的问题。",
+          "refs": [
+            "https://www.scotusblog.com/2026/11/what-do-these-supreme-court-plaintiffs-have-in-common/"
+          ],
+          "relevance": "涉及公众对司法与诉讼参与人处境的感知，可用于讨论具名诉讼对个人的舆论压力。"
+        },
+        {
+          "text": "NYU Law Review 一文梳理美国公法思想史，指出十九世纪末公法从管辖权规则体系转向以个人权利为核心，法院在多个领域否弃了将司法审查限于权力边界的理论。文章论证这一转变如何重塑公法教义与司法审查的正当性基础，并揭示权力话语与权利话语之间的张力。",
+          "refs": [
+            "https://nyulawreview.org/issues/volume-101-number-5/from-power-to-rights-in-public-law/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "NYU Law Review 另一文考察美国联邦多区诉讼中直接立案实践与《美国法典》第28编第1407条发回重审要求的冲突，分析受让法官程序创新对当事人程序权利和司法管理的影响，主张在保障聚合诉讼效率的同时维护发回重审的制度约束。",
+          "refs": [
+            "https://nyulawreview.org/issues/volume-101-number-5/safeguarding-aggregation-direct-filing-and-the-remand-requirement/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Just Security 分析乌克兰在利比亚班加西港袭击俄罗斯军舰水星号事件，该港属中立国内水。作者认为攻击发生在中立国港口，违反中立国领土不可侵犯及中立水域内敌对行动限制，与在领海内发动攻击性质相同，并讨论自卫权与中立义务的紧张关系及军舰作为攻击目标的法律地位。",
+          "refs": [
+            "https://www.justsecurity.org/166124/russia-warship-libya-neutral-port-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=russia-warship-libya-neutral-port-ukraine"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "ABA Journal 报道美国大型律所加大从企业法务部门招聘资深律师的力度，越来越多具 in-house 经验的法律人回流 BigLaw，反映律所对具备客户视角和行业理解能力人才的需求上升，以及企业法务与外部律所之间人才流动的新趋势。",
+          "refs": [
+            "https://www.abajournal.com/news/article/in-house-lawyers-returning-to-big-law/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.justsecurity.org/166124/russia-warship-libya-neutral-port-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=russia-warship-libya-neutral-port-ukraine",
+        "https://nyulawreview.org/issues/volume-101-number-5/from-power-to-rights-in-public-law/",
+        "https://nyulawreview.org/issues/volume-101-number-5/safeguarding-aggregation-direct-filing-and-the-remand-requirement/",
+        "https://www.scotusblog.com/2026/11/what-do-these-supreme-court-plaintiffs-have-in-common/",
+        "https://www.abajournal.com/news/article/in-house-lawyers-returning-to-big-law/"
+      ]
+    },
     {
       "date": "2026-11-29",
       "generatedAt": "2026-11-29T07:48:42.654Z",
