@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "How ICE Seized Thousands of People in Minnesota, Then Many Vanished From the U.S.",
+      "titleCN": "How ICE Seized Thousands of People in Minnesota, Then Many Vanished From the U.S.",
+      "url": "https://www.themarshallproject.org/2026/12/01/mn-ice-metro-surge-disappeared",
+      "date": "2026-12-01",
+      "addedAt": "2026-12-01T16:22:56.667Z",
+      "summaryCN": "联邦探员在明尼苏达州开展“地铁潮涌行动”，逮捕约3700人。记录显示许多人被转移至外州拘留设施，随后从美国境内“消失”，家属与律师难以追踪其下落。报道基于移民拘留数据与法庭文件，揭示大规模执法行动中程序透明与人身保护令救济的缺失，以及拘留地点转移对律师会见和司法审查的实际阻碍。",
+      "summaryEN": "",
+      "whyMattersCN": "该报道触及美国移民执法中的正当程序与人身保护令核心问题：大规模逮捕后秘密转移被拘留者，可能规避属地联邦法院的人身保护令管辖，削弱律师会见权与司法审查实效。对比较法研究而言，它提供了行政拘留中“地点不透明”如何实质剥夺程序权利的样本，启发中国法关注拘留场所告知、律师会见与检察监督的制度衔接。同时涉及联邦执法与地方司法协作的宪政张力。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "移民拘留",
+          "class": "constitutional"
+        },
+        {
+          "name": "人身保护令",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "The Marshall Project"
+    },
+    {
+      "title": "Guantanamo Dispatches: Veterans of the Guantanamo Bar Converge on Kansas City Court in Nidal Hasan Habeas Challenge",
+      "titleCN": "Guantanamo Dispatches: Veterans of the Guantanamo Bar Converge on Kansas City Court in Nidal Hasan Habeas Challenge",
+      "url": "https://www.justsecurity.org/166286/guantanamo-dispatches-nidal-hasan-habeas-challenge/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches-nidal-hasan-habeas-challenge",
+      "date": "2026-11-30",
+      "addedAt": "2026-12-01T16:22:56.667Z",
+      "summaryCN": "关塔那摩湾军事委员会诉讼的三名资深律师近日齐聚堪萨斯城联邦法院，参与尼达尔·哈桑人身保护令挑战案的听证。哈桑因2009年胡德堡枪击案被军事法庭判处死刑，现通过联邦人身保护令程序质疑其定罪与量刑的合法性。本案的核心法律问题涉及联邦法院对军事委员会判决的审查范围、死刑案件中有效辩护权的保障，以及战时军事司法与联邦宪法正当程序条款的衔接。听证的推进标志着该案进入联邦司法审查的实质阶段。",
+      "summaryEN": "",
+      "whyMattersCN": "本案将关塔那摩军事委员会诉讼中积累的辩护经验引入联邦人身保护令审查，直接检验联邦法院对军事法庭死刑判决的审查标准与救济边界。其裁判可能厘清军事司法与联邦宪法正当程序、有效辩护权之间的适用关系，对战时 prisoner 的司法救济路径产生先例效应。对中国法而言，本案涉及军事司法与普通司法管辖的衔接、死刑案件辩护质量保障及国际人道法在国内法院的适用，为比较法研究提供素材。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "人身保护令",
+          "class": "criminal"
+        },
+        {
+          "name": "军事委员会",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "source": "Just Security"
+    },
+    {
+      "title": "Federal judge says no to lawyers using chatbots in courtroom",
+      "titleCN": "Federal judge says no to lawyers using chatbots in courtroom",
+      "url": "https://www.abajournal.com/news/article/federal-judge-says-no-to-lawyers-using-chatbots-in-her-courtroom/",
+      "date": "2026-12-01",
+      "addedAt": "2026-12-01T16:22:56.667Z",
+      "summaryCN": "美国联邦法官在听证中发现一名律师使用聊天机器人回答法庭提问后，裁定禁止律师在法庭程序中依赖人工智能工具。该裁定虽属个案管理措施，但明确了法院对生成式AI在诉讼中使用的审慎立场，涉及律师执业规范、法庭程序诚信与AI工具边界等核心问题。最新进展是法官以具体命令形式限制AI在法庭内的使用，为其他法院提供了可参照的司法管理样本。",
+      "summaryEN": "",
+      "whyMattersCN": "该裁定触及律师执业规范与法庭程序管理的交叉地带：一方面，律师使用AI生成内容可能涉及对法庭的如实陈述义务与胜任能力要求；另一方面，法院以个案命令限制AI使用，反映了司法权对技术介入诉讼程序的审慎态度。对中国法而言，可启发对律师使用AI的执业指引、法庭规则中技术工具使用边界以及当事人程序权利保障的讨论。比较法上，该案为研究法院如何以程序性命令回应生成式AI风险提供了新素材，也提示监管需在技术便利与程序诚信间划定规则。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "人工智能",
+          "class": "tech"
+        },
+        {
+          "name": "律师执业规范",
+          "class": "tech"
+        }
+      ],
+      "quality_score": 7,
+      "source": "ABA Journal"
+    },
+    {
       "title": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike",
       "titleCN": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike",
       "url": "https://www.justsecurity.org/166124/russia-warship-libya-neutral-port-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=russia-warship-libya-neutral-port-ukraine",
@@ -22,29 +91,6 @@
       ],
       "quality_score": 8,
       "source": "Just Security"
-    },
-    {
-      "title": "In-house lawyers return to BigLaw as firms search for senior talent",
-      "titleCN": "In-house lawyers return to BigLaw as firms search for senior talent",
-      "url": "https://www.abajournal.com/news/article/in-house-lawyers-returning-to-big-law/",
-      "date": "2026-11-25",
-      "addedAt": "2026-11-30T08:49:04.616Z",
-      "summaryCN": "美国大型律所正加大从企业法务部门招聘资深律师的力度，以拓展客户关系并补充高级人才。报道指出，越来越多具有in-house经验的法律人回流BigLaw，反映出律所对具备客户视角和行业理解能力人才的需求上升，也折射出企业法务与外部律所之间人才流动的新趋势。",
-      "summaryEN": "",
-      "whyMattersCN": "该趋势涉及律所人才竞争、客户关系管理及法律服务市场结构变化，对中国律所人才战略与公司法务职业路径具有比较法启发。虽非直接监管或判例，但反映法律服务供给端对合规与客户导向能力的制度性调整，值得关注律所治理与法务职业流动规则。",
-      "whyMattersEN": "",
-      "tags": [
-        {
-          "name": "法律服务市场",
-          "class": "constitutional"
-        },
-        {
-          "name": "人才流动",
-          "class": "constitutional"
-        }
-      ],
-      "quality_score": 6,
-      "source": "ABA Journal"
     },
     {
       "title": "What do these Supreme Court plaintiffs have in common?",
@@ -7339,6 +7385,52 @@
   ],
   "research": [
     {
+      "title": "Retransformation and Distributional Choice in the Estimation of Federal Sentencing Disparities",
+      "titleCN": "Retransformation and Distributional Choice in the Estimation of Federal Sentencing Disparities",
+      "url": "https://link.springer.com/article/10.1007/s10940-026-09697-z",
+      "date": "2026-11-26",
+      "addedAt": "2026-12-01T16:23:09.328Z",
+      "summaryCN": "该论文比较联邦量刑中种族差异估计的两阶段方法（logit与log-OLS结合）与替代性hurdle模型，追问分歧中有多少源于对数正态重变换及其条件。以Doerner和Demuth（2010）2001年分析为基准，作者比较两阶段对数正态方法与共享扩展边际logit的负二项和伽马hurdle模型，采用地区聚类自助法推断以月为单位的差异。对数正态hurdle与两阶段估计量相同，从而将分布选择与边际拟合方式分离，比较扩展至九个模拟场景。",
+      "summaryEN": "",
+      "whyMattersCN": "该研究直接触及联邦量刑指南下种族差异实证测量的方法可靠性，对量刑政策评估与司法平等审查具有制度意义。其方法贡献在于分离重变换与模型拟合对差异估计的影响，为量刑实证研究提供更稳健的推断路径。对中国量刑规范化改革中实证评估的模型选择亦有比较法启发，提示在分析量刑差异时需审慎处理分布假设与估计量的敏感性，避免因方法选择而误判制度效果。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "联邦量刑",
+          "class": "criminal"
+        },
+        {
+          "name": "种族差异",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "J Quantitative Criminology"
+    },
+    {
+      "title": "Litigating Unfair Housing: A Case Study in Consumer Protection Laws as Antidiscrimination Tools",
+      "titleCN": "Litigating Unfair Housing: A Case Study in Consumer Protection Laws as Antidiscrimination Tools",
+      "url": "https://nyulawreview.org/issues/volume-101-number-5/litigating-unfair-housing-a-case-study-in-consumer-protection-laws-as-antidiscrimination-tools/",
+      "date": "2026-11-30",
+      "addedAt": "2026-12-01T16:23:09.328Z",
+      "summaryCN": "本文以消费者保护法作为反歧视工具，考察公平住房法下差别影响责任的落实困境。2015年最高法院确认FHA差别影响责任后，历届政府立场反复，执法不确定性增加。作者通过案例研究，分析消费者保护法（如禁止欺骗性行为）能否替代或补充FHA，追究造成住房歧视效果的实践，并评估其制度优势与局限。",
+      "summaryEN": "",
+      "whyMattersCN": "论文直面FHA差别影响责任在行政更迭中的脆弱性，提出以消费者保护法作为替代性反歧视路径，涉及德州诉 Inclusive Communities 案后执法波动、HUD规则反复等制度背景。其比较法价值在于展示如何利用一般性消费者保护规范弥补专门反歧视法执行不足，对中国完善住房领域反歧视与消费者保护衔接、拓展公益诉讼工具具有启发。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "公平住房法",
+          "class": ""
+        },
+        {
+          "name": "消费者保护",
+          "class": ""
+        }
+      ],
+      "quality_score": 8,
+      "journal": "NYU Law Review"
+    },
+    {
       "title": "From Power to Rights in Public Law",
       "titleCN": "From Power to Rights in Public Law",
       "url": "https://nyulawreview.org/issues/volume-101-number-5/from-power-to-rights-in-public-law/",
@@ -11619,11 +11711,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-11-30T08:49:41.196Z",
+    "updatedAt": "2026-12-01T16:23:27.123Z",
     "generator": "ai",
-    "checkedAt": "2026-11-30T08:49:41.196Z"
+    "checkedAt": "2026-12-01T16:23:27.123Z"
   },
   "digests": [
+    {
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-01T16:23:27.118Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "联邦法官在听证中发现一名律师使用聊天机器人回答法庭提问后，以个案命令形式禁止律师在法庭程序中依赖人工智能工具。该裁定涉及律师执业规范中的如实陈述义务与胜任能力要求，也反映司法权对生成式AI介入诉讼程序的审慎态度，为法院以程序性命令划定技术工具使用边界提供了样本。",
+          "refs": [
+            "https://www.abajournal.com/news/article/federal-judge-says-no-to-lawyers-using-chatbots-in-her-courtroom/"
+          ],
+          "relevance": "涉及AI在法律判断与法庭程序中的使用边界，可提供法院如何以程序命令回应AI风险的素材。"
+        },
+        {
+          "text": "论文比较联邦量刑中种族差异估计的两阶段方法（logit与log-OLS结合）与替代性hurdle模型，以Doerner和Demuth（2010）的分析为基准，采用地区聚类自助法推断以月为单位的差异，并将比较扩展至九个模拟场景。研究分离了对数正态重变换与模型拟合对差异估计的影响，提示量刑差异实证评估需审慎处理分布假设与估计量的敏感性。",
+          "refs": [
+            "https://link.springer.com/article/10.1007/s10940-026-09697-z"
+          ],
+          "relevance": "属量刑差异的实证测量方法研究，可为量刑规范化评估的模型选择提供方法参考。"
+        },
+        {
+          "text": "报道基于移民拘留数据与法庭文件，记录明尼苏达州地铁潮涌行动中约3700人被捕后多人被转移至外州拘留设施、家属与律师难以追踪其下落。大规模逮捕后的秘密转移可能规避属地联邦法院的人身保护令管辖，削弱律师会见权与司法审查实效，涉及行政拘留中地点不透明如何实质剥夺程序权利。",
+          "refs": [
+            "https://www.themarshallproject.org/2026/12/01/mn-ice-metro-surge-disappeared"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "论文以消费者保护法作为反歧视工具，考察公平住房法下差别影响责任的落实困境：2015年最高法院确认该责任后，历届政府立场反复，执法不确定性增加。作者通过案例研究评估消费者保护法能否替代或补充FHA，追究造成住房歧视效果的实践，并分析其制度优势与局限。",
+          "refs": [
+            "https://nyulawreview.org/issues/volume-101-number-5/litigating-unfair-housing-a-case-study-in-consumer-protection-laws-as-antidiscrimination-tools/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "关塔那摩湾军事委员会诉讼的三名资深律师齐聚堪萨斯城联邦法院，参与尼达尔·哈桑人身保护令挑战案听证。哈桑因2009年胡德堡枪击案被军事法庭判处死刑，现质疑其定罪与量刑的合法性。核心问题涉及联邦法院对军事委员会判决的审查范围、死刑案件有效辩护权的保障，以及军事司法与联邦宪法正当程序条款的衔接。",
+          "refs": [
+            "https://www.justsecurity.org/166286/guantanamo-dispatches-nidal-hasan-habeas-challenge/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches-nidal-hasan-habeas-challenge"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.themarshallproject.org/2026/12/01/mn-ice-metro-surge-disappeared",
+        "https://nyulawreview.org/issues/volume-101-number-5/litigating-unfair-housing-a-case-study-in-consumer-protection-laws-as-antidiscrimination-tools/",
+        "https://www.justsecurity.org/166286/guantanamo-dispatches-nidal-hasan-habeas-challenge/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches-nidal-hasan-habeas-challenge",
+        "https://www.abajournal.com/news/article/federal-judge-says-no-to-lawyers-using-chatbots-in-her-courtroom/",
+        "https://link.springer.com/article/10.1007/s10940-026-09697-z"
+      ]
+    },
     {
       "date": "2026-11-30",
       "generatedAt": "2026-11-30T08:49:41.188Z",
