@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Justices to consider parents’ right to challenge gender transition policies for children in shelters",
+      "titleCN": "Justices to consider parents’ right to challenge gender transition policies for children in shelters",
+      "url": "https://www.scotusblog.com/2026/12/justices-to-consider-parents-right-to-challenge-gender-transition-policies-for-children-in-shelt/",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02T21:50:00.419Z",
+      "summaryCN": "美国最高法院将审理 International Partners for Ethical Care, Inc. v. Ferguson 案，审查华盛顿州允许离家青少年未经父母同意获取性别过渡相关医疗服务等法规。争议核心在于，子女尚未离家寻求治疗但表现出性别烦躁迹象的父母，是否具备起诉该法规的资格（standing）。该案源于2023年华盛顿州修改治疗规则，涉及父母权利与诉讼资格两大争点，最高法院已安排口头辩论。",
+      "summaryEN": "",
+      "whyMattersCN": "该案将厘清联邦宪法下父母对子女医疗决策权的边界，并检验诉讼资格原则在预防性挑战中的适用标准。若法院放宽资格认定，将影响各州类似性别过渡法规的可诉性；若收紧，则可能限制父母对州法提出事前挑战的渠道。对比较法而言，该案展示了父母权利、未成年人自主与州监管权之间的张力，为中国法上监护人同意规则与未成年人医疗决策研究提供参照。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "父母权利",
+          "class": "constitutional"
+        },
+        {
+          "name": "诉讼资格",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "How Five Newsrooms Investigated ICE’s Operation Metro Surge in Minnesota",
+      "titleCN": "How Five Newsrooms Investigated ICE’s Operation Metro Surge in Minnesota",
+      "url": "https://www.themarshallproject.org/2026/12/02/mn-ice-metro-surge-methods",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02T21:50:00.419Z",
+      "summaryCN": "《马歇尔计划》联合五家新闻编辑部调查美国移民与海关执法局在明尼苏达州开展的“地铁激增行动”。记者查阅数千份法庭记录、分析联邦数据并追踪个案，查明被拘留者身份及后续处置。调查揭示大规模移民执法中的程序运作与个体命运，为理解行政拘留权边界、正当程序保障及执法透明度提供实证基础。",
+      "summaryEN": "",
+      "whyMattersCN": "该调查聚焦ICE大规模执法行动中的拘留与处置实践，直接涉及美国行政拘留的正当程序、人身保护令救济及执法透明度等宪政与刑事司法议题。其方法结合法庭记录与联邦数据追踪个案，为评估移民执法合法性提供可验证素材，对研究行政权扩张下的程序保障具有比较法参考价值，亦启发中国法关注行政执法中的个案追踪与信息公开机制。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "移民执法",
+          "class": "constitutional"
+        },
+        {
+          "name": "正当程序",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "The Marshall Project"
+    },
+    {
+      "title": "Lawfare Daily: The Right Way to Impeach Pete Hegseth, December 2",
+      "titleCN": "Lawfare Daily: The Right Way to Impeach Pete Hegseth, December 2",
+      "url": "https://www.lawfaremedia.org/article/lawfare-daily--the-right-way-to-impeach-pete-hegseth--december-2",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-02T21:50:00.419Z",
+      "summaryCN": "Lawfare播客讨论民主党控制的国会如何以最强法律论据弹劾国防部长Pete Hegseth。节目由Benjamin Wittes、Natalie Orpett和Molly Roberts主持，聚焦弹劾条款的宪法依据、程序路径与证据组织，分析在政治极化背景下如何构建符合宪法标准的弹劾案，并评估国会调查权与行政特权之间的张力。讨论为理解弹劾机制的实际运作提供了操作层面的法律分析。",
+      "summaryEN": "",
+      "whyMattersCN": "该讨论直接触及美国宪法弹劾条款的适用边界，尤其是内阁官员弹劾中重罪与轻罪标准的解释争议。节目对调查权、行政特权及参议院审判程序的梳理，为比较法研究提供弹劾程序运作的样本。对中国法而言，虽无弹劾制度，但其中关于权力监督、官员问责与程序正义的讨论，对完善监察法与人大监督机制具有参考价值。同时，节目展示了法律论证如何嵌入高度政治化场景，有助于理解宪政争议中法律与政治的互动。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "弹劾",
+          "class": "constitutional"
+        },
+        {
+          "name": "宪法",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "Lawfare"
+    },
+    {
       "title": "How ICE Seized Thousands of People in Minnesota, Then Many Vanished From the U.S.",
       "titleCN": "How ICE Seized Thousands of People in Minnesota, Then Many Vanished From the U.S.",
       "url": "https://www.themarshallproject.org/2026/12/01/mn-ice-metro-surge-disappeared",
@@ -7385,6 +7454,52 @@
   ],
   "research": [
     {
+      "title": "In Search of University Democracy",
+      "titleCN": "In Search of University Democracy",
+      "url": "https://pennlawreview.com/2026/12/01/in-search-of-university-democracy/",
+      "date": "2026-12-01",
+      "addedAt": "2026-12-02T21:50:20.820Z",
+      "summaryCN": "本文以美国高等教育治理结构为研究对象，指出无论公立或私立大学，最终权力均归属于外部董事会及其任命的高级管理层，而非教师、学生或员工。私立大学新董事多由现任董事选出，公立大学则多由州长或立法机构任命。作者通过制度分析与规范论证，探讨大学民主化的可能路径，主张在董事会构成、遴选程序与决策参与上引入教师、学生与社区代表，以矫正治理中的民主赤字，并回应大学作为公共机构应承担的问责与参与价值。",
+      "summaryEN": "",
+      "whyMattersCN": "本文触及大学治理中董事会中心主义与学术自治、共同治理之间的张力，具有比较法与中国法启发。中国《高等教育法》确立党委领导下的校长负责制，同时强调学术委员会与教职工代表大会，但外部利益相关者参与有限。美国围绕董事会遴选、公立大学州级任命与私立大学自我延续机制的争论，可为反思中国大学治理中行政权力、学术权力与民主参与的制度配置提供参照，并推动对大学作为公共机构问责结构的实证与规范研究。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "大学治理",
+          "class": "constitutional"
+        },
+        {
+          "name": "教育法",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Penn Law Review"
+    },
+    {
+      "title": "Avoiding Dynamic Incorporation of Federal Vaccination Recommendations",
+      "titleCN": "Avoiding Dynamic Incorporation of Federal Vaccination Recommendations",
+      "url": "https://pennlawreview.com/2026/12/01/avoiding-dynamic-incorporation-of-federal-vaccination-recommendations/",
+      "date": "2026-12-01",
+      "addedAt": "2026-12-02T21:50:20.820Z",
+      "summaryCN": "美国儿童疫苗接种率持续下降，麻疹消除状态面临丧失风险，成人疫苗信任度亦较十年前走低。本文聚焦联邦疫苗接种建议被动态纳入州法所引发的法律问题，论证此种动态援引使联邦机构得以间接塑造州疫苗政策，规避了传统的立法与行政程序约束。文章提出应避免对联邦建议的自动动态纳入，以保留州层面的民主审议与政策弹性。",
+      "summaryEN": "",
+      "whyMattersCN": "本文触及行政法上动态援引（dynamic incorporation）的合法性与民主问责问题，涉及联邦制下州法如何回应联邦机构建议的宪法与行政法边界。其论证对理解雪佛龙尊重原则衰落后的行政国家控制、州际政策差异及公共卫生监管的联邦主义张力具有参考价值。对中国法而言，可启发对技术标准援引、授权立法与地方自主权关系的比较研究，尤其在公共卫生应急与常态化监管衔接方面。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "动态援引",
+          "class": "constitutional"
+        },
+        {
+          "name": "联邦制",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Penn Law Review"
+    },
+    {
       "title": "Retransformation and Distributional Choice in the Estimation of Federal Sentencing Disparities",
       "titleCN": "Retransformation and Distributional Choice in the Estimation of Federal Sentencing Disparities",
       "url": "https://link.springer.com/article/10.1007/s10940-026-09697-z",
@@ -11711,11 +11826,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-01T16:23:27.123Z",
+    "updatedAt": "2026-12-02T21:50:35.480Z",
     "generator": "ai",
-    "checkedAt": "2026-12-01T16:23:27.123Z"
+    "checkedAt": "2026-12-02T21:50:35.480Z"
   },
   "digests": [
+    {
+      "date": "2026-12-03",
+      "generatedAt": "2026-12-02T21:50:35.471Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "美国最高法院将审理 International Partners for Ethical Care, Inc. v. Ferguson 案，审查华盛顿州允许离家青少年未经父母同意获取性别过渡相关医疗服务的规则，争点在于子女尚未离家但表现出性别烦躁迹象的父母是否具备起诉资格。案件涉及父母医疗决策权边界与预防性挑战中诉讼资格标准的适用。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/justices-to-consider-parents-right-to-challenge-gender-transition-policies-for-children-in-shelt/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "《马歇尔计划》联合五家新闻编辑部调查美国移民与海关执法局在明尼苏达州的“地铁激增行动”，通过数千份法庭记录、联邦数据与个案追踪，查明被拘留者身份及后续处置。调查呈现大规模行政拘留中的程序运作，涉及正当程序保障、人身保护令救济与执法透明度问题。",
+          "refs": [
+            "https://www.themarshallproject.org/2026/12/02/mn-ice-metro-surge-methods"
+          ],
+          "relevance": "属刑事司法与监狱矫正方向，提供行政拘留实践与个案追踪方法的实证材料。"
+        },
+        {
+          "text": "Penn Law Review 论文讨论联邦疫苗接种建议被动态纳入州法的问题，认为自动动态援引使联邦机构得以间接塑造州疫苗政策并规避立法与行政程序约束，主张保留州层面的民主审议与政策弹性。文章涉及动态援引的合法性与民主问责，以及联邦制下州法回应联邦机构建议的边界。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/01/avoiding-dynamic-incorporation-of-federal-vaccination-recommendations/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Penn Law Review 论文分析美国大学治理结构，指出公立与私立大学的最终权力均归于外部董事会及其任命的管理层，董事产生方式分别为自我延续和州长或立法机构任命。作者主张在董事会构成、遴选程序与决策参与中引入教师、学生与社区代表，以回应治理中的民主赤字与问责问题。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/01/in-search-of-university-democracy/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Lawfare 播客讨论以最强法律论据弹劾国防部长 Pete Hegseth 的路径，聚焦弹劾条款的宪法依据、程序安排与证据组织，并分析国会调查权与行政特权之间的张力。讨论涉及内阁官员弹劾中重罪与轻罪标准的解释争议，以及法律论证在高度政治化场景中的运作。",
+          "refs": [
+            "https://www.lawfaremedia.org/article/lawfare-daily--the-right-way-to-impeach-pete-hegseth--december-2"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.scotusblog.com/2026/12/justices-to-consider-parents-right-to-challenge-gender-transition-policies-for-children-in-shelt/",
+        "https://pennlawreview.com/2026/12/01/in-search-of-university-democracy/",
+        "https://pennlawreview.com/2026/12/01/avoiding-dynamic-incorporation-of-federal-vaccination-recommendations/",
+        "https://www.themarshallproject.org/2026/12/02/mn-ice-metro-surge-methods",
+        "https://www.lawfaremedia.org/article/lawfare-daily--the-right-way-to-impeach-pete-hegseth--december-2"
+      ]
+    },
     {
       "date": "2026-12-02",
       "generatedAt": "2026-12-01T16:23:27.118Z",
