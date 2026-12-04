@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "The Trump administration’s troubling erasure of due process in third-country removals",
+      "titleCN": "The Trump administration’s troubling erasure of due process in third-country removals",
+      "url": "https://www.scotusblog.com/2026/12/the-trump-administrations-troubling-erasure-of-due-process-in-third-country-removals/",
+      "date": "2026-12-03",
+      "addedAt": "2026-12-04T01:18:51.037Z",
+      "summaryCN": "美国最高法院即将审理特朗普政府将移民遣送至与其无关联第三国的政策合法性。争议核心在于：移民正当程序权利是否应由法院依据宪法文本解释，还是如政府所主张由国会与总统共同决定其内涵。文章指出，移民法长期存在由国会界定部分移民正当程序含义的特殊安排，此次辩论将正当程序之争转化为政府权力边界的较量，涉及行政遣返权与司法审查的宪政张力。",
+      "summaryEN": "",
+      "whyMattersCN": "本案触及美国宪法第五修正案正当程序条款在移民语境下的适用边界，可能重塑行政机关对外国人遣返目的地的裁量权与法院审查标准。若最高法院采纳政府主张，即国会与总统可界定正当程序要求，将实质削弱司法对立法的合宪性审查，影响移民正当程序判例体系。对中国法而言，本案提供比较法素材：行政程序中正当程序保障的立法形成空间与司法审查强度如何配置，对完善我国行政程序与外国人管理法治亦有参照意义。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "正当程序",
+          "class": "constitutional"
+        },
+        {
+          "name": "移民遣返",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "Can This Settlement Fix Alabama’s Prisons? Some Legal Experts Doubt It.",
+      "titleCN": "Can This Settlement Fix Alabama’s Prisons? Some Legal Experts Doubt It.",
+      "url": "https://www.themarshallproject.org/2026/12/02/alabama-prison-court-settlement-justice",
+      "date": "2026-12-02",
+      "addedAt": "2026-12-04T01:18:51.037Z",
+      "summaryCN": "2026年12月2日，The Marshall Project报道阿拉巴马州监狱系统达成一项和解协议，旨在解决长期存在的过度拥挤与暴力问题。法律专家及被监禁者家属担忧该协议缺乏足够的执行机制，难以确保监狱条件得到实质改善。该和解源于联邦法院对阿拉巴马州监狱违宪条件的持续监督，涉及第八修正案禁止残酷与非常规惩罚的适用。协议的具体条款、监督机制及执行力度成为争议焦点，批评者认为若无独立监督和明确时间表，和解可能流于形式。",
+      "summaryEN": "",
+      "whyMattersCN": "该和解协议直接触及美国第八修正案关于监狱条件是否构成残酷与非常规惩罚的判例标准，并考验联邦法院在监狱改革中的结构性禁令与同意判决的执行力。阿拉巴马州监狱过度拥挤和暴力问题长期被联邦法院认定为违宪，和解协议若缺乏有效监督机制，可能削弱司法对监狱系统的持续约束，影响后续类似民权诉讼的谈判与执行模式。对中国法而言，该案启发对监管场所条件保障的司法审查标准、被羁押者权利救济途径及和解协议执行监督机制的比较研究，尤其在检察监督与独立监察专员制度设计上具有参考价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "监狱改革",
+          "class": "constitutional"
+        },
+        {
+          "name": "第八修正案",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "The Marshall Project"
+    },
+    {
+      "title": "Juror’s Bible talk improperly influenced death penalty decision, 4th Circuit panel rules",
+      "titleCN": "Juror’s Bible talk improperly influenced death penalty decision, 4th Circuit panel rules",
+      "url": "https://www.abajournal.com/news/article/jurors-bible-talk-improperly-influenced-death-penalty-decision-federal-panel-rules/",
+      "date": "2026-12-03",
+      "addedAt": "2026-12-04T01:18:51.037Z",
+      "summaryCN": "美国第四巡回上诉法院合议庭裁定，一名陪审员在死刑案件审理期间与其父亲讨论《圣经》内容，可能影响其投票，构成外部不当影响，遂撤销原判。该案涉及陪审团评议的封闭性与宗教文本介入量刑决策的边界。法院强调，陪审员引入庭外宗教权威解读可能使被告失去基于证据与法律的公正裁判。最新进展为案件发回重审，凸显死刑案件中陪审团外部影响审查的严格标准。",
+      "summaryEN": "",
+      "whyMattersCN": "该裁定强化了死刑案件中陪审团公正性的程序保障，明确庭外宗教讨论可构成可撤销的外部影响，对联邦上诉法院审查陪审团评议瑕疵具有判例意义。其制度影响在于：一是细化陪审员外部接触的审查标准，区分一般生活经验与权威性文本介入；二是提示死刑量刑中宗教因素不得替代证据裁判；三是对中国刑事陪审制度完善有比较法启发，即应明确陪审员庭外信息接触的边界与救济机制，保障参审实质公正。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "死刑程序",
+          "class": "criminal"
+        },
+        {
+          "name": "陪审团公正性",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 8,
+      "source": "ABA Journal"
+    },
+    {
       "title": "Justices to consider parents’ right to challenge gender transition policies for children in shelters",
       "titleCN": "Justices to consider parents’ right to challenge gender transition policies for children in shelters",
       "url": "https://www.scotusblog.com/2026/12/justices-to-consider-parents-right-to-challenge-gender-transition-policies-for-children-in-shelt/",
@@ -7454,6 +7523,52 @@
   ],
   "research": [
     {
+      "title": "What We Owe the Innocent",
+      "titleCN": "What We Owe the Innocent",
+      "url": "https://pennlawreview.com/2026/12/01/what-we-owe-the-innocent/",
+      "date": "2026-12-01",
+      "addedAt": "2026-12-04T01:19:00.628Z",
+      "summaryCN": "本文提出一个被刑事法理论长期忽视的问题：国家应如何对待在合法程序中被错误拦截、逮捕、起诉或惩罚的无辜者。作者指出，即使不存在政府不当行为，由于合理怀疑、相当理由与排除合理怀疑等证据标准的固有误差，无辜者承受刑事程序负担不可避免。论文据此构建国家对这些无辜者的义务框架，论证其不同于对犯罪者的惩罚关系与对受害者的赔偿关系，并讨论现有救济机制的不足与可能的制度回应。",
+      "summaryEN": "",
+      "whyMattersCN": "该文将刑事程序中的无辜者从边缘现象提升为独立规范问题，直接挑战以有罪者为中心构建的刑事诉讼与赔偿制度。其价值在于区分合法程序下的无辜负担与国家不法行为责任，可能影响错误逮捕与错误定罪赔偿立法、保释与审前羁押制度、以及证据标准成本分配的法理讨论。对中国法而言，可启发对存疑不起诉、撤案后权利恢复、国家赔偿范围过窄等问题的比较法反思，并推动对程序性无辜者社会复归与记录封存制度的系统研究。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "无辜者",
+          "class": "criminal"
+        },
+        {
+          "name": "刑事程序",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Penn Law Review"
+    },
+    {
+      "title": "“Sovereignty” at the Constitutional Convention: A Defense of Structural Waivers of State Sovereign Immunity",
+      "titleCN": "“Sovereignty” at the Constitutional Convention: A Defense of Structural Waivers of State Sovereign Immunity",
+      "url": "https://nyulawreview.org/issues/volume-101-number-5/sovereignty-at-the-constitutional-convention-a-defense-of-structural-waivers-of-state-sovereign-immunity/",
+      "date": "2026-11-30",
+      "addedAt": "2026-12-04T01:19:00.628Z",
+      "summaryCN": "本文围绕美国宪法制定会议时期的主权概念展开历史与文本考察，回应最高法院长期坚持的国会不得依据第一条权力废除各州主权豁免的规则。作者论证近年三案实质上承认了结构性弃权例外，并从制宪原意与结构解释角度为该例外提供辩护，主张各州在特定宪法安排下可被认定为已放弃豁免，从而为国会立法与私人损害赔偿诉讼的关系提供新的教义基础。",
+      "summaryEN": "",
+      "whyMattersCN": "该文直接触及美国州主权豁免教义的核心争议，即第一条权力与第十一修正案之间的张力，对理解国会规制各州行为的合宪性边界具有制度意义。其结构性弃权理论可能影响联邦法院对涉及各州金钱赔偿诉讼的受理标准，并为立法起草提供合宪性论证资源。对中国法而言，该文关于中央立法权与地方豁免关系的历史结构分析，可为比较宪法视野下央地权限配置与责任承担机制的研究提供参照。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "州主权豁免",
+          "class": "constitutional"
+        },
+        {
+          "name": "宪法制定会议",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "NYU Law Review"
+    },
+    {
       "title": "In Search of University Democracy",
       "titleCN": "In Search of University Democracy",
       "url": "https://pennlawreview.com/2026/12/01/in-search-of-university-democracy/",
@@ -11826,11 +11941,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-02T21:50:35.480Z",
+    "updatedAt": "2026-12-04T01:19:15.911Z",
     "generator": "ai",
-    "checkedAt": "2026-12-02T21:50:35.480Z"
+    "checkedAt": "2026-12-04T01:19:15.911Z"
   },
   "digests": [
+    {
+      "date": "2026-12-04",
+      "generatedAt": "2026-12-04T01:19:15.904Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "第四巡回上诉法院合议庭裁定，死刑案件陪审员在评议期间与父亲讨论《圣经》内容，可能影响其投票，构成外部不当影响，撤销原判并发回重审。法院强调庭外宗教权威不得替代证据与法律，细化了陪审员外部接触的审查标准。",
+          "refs": [
+            "https://www.abajournal.com/news/article/jurors-bible-talk-improperly-influenced-death-penalty-decision-federal-panel-rules/"
+          ],
+          "relevance": "涉及量刑与陪审员裁判行为，可用于研究庭外信息对死刑量刑决策的影响。"
+        },
+        {
+          "text": "The Marshall Project 报道阿拉巴马州监狱系统就过度拥挤与暴力问题达成和解协议，专家与被监禁者家属质疑其缺乏执行机制与独立监督，难以实质改善监狱条件。该协议源于联邦法院依第八修正案对监狱违宪条件的持续监督，考验同意判决的执行力。",
+          "refs": [
+            "https://www.themarshallproject.org/2026/12/02/alabama-prison-court-settlement-justice"
+          ],
+          "relevance": "涉及监狱条件与矫正治理，可用于研究监管场所的司法监督与和解执行机制。"
+        },
+        {
+          "text": "论文《What We Owe the Innocent》指出，即使程序合法，合理怀疑、相当理由与排除合理怀疑等证据标准的固有误差仍使无辜者承受刑事程序负担，据此构建国家对其义务框架，并讨论现有救济机制的不足。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/01/what-we-owe-the-innocent/"
+          ],
+          "relevance": "涉及刑事程序中的无辜者与救济制度，可用于研究错误逮捕、羁押与权利恢复问题。"
+        },
+        {
+          "text": "SCOTUSblog 评述特朗普政府将移民遣送第三国的政策即将由最高法院审理，争点在于移民正当程序权利由法院依宪法文本解释，还是由国会与总统界定，实质是行政遣返权与司法审查的边界之争。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/the-trump-administrations-troubling-erasure-of-due-process-in-third-country-removals/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "论文考察美国制宪会议时期的主权概念，回应国会不得依据第一条权力废除州主权豁免的规则，论证近三案已承认结构性弃权例外，并从原意与结构解释为其辩护，为国会立法与私人赔偿诉讼提供教义基础。",
+          "refs": [
+            "https://nyulawreview.org/issues/volume-101-number-5/sovereignty-at-the-constitutional-convention-a-defense-of-structural-waivers-of-state-sovereign-immunity/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.scotusblog.com/2026/12/the-trump-administrations-troubling-erasure-of-due-process-in-third-country-removals/",
+        "https://www.themarshallproject.org/2026/12/02/alabama-prison-court-settlement-justice",
+        "https://www.abajournal.com/news/article/jurors-bible-talk-improperly-influenced-death-penalty-decision-federal-panel-rules/",
+        "https://pennlawreview.com/2026/12/01/what-we-owe-the-innocent/",
+        "https://nyulawreview.org/issues/volume-101-number-5/sovereignty-at-the-constitutional-convention-a-defense-of-structural-waivers-of-state-sovereign-immunity/"
+      ]
+    },
     {
       "date": "2026-12-03",
       "generatedAt": "2026-12-02T21:50:35.471Z",
