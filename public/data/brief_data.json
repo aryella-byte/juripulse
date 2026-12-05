@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Supreme Court agrees to hear case on procedural requirements in criminal appeals",
+      "titleCN": "Supreme Court agrees to hear case on procedural requirements in criminal appeals",
+      "url": "https://www.scotusblog.com/2026/12/supreme-court-agrees-to-hear-case-on-procedural-requirements-in-criminal-appeals/",
+      "date": "2026-12-04",
+      "addedAt": "2026-12-05T08:11:53.850Z",
+      "summaryCN": "美国最高法院受理Abrams诉美国案，该案涉及刑事上诉中的程序性要求。James Abrams是清洁能源初创企业主，因向潜在投资者提供伪造文件并将投资款用于个人开支而被起诉。庭审中检方举证完毕后，Abrams提出无罪判决动议。最高法院将审理与此相关的技术性程序问题，具体涉及刑事上诉中程序规则的适用。该案已加入2026-27开庭期案件清单，更多命令预计于周一上午发布。",
+      "summaryEN": "",
+      "whyMattersCN": "该案触及联邦刑事上诉程序中的技术性门槛规则，可能影响无罪判决动议与上诉时限、上诉理由保留等程序要件的解释。最高法院的裁决将为联邦下级法院提供统一指引，明确当事人在何种程序节点必须提出特定主张以保留上诉权，进而影响刑事被告的救济路径与上诉审查范围。对中国刑事诉讼法而言，可比较上诉理由保留、程序性异议时点及二审审查范围等制度设计，为完善刑事程序规则提供参考。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "刑事上诉",
+          "class": "criminal"
+        },
+        {
+          "name": "程序规则",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "Genocide by Preventing Births: A Legal First in the ICJ’s Myanmar Judgment",
+      "titleCN": "Genocide by Preventing Births: A Legal First in the ICJ’s Myanmar Judgment",
+      "url": "https://www.justsecurity.org/166855/genocide-preventing-births-icj-myanmar/?utm_source=rss&utm_medium=rss&utm_campaign=genocide-preventing-births-icj-myanmar",
+      "date": "2026-12-04",
+      "addedAt": "2026-12-05T08:11:53.850Z",
+      "summaryCN": "国际法院在冈比亚诉缅甸案中作出判决，首次认定通过‘实施旨在防止生育的措施’构成种族灭绝。判决确认了《防止及惩治灭绝种族罪公约》第二条中‘防止生育’行为类型的独立法律意义，并基于缅甸对罗兴亚人的系统性政策作出事实认定。该判决为国际司法机构认定种族灭绝提供了新的判例路径，也强化了生育自主权作为受国际刑法保护的核心法益。",
+      "summaryEN": "",
+      "whyMattersCN": "该判决首次激活了《灭种罪公约》第二条中‘防止生育’这一长期未被单独适用的行为类型，为国际刑事司法提供了新的构成要件解释范式。其制度意义在于：一是明确‘防止生育’措施可独立构成灭种行为，无需与杀戮等并列行为结合；二是将生育自主权纳入国际刑法保护的核心法益，对各国国内法落实公约义务形成约束；三是对中国刑法第123条及《反种族歧视公约》履约实践具有比较法参照意义，提示在民族政策与生育管理领域需警惕构成灭种行为的法律风险。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "国际法院",
+          "class": "international"
+        },
+        {
+          "name": "种族灭绝",
+          "class": "international"
+        }
+      ],
+      "quality_score": 9,
+      "source": "Just Security"
+    },
+    {
+      "title": "Lawyer who stole from client, moved to Greece gets prison sentence",
+      "titleCN": "Lawyer who stole from client, moved to Greece gets prison sentence",
+      "url": "https://www.abajournal.com/news/article/prison-sentence-for-lawyer-who-stole-from-client-and-moved-to-greece/",
+      "date": "2026-12-04",
+      "addedAt": "2026-12-05T08:11:53.850Z",
+      "summaryCN": "一名律师从客户处盗取8.5万美元后移居希腊，逃避电信欺诈起诉多年，最终被联邦法院判处监禁。该案涉及律师职业伦理与刑事司法的交叉，凸显了跨境追诉与律师信托义务违反的严重后果。最新进展为联邦量刑判决，具体刑期未在摘要中详述。",
+      "summaryEN": "",
+      "whyMattersCN": "本案对律师职业监管具有明确警示意义：律师侵占客户资金构成电信欺诈，即使潜逃境外多年仍难逃联邦追诉，体现了美国对律师信托义务违反的刑事化处理路径。对中国法而言，可比较律师挪用客户资金在《律师法》与《刑法》中的责任衔接，以及跨境追逃追赃的国际合作机制。同时提示律所合规与客户资金托管制度的重要性。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "律师职业伦理",
+          "class": "criminal"
+        },
+        {
+          "name": "电信欺诈",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 6,
+      "source": "ABA Journal"
+    },
+    {
       "title": "The Trump administration’s troubling erasure of due process in third-country removals",
       "titleCN": "The Trump administration’s troubling erasure of due process in third-country removals",
       "url": "https://www.scotusblog.com/2026/12/the-trump-administrations-troubling-erasure-of-due-process-in-third-country-removals/",
@@ -7523,6 +7592,52 @@
   ],
   "research": [
     {
+      "title": "Congressional Authority to Regulate Artificially Intelligent Autonomous Weapons",
+      "titleCN": "Congressional Authority to Regulate Artificially Intelligent Autonomous Weapons",
+      "url": "https://pennlawreview.com/2026/12/01/congressional-authority-to-regulate-artificially-intelligent-autonomous-weapons/",
+      "date": "2026-12-01",
+      "addedAt": "2026-12-05T08:12:05.150Z",
+      "summaryCN": "论文以国防部2025年7月授予Anthropic价值2亿美元、为期两年的协议为切入点，该协议使Claude成为首个部署于美军涉密网络的前沿商用AI模型。文章追问国会依据宪法第一条各项权力（含陆军海军规则制定权、必要适当条款及财政权）能否有效规制自主武器中的人工智能组件，并评估现行授权与拨款立法、武器审查程序及出口管制是否足以约束致命性自主武器的开发与使用。",
+      "summaryEN": "",
+      "whyMattersCN": "该文将AI军控争论从国际人道法层面拉回国会宪法权限层面，补足了国内宪制视角的空白。其价值在于具体梳理陆军海军规则制定权与必要适当条款对自主武器系统的适用边界，并检验国防部第3000.09号指令等审查机制能否替代立法授权。对中国法而言，可对照全国人大及其常委会在人工智能军事应用上的立法权限与监督机制，思考武器审查制度与出口管制清单的衔接，以及涉密AI采购合同中的透明度与问责设计。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "自主武器",
+          "class": "constitutional"
+        },
+        {
+          "name": "国会权力",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Penn Law Review"
+    },
+    {
+      "title": "The Wild West of Debt Buying",
+      "titleCN": "The Wild West of Debt Buying",
+      "url": "https://nyulawreview.org/issues/volume-101-number-5/the-wild-west-of-debt-buying/",
+      "date": "2026-11-30",
+      "addedAt": "2026-12-05T08:12:05.150Z",
+      "summaryCN": "本文聚焦美国州法院中消费者债务诉讼激增的司法危机，指出此类诉讼已占据多数州民事案件近半壁江山，且缺席判决的普遍化是危机蔓延的关键机制。论文以债务购买行业的运作模式为切入点，揭示其利用程序漏洞与信息不对称大规模获取缺席判决，进而通过执行程序挤压消费者权益。文章系统分析了现行规则在债务买方监管、诉讼通知与证据标准上的失灵，并提出了针对性的制度改革方案，包括强化诉状事实审查、限制缺席判决滥用及完善债务买方许可与披露义务。",
+      "summaryEN": "",
+      "whyMattersCN": "本文的贡献在于将消费者债务诉讼从个案层面提升为结构性司法危机，并揭示缺席判决制度如何被债务买方行业系统性利用。其制度分析直指民事诉讼规则中的通知送达、证据标准与默认判决审查要件，对理解美国州法院的实践偏差具有判例与规则双重意义。对中国法而言，小额诉讼与支付令程序的扩张同样面临债权批量转让与缺席裁判的滥用风险，本文提出的诉状事实审查与债务买方披露义务可为我国完善督促程序与债权转让规制提供比较法镜鉴。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "消费者债务",
+          "class": ""
+        },
+        {
+          "name": "缺席判决",
+          "class": ""
+        }
+      ],
+      "quality_score": 8,
+      "journal": "NYU Law Review"
+    },
+    {
       "title": "What We Owe the Innocent",
       "titleCN": "What We Owe the Innocent",
       "url": "https://pennlawreview.com/2026/12/01/what-we-owe-the-innocent/",
@@ -11941,11 +12056,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-04T01:19:15.911Z",
+    "updatedAt": "2026-12-05T08:12:18.440Z",
     "generator": "ai",
-    "checkedAt": "2026-12-04T01:19:15.911Z"
+    "checkedAt": "2026-12-05T08:12:18.440Z"
   },
   "digests": [
+    {
+      "date": "2026-12-05",
+      "generatedAt": "2026-12-05T08:12:18.435Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "美国最高法院受理Abrams诉美国案，该案涉及刑事上诉中的程序性要求：被告在检方举证完毕后提出无罪判决动议，最高法院将审理相关技术性程序问题。该案触及无罪判决动议与上诉时限、上诉理由保留等程序要件的解释，裁决将影响刑事被告的救济路径与上诉审查范围。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/supreme-court-agrees-to-hear-case-on-procedural-requirements-in-criminal-appeals/"
+          ],
+          "relevance": "涉及刑事上诉程序规则，可为量刑与刑罚之外的刑事司法程序研究提供美国联邦层面的材料。"
+        },
+        {
+          "text": "国际法院在冈比亚诉缅甸案中首次认定通过实施旨在防止生育的措施构成种族灭绝，确认《灭种罪公约》第二条中防止生育行为类型具有独立法律意义，并基于对罗兴亚人的系统性政策作出事实认定。判决将生育自主权纳入国际刑法保护的核心法益。",
+          "refs": [
+            "https://www.justsecurity.org/166855/genocide-preventing-births-icj-myanmar/?utm_source=rss&utm_medium=rss&utm_campaign=genocide-preventing-births-icj-myanmar"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "论文以国防部2025年授予Anthropic的协议为切入点，追问国会依据宪法第一条各项权力能否有效规制自主武器中的人工智能组件，并评估现行授权与拨款立法、武器审查程序及出口管制是否足以约束致命性自主武器的开发与使用。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/01/congressional-authority-to-regulate-artificially-intelligent-autonomous-weapons/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "论文聚焦美国州法院消费者债务诉讼激增，指出此类诉讼已占多数州民事案件近半，缺席判决的普遍化是关键机制；债务购买行业利用程序漏洞与信息不对称大规模获取缺席判决。文章分析现行规则在债务买方监管、诉讼通知与证据标准上的失灵，并提出强化诉状事实审查、限制缺席判决滥用等改革方案。",
+          "refs": [
+            "https://nyulawreview.org/issues/volume-101-number-5/the-wild-west-of-debt-buying/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "一名律师从客户处盗取8.5万美元后移居希腊，逃避电信欺诈起诉多年，最终被联邦法院判处监禁。该案涉及律师职业伦理与刑事司法的交叉，体现美国对律师违反信托义务的刑事化处理路径及跨境追诉的后果。",
+          "refs": [
+            "https://www.abajournal.com/news/article/prison-sentence-for-lawyer-who-stole-from-client-and-moved-to-greece/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.justsecurity.org/166855/genocide-preventing-births-icj-myanmar/?utm_source=rss&utm_medium=rss&utm_campaign=genocide-preventing-births-icj-myanmar",
+        "https://pennlawreview.com/2026/12/01/congressional-authority-to-regulate-artificially-intelligent-autonomous-weapons/",
+        "https://nyulawreview.org/issues/volume-101-number-5/the-wild-west-of-debt-buying/",
+        "https://www.scotusblog.com/2026/12/supreme-court-agrees-to-hear-case-on-procedural-requirements-in-criminal-appeals/",
+        "https://www.abajournal.com/news/article/prison-sentence-for-lawyer-who-stole-from-client-and-moved-to-greece/"
+      ]
+    },
     {
       "date": "2026-12-04",
       "generatedAt": "2026-12-04T01:19:15.904Z",
