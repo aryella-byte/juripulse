@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold",
+      "titleCN": "Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold",
+      "url": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/",
+      "date": "2026-12-05",
+      "addedAt": "2026-12-06T07:56:54.266Z",
+      "summaryCN": "2009年得克萨斯州胡德堡军事基地大规模枪击案凶手、前陆军少校尼达尔·哈桑于2026年12月5日被枪决。哈桑此前向最高法院申请暂缓执行，主张第十巡回上诉法院允许执行裁决对军事囚犯的定罪后审查及法治产生深远影响。最高法院周五下午以简短不署名命令再次驳回其请求，执行得以进行。本案涉及军事死刑执行程序、最高法院紧急中止审查标准以及军事司法系统中囚犯获得联邦人身保护令审查的范围等核心法律问题。",
+      "summaryEN": "",
+      "whyMattersCN": "本案凸显军事司法系统中死刑案件定罪后审查的狭窄通道。第十巡回上诉法院的裁决限制了军事囚犯通过联邦人身保护令挑战死刑执行的能力，最高法院拒绝介入意味着该限制暂时生效。这涉及军事上诉法院与联邦地区法院之间的管辖权分配，以及军事死刑案件中正当程序保障的边界。对中国法而言，本案提示军事司法与普通司法衔接、死刑复核程序中紧急救济机制设计等比较法议题，也启发对军事人员刑事审判后救济渠道充分性的制度反思。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "军事司法",
+          "class": "criminal"
+        },
+        {
+          "name": "死刑执行",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 8,
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "Malcolm Gladwell’s Controversy Shows Why Criminal Justice Data Choices Matter",
+      "titleCN": "Malcolm Gladwell’s Controversy Shows Why Criminal Justice Data Choices Matter",
+      "url": "https://www.themarshallproject.org/2026/12/05/number-data-police-los-angeles-crime",
+      "date": "2026-12-05",
+      "addedAt": "2026-12-06T07:56:54.266Z",
+      "summaryCN": "《马尔科姆·格拉德威尔的争议表明刑事司法数据选择为何重要》一文以格拉德威尔在播客中对犯罪数据的选择性使用引发争议为切入点，讨论刑事司法研究中测量对象与测量方式如何塑造公共政策。文章指出，犯罪率、逮捕数、受害者调查等指标各有盲区，选择不同数据会得出截然不同的政策结论，并影响量刑、警务资源配置与社区信任。该文强调研究者与政策制定者应披露数据选择理由、承认指标局限，并推动更透明的数据治理。",
+      "summaryEN": "",
+      "whyMattersCN": "该文触及刑事司法数据治理的制度性议题：统计口径直接影响警务问责、量刑政策与资源配置，数据选择偏差可能构成对正当程序与平等保护的隐性侵蚀。对中国法而言，可启发完善犯罪统计与司法公开的数据标准，明确指标选择的方法论披露义务，并在比较法层面关注美国学者对数据操纵的批评如何转化为证据规则与监管要求。研究方法上，提醒法学实证研究避免以单一指标替代复杂制度效果。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "刑事司法",
+          "class": "criminal"
+        },
+        {
+          "name": "数据治理",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "source": "The Marshall Project"
+    },
+    {
+      "title": "Lawyer who stole from client, moved to Greece gets prison sentence",
+      "titleCN": "Lawyer who stole from client, moved to Greece gets prison sentence",
+      "url": "https://www.abajournal.com/news/article/prison-sentence-for-lawyer-who-stole-from-client-and-moved-to-greece/",
+      "date": "2026-12-04",
+      "addedAt": "2026-12-06T07:56:54.266Z",
+      "summaryCN": "一名律师从客户处盗取8.5万美元后移居希腊，逃避电信欺诈起诉多年，最终在联邦法院被判监禁。该案涉及律师职业伦理、跨境逃避刑事追诉及联邦量刑问题，凸显律师挪用客户资金后潜逃境外的追诉难度与执法协作必要性。最新进展为联邦法院作出监禁判决，具体刑期未在摘要中披露。",
+      "summaryEN": "",
+      "whyMattersCN": "该案对律师职业监管与刑事司法具有双重制度意义。一方面，律师挪用客户资金直接违反信托义务，涉及州律师协会纪律处分与刑事欺诈追诉的衔接；另一方面，被告潜逃希腊多年凸显跨境刑事追诉中引渡条约、国际执法协作与追诉时效的实践困境。对中国法而言，可比较律师执业责任保险、客户资金托管制度及跨境追逃追赃机制，并启发对律师伦理监管中行政惩戒与刑事制裁协同的反思。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "律师伦理",
+          "class": "criminal"
+        },
+        {
+          "name": "电信欺诈",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "source": "ABA Journal"
+    },
+    {
       "title": "Supreme Court agrees to hear case on procedural requirements in criminal appeals",
       "titleCN": "Supreme Court agrees to hear case on procedural requirements in criminal appeals",
       "url": "https://www.scotusblog.com/2026/12/supreme-court-agrees-to-hear-case-on-procedural-requirements-in-criminal-appeals/",
@@ -45,29 +114,6 @@
       ],
       "quality_score": 9,
       "source": "Just Security"
-    },
-    {
-      "title": "Lawyer who stole from client, moved to Greece gets prison sentence",
-      "titleCN": "Lawyer who stole from client, moved to Greece gets prison sentence",
-      "url": "https://www.abajournal.com/news/article/prison-sentence-for-lawyer-who-stole-from-client-and-moved-to-greece/",
-      "date": "2026-12-04",
-      "addedAt": "2026-12-05T08:11:53.850Z",
-      "summaryCN": "一名律师从客户处盗取8.5万美元后移居希腊，逃避电信欺诈起诉多年，最终被联邦法院判处监禁。该案涉及律师职业伦理与刑事司法的交叉，凸显了跨境追诉与律师信托义务违反的严重后果。最新进展为联邦量刑判决，具体刑期未在摘要中详述。",
-      "summaryEN": "",
-      "whyMattersCN": "本案对律师职业监管具有明确警示意义：律师侵占客户资金构成电信欺诈，即使潜逃境外多年仍难逃联邦追诉，体现了美国对律师信托义务违反的刑事化处理路径。对中国法而言，可比较律师挪用客户资金在《律师法》与《刑法》中的责任衔接，以及跨境追逃追赃的国际合作机制。同时提示律所合规与客户资金托管制度的重要性。",
-      "whyMattersEN": "",
-      "tags": [
-        {
-          "name": "律师职业伦理",
-          "class": "criminal"
-        },
-        {
-          "name": "电信欺诈",
-          "class": "criminal"
-        }
-      ],
-      "quality_score": 6,
-      "source": "ABA Journal"
     },
     {
       "title": "The Trump administration’s troubling erasure of due process in third-country removals",
@@ -7592,6 +7638,52 @@
   ],
   "research": [
     {
+      "title": "Harm Criteria, Standards of Proof, and Decision Rules for Civil Commitment in Eight Jurisdictions",
+      "titleCN": "Harm Criteria, Standards of Proof, and Decision Rules for Civil Commitment in Eight Jurisdictions",
+      "url": "https://doi.org/10.1002/bsl.70109",
+      "date": "2026-12-04",
+      "addedAt": "2026-12-06T07:57:07.130Z",
+      "summaryCN": "该比较法研究系统编码韩国、日本、加州、安大略、维多利亚、新西兰、英格兰与威尔士及法国截至2026年7月10日的伤害相关非自愿住院收治标准及其操作工具，共识别34项法定条款（含5项已颁布未生效），归纳出直接危险性、严重伤害预防、健康与安全保护、功能恶化及公共秩序保护五类重叠模式。研究发现明示可能性限定语并不常见，并进一步比较证据门槛与一致意见要求。",
+      "summaryEN": "",
+      "whyMattersCN": "论文对非自愿收治中伤害要件与证明标准进行跨国比较，揭示危险性认定从直接危险到功能恶化的扩张谱系，以及证据门槛与一致意见要求的制度差异。其类型学与编码方法可为中国精神卫生法第28条及第30条收治标准、危险性评估与证明规则提供比较法参照，并提示明示可能性限定语缺失可能带来的预防性拘禁扩张风险，对司法审查与监管设计具有直接启发。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "非自愿收治",
+          "class": "constitutional"
+        },
+        {
+          "name": "证明标准",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Behavioral Sciences & the Law"
+    },
+    {
+      "title": "Improving policing by improving crime prevention: Ron Clarke and the Center for Problem‐Oriented Policing",
+      "titleCN": "Improving policing by improving crime prevention: Ron Clarke and the Center for Problem‐Oriented Policing",
+      "url": "https://doi.org/10.1111/1745-9133.70034",
+      "date": "2026-12-05",
+      "addedAt": "2026-12-06T07:57:07.130Z",
+      "summaryCN": "该文为纪念2025年6月去世的罗格斯大学刑事司法荣休教授罗纳德·V·克拉克的纪念性论文，同时梳理了问题导向警务中心（Center for Problem-Oriented Policing）的创立历程。文章以克拉克的犯罪预防思想为主线，阐述其如何通过情境犯罪预防与问题导向警务理论推动警务改革，并回顾该中心在传播问题导向警务方法、建立犯罪分析工具与警学合作网络方面的制度实践。文章兼具学术纪念与制度史梳理性质，核心贡献在于呈现犯罪预防研究如何转化为警务实践机制。",
+      "summaryEN": "",
+      "whyMattersCN": "该文对理解犯罪预防与警务改革的制度衔接具有比较法与方法论价值。克拉克的情境犯罪预防与问题导向警务理论深刻影响了英美警务模式，其核心在于将犯罪分析从个案侦破转向系统性问题的识别与干预，这一思路对当前中国基层警务改革、社会治安综合治理以及犯罪预防立法具有参照意义。文章揭示的警学合作机制与犯罪分析工具开发经验，可为我国公安机关与高校智库协同开展实证犯罪学研究提供制度模板。此外，该文亦提示法学研究应关注理论向执法实践转化的路径设计，而非停留于规范文本分析。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "问题导向警务",
+          "class": "criminal"
+        },
+        {
+          "name": "情境犯罪预防",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Criminology & Public Policy"
+    },
+    {
       "title": "Congressional Authority to Regulate Artificially Intelligent Autonomous Weapons",
       "titleCN": "Congressional Authority to Regulate Artificially Intelligent Autonomous Weapons",
       "url": "https://pennlawreview.com/2026/12/01/congressional-authority-to-regulate-artificially-intelligent-autonomous-weapons/",
@@ -12056,11 +12148,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-05T08:12:18.440Z",
+    "updatedAt": "2026-12-06T07:57:20.125Z",
     "generator": "ai",
-    "checkedAt": "2026-12-05T08:12:18.440Z"
+    "checkedAt": "2026-12-06T07:57:20.125Z"
   },
   "digests": [
+    {
+      "date": "2026-12-06",
+      "generatedAt": "2026-12-06T07:57:20.120Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "得州胡德堡枪击案凶手哈桑2026年12月5日被执行枪决。其曾向最高法院申请暂缓执行，主张第十巡回上诉法院的裁决影响军事囚犯的定罪后审查；最高法院以简短不署名命令驳回。案件涉及军事死刑执行程序、紧急中止审查标准及军事囚犯获得联邦人身保护令审查的范围。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/"
+          ],
+          "relevance": "涉及死刑执行程序与定罪后救济，可为刑罚执行与救济渠道研究提供材料。"
+        },
+        {
+          "text": "比较法研究编码韩国、日本、加州等八个法域截至2026年7月的非自愿收治伤害标准及操作工具，识别34项法定条款，归纳出直接危险性、严重伤害预防、健康与安全保护、功能恶化及公共秩序保护五类重叠模式，并比较证据门槛与一致意见要求。研究指出明示可能性限定语并不常见，提示预防性拘禁扩张风险。",
+          "refs": [
+            "https://doi.org/10.1002/bsl.70109"
+          ],
+          "relevance": "涉及危险性认定与证明标准，可为司法判断与强制收治审查研究提供比较材料。"
+        },
+        {
+          "text": "格拉德威尔在播客中对犯罪数据的选择性使用引发争议，文章借此讨论犯罪率、逮捕数、受害者调查等指标各有盲区，选择不同数据会得出不同政策结论，并影响量刑、警务资源配置与社区信任；主张研究者与政策制定者披露数据选择理由、承认指标局限并推动数据治理透明。",
+          "refs": [
+            "https://www.themarshallproject.org/2026/12/05/number-data-police-los-angeles-crime"
+          ],
+          "relevance": "涉及刑事司法数据选择对量刑与警务的影响，可为法律实证研究的方法与数据披露提供材料。"
+        },
+        {
+          "text": "一名律师盗取客户8.5万美元后移居希腊，逃避电信欺诈起诉多年，最终在联邦法院被判监禁。案件涉及律师职业伦理、跨境逃避刑事追诉及联邦量刑，凸显挪用客户资金后潜逃境外的追诉难度与执法协作必要性，也涉及律师协会纪律处分与刑事欺诈追诉的衔接。",
+          "refs": [
+            "https://www.abajournal.com/news/article/prison-sentence-for-lawyer-who-stole-from-client-and-moved-to-greece/"
+          ],
+          "relevance": "涉及联邦量刑与律师惩戒和刑事制裁的衔接，可为量刑与职业监管研究提供材料。"
+        },
+        {
+          "text": "纪念罗纳德·V·克拉克的论文梳理问题导向警务中心的创立历程，阐述其以情境犯罪预防与问题导向警务理论推动警务改革，并回顾该中心传播问题导向警务方法、建立犯罪分析工具与警学合作网络的制度实践，呈现犯罪预防研究转化为警务机制的路径。",
+          "refs": [
+            "https://doi.org/10.1111/1745-9133.70034"
+          ],
+          "relevance": "涉及犯罪预防与警务机制转化，可为刑事司法实证研究与矫正预防研究提供材料。"
+        }
+      ],
+      "items": [
+        "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/",
+        "https://doi.org/10.1002/bsl.70109",
+        "https://www.themarshallproject.org/2026/12/05/number-data-police-los-angeles-crime",
+        "https://www.abajournal.com/news/article/prison-sentence-for-lawyer-who-stole-from-client-and-moved-to-greece/",
+        "https://doi.org/10.1111/1745-9133.70034"
+      ]
+    },
     {
       "date": "2026-12-05",
       "generatedAt": "2026-12-05T08:12:18.435Z",
