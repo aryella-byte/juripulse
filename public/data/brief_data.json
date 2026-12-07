@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "A Ticking Time Bomb",
+      "titleCN": "A Ticking Time Bomb",
+      "url": "https://www.lawfaremedia.org/article/a-ticking-time-bomb",
+      "date": "2026-12-06",
+      "addedAt": "2026-12-07T08:44:06.426Z",
+      "summaryCN": "该文以2009年胡德堡军事基地恐怖袭击为切入点，回顾本土极端主义威胁的演变，并讨论美国在反恐执法、军事司法与国内安全监控之间的制度张力。文章核心问题在于：面对独狼式或本土化极端暴力，现有刑事追诉、情报监控与军事基地安保规则是否足够，以及反恐措施与公民自由之间的边界如何划定。最新进展或结论集中于对相关制度漏洞的评估与改革建议。",
+      "summaryEN": "",
+      "whyMattersCN": "本文触及美国本土反恐的刑事司法与宪政交叉问题，涉及军事基地内暴力行为的管辖权归属、恐怖主义定性对量刑与羁押的影响，以及情报监控授权与第一修正案、第四修正案之间的张力。对比较法研究而言，可启发中国在反恐刑事立法、行刑衔接与基地安保监管中的制度设计，尤其是独狼式袭击的预防性执法边界、军事设施与民事执法机关的协作机制，以及反恐措施比例原则的司法审查标准。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "反恐法",
+          "class": "criminal"
+        },
+        {
+          "name": "刑事司法",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "source": "Lawfare"
+    },
+    {
+      "title": "ICE Is Locking Children up in an Adult Jail in Florida",
+      "titleCN": "ICE Is Locking Children up in an Adult Jail in Florida",
+      "url": "https://www.themarshallproject.org/2026/12/05/florida-ice-child-jail-court",
+      "date": "2026-12-05",
+      "addedAt": "2026-12-07T08:44:06.426Z",
+      "summaryCN": "马歇尔项目报道，美国移民和海关执法局（ICE）在佛罗里达州将移民儿童关押在一所成人监狱内，律师称此举史无前例，部分儿童被关押数月。该做法涉及联邦移民拘留政策与未成年人保护标准的冲突，引发对行政拘留合法性、儿童最大利益原则及正当程序保障的质疑。最新进展显示，法律倡导者正寻求司法干预，挑战ICE在成人设施中拘留未成年人的做法。",
+      "summaryEN": "",
+      "whyMattersCN": "该事件直击美国移民拘留制度中未成年人保护的制度性漏洞：ICE依据行政拘留权将儿童置于成人刑事羁押环境，可能违反联邦《弗洛雷斯和解协议》所确立的未成年人拘留最低标准，并触及宪法正当程序与第八修正案禁止残酷惩罚的边界。此案为比较法研究提供素材，启发中国在行政拘留与未成年人保护衔接、羁押场所分离原则及儿童最大利益原则的司法审查标准上的制度反思，亦凸显监管执法中比例原则与程序保障的紧迫性。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "移民拘留",
+          "class": "constitutional"
+        },
+        {
+          "name": "未成年人保护",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "The Marshall Project"
+    },
+    {
+      "title": "Timeline of Boat Strikes and Related Actions",
+      "titleCN": "Timeline of Boat Strikes and Related Actions",
+      "url": "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions",
+      "date": "2026-12-06",
+      "addedAt": "2026-12-07T08:44:06.426Z",
+      "summaryCN": "Just Security 刊发时间线，系统梳理特朗普政府以军事打击手段在加勒比海与东太平洋对疑似毒品贩运者实施致命打击的主要事件。该时间线涵盖打击行动的法律依据争议、目标选择标准、伤亡情况以及国会与国际社会的反应，呈现了行政权力在境外使用致命武力时绕开司法程序与国会授权的制度脉络。最新进展显示相关行动持续扩大，引发对总统战争权力边界与正当程序保障的严肃讨论。",
+      "summaryEN": "",
+      "whyMattersCN": "该时间线为分析美国境外致命打击的宪法与国法边界提供了实证素材：一方面涉及总统作为三军统帅在未经国会授权下发动低烈度军事行动的宪政争议，触及战争权力法与1973年战争权力决议的适用；另一方面涉及国际法上自卫权与武力使用规则的解释，以及被打击者是否享有正当程序与司法审查的问题。对中国法而言，可比较研究国家安全领域行政紧急权力的程序约束与人大监督机制，并启发对海上执法中使用武力的比例原则与问责制度的思考。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "战争权力",
+          "class": "constitutional"
+        },
+        {
+          "name": "致命武力",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "Just Security"
+    },
+    {
       "title": "Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold",
       "titleCN": "Fort Hood shooter executed by firing squad after Supreme Court again denies request to put his execution on hold",
       "url": "https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/",
@@ -7638,6 +7707,52 @@
   ],
   "research": [
     {
+      "title": "An empirical test of the EVIL DONE framework for understanding terrorist incidents in Iran",
+      "titleCN": "An empirical test of the EVIL DONE framework for understanding terrorist incidents in Iran",
+      "url": "https://doi.org/10.1111/1745-9133.70032",
+      "date": "2026-12-05",
+      "addedAt": "2026-12-07T08:44:17.062Z",
+      "summaryCN": "该论文对Clarke与Newman提出的EVIL DONE框架进行实证检验，该框架旨在解释恐怖分子目标选择与脆弱性。研究利用全球恐怖主义数据库1979至2020年数据，并补充Habilian数据库2021至2025年案例，共编码539起伊朗恐怖事件。研究发现不同环境类别呈现差异化的EVIL DONE特征，为环境犯罪学在反恐领域的应用提供了罕见的大样本验证，并揭示了该框架在非西方语境下的适用性与局限。",
+      "summaryEN": "",
+      "whyMattersCN": "该研究对反恐刑事政策与情境犯罪预防具有直接制度意义：若EVIL DONE框架经实证检验有效，可为关键基础设施防护、大型活动安保资源配置及反恐立法中的风险分级提供可操作指标。方法上，其将环境犯罪学的目标选择理论移植至恐怖主义研究，并采用跨数据库编码策略，对中国反恐实践与比较法研究具有启发：中国可借鉴其指标化思路，结合本土数据构建重点目标脆弱性评估体系，同时需注意框架在非西方治理语境下的文化适配与数据可得性问题。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "反恐",
+          "class": "criminal"
+        },
+        {
+          "name": "环境犯罪学",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Criminology & Public Policy"
+    },
+    {
+      "title": "The role of diversity in few-shot learning for multi-label classification of legal documents",
+      "titleCN": "The role of diversity in few-shot learning for multi-label classification of legal documents",
+      "url": "https://link.springer.com/article/10.1007/s10506-026-09530-9",
+      "date": "2026-08-13",
+      "addedAt": "2026-12-07T08:44:17.062Z",
+      "summaryCN": "该论文针对法律文书多标签分类中标注数据稀缺的问题，提出结合大语言模型与多样性策略的少样本学习方法，用于识别案件叙事中的细粒度事件，如证词是否受到质疑、犯罪是否涉及政治派系等。研究将法律文书事件识别建模为多标签文本分类任务，利用少样本学习缓解法律领域标注数据不足的瓶颈，并通过引入多样性机制提升模型在有限样本下的泛化能力。论文属于人工智能与法律交叉领域的实证方法研究，对法律信息抽取和司法智能化具有方法参考价值。",
+      "summaryEN": "",
+      "whyMattersCN": "该研究对法律人工智能与司法大数据应用具有直接方法启示：细粒度事件识别可服务于案件要素提取、类案检索与裁判辅助，而少样本学习路径回应了法律标注数据获取成本高、隐私敏感的现实约束。对中国法语境而言，法院文书公开与司法智能化建设同样面临标注资源稀缺问题，该文的多样性少样本策略可为法律文本多标签分类提供可迁移的技术方案，并提示在推进智慧司法时需关注模型在低资源场景下的可靠性与可解释性。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "法律文本分类",
+          "class": "tech"
+        },
+        {
+          "name": "少样本学习",
+          "class": "tech"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Artificial Intelligence and Law"
+    },
+    {
       "title": "Harm Criteria, Standards of Proof, and Decision Rules for Civil Commitment in Eight Jurisdictions",
       "titleCN": "Harm Criteria, Standards of Proof, and Decision Rules for Civil Commitment in Eight Jurisdictions",
       "url": "https://doi.org/10.1002/bsl.70109",
@@ -12148,11 +12263,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-06T07:57:20.125Z",
+    "updatedAt": "2026-12-07T08:44:37.349Z",
     "generator": "ai",
-    "checkedAt": "2026-12-06T07:57:20.125Z"
+    "checkedAt": "2026-12-07T08:44:37.349Z"
   },
   "digests": [
+    {
+      "date": "2026-12-07",
+      "generatedAt": "2026-12-07T08:44:37.344Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "马歇尔项目报道，ICE在佛罗里达州将移民儿童关押于成人监狱，部分儿童被关押数月，律师称此举史无前例。该做法涉及行政拘留合法性与未成年人保护标准的冲突，可能违反《弗洛雷斯和解协议》确立的最低拘留标准，并触及正当程序与禁止残酷惩罚的边界。",
+          "refs": [
+            "https://www.themarshallproject.org/2026/12/05/florida-ice-child-jail-court"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Just Security梳理特朗普政府在加勒比海与东太平洋对疑似毒品贩运者实施致命打击的时间线，涵盖法律依据争议、目标选择、伤亡及各方反应。该材料呈现行政权力在境外使用致命武力时绕开司法程序与国会授权的脉络，涉及战争权力决议适用与正当程序保障问题。",
+          "refs": [
+            "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Lawfare以2009年胡德堡军事基地袭击为切入点，讨论本土极端主义威胁下反恐执法、军事司法与国内安全监控之间的制度张力，评估现有刑事追诉、情报监控与基地安保规则的不足。文章涉及军事基地暴力的管辖权归属、恐怖主义定性对量刑与羁押的影响，以及监控授权与宪法权利的紧张关系。",
+          "refs": [
+            "https://www.lawfaremedia.org/article/a-ticking-time-bomb"
+          ],
+          "relevance": "涉及恐怖主义定性对量刑与羁押的影响，可提供反恐刑事司法的材料。"
+        },
+        {
+          "text": "该论文对EVIL DONE框架进行实证检验，利用全球恐怖主义数据库1979至2020年数据并补充Habilian数据库2021至2025年案例，共编码539起伊朗恐怖事件，发现不同环境类别呈现差异化的框架特征。研究为环境犯罪学在反恐领域的应用提供大样本验证，并揭示该框架在非西方语境下的适用性与局限。",
+          "refs": [
+            "https://doi.org/10.1111/1745-9133.70032"
+          ],
+          "relevance": "属于法律实证研究，提供跨数据库编码与理论框架检验的方法样本。"
+        },
+        {
+          "text": "该论文针对法律文书多标签分类中标注数据稀缺问题，提出结合大语言模型与多样性策略的少样本学习方法，用于识别案件叙事中的细粒度事件，如证词是否受到质疑、犯罪是否涉及政治派系。研究将事件识别建模为多标签文本分类任务，以多样性机制提升有限样本下的泛化能力。",
+          "refs": [
+            "https://link.springer.com/article/10.1007/s10506-026-09530-9"
+          ],
+          "relevance": "涉及AI用于法律文书的事件识别与判断，可为司法智能化提供方法材料。"
+        }
+      ],
+      "items": [
+        "https://www.themarshallproject.org/2026/12/05/florida-ice-child-jail-court",
+        "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions",
+        "https://www.lawfaremedia.org/article/a-ticking-time-bomb",
+        "https://doi.org/10.1111/1745-9133.70032",
+        "https://link.springer.com/article/10.1007/s10506-026-09530-9"
+      ]
+    },
     {
       "date": "2026-12-06",
       "generatedAt": "2026-12-06T07:57:20.120Z",
