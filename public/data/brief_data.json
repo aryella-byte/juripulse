@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Court to hear argument on whether man’s religious-rights case can go forward",
+      "titleCN": "Court to hear argument on whether man’s religious-rights case can go forward",
+      "url": "https://www.scotusblog.com/2026/12/court-to-hear-argument-on-whether-mans-religious-rights-case-can-go-forward/",
+      "date": "2026-12-07",
+      "addedAt": "2026-12-08T11:06:05.874Z",
+      "summaryCN": "美国最高法院将于周三听取口头辩论，审理俄亥俄州居民Daniel Grand因在家举行犹太教祈祷活动而遭城市阻挠后提起的宗教权利诉讼。Grand主张联邦法院错误地以城市未实际拒绝其特别使用许可申请为由驳回其诉求；城市则辩称Grand已售房搬离，案件已无实际争议而应驳回。核心争点在于联邦法院能否在许可申请未遭正式拒绝时介入，以及原告搬离后案件是否因丧失实际争议而失去可诉性。",
+      "summaryEN": "",
+      "whyMattersCN": "本案涉及联邦法院对宗教土地用途争议的可诉性门槛，尤其是成熟性与诉终性（mootness）原则的适用边界。若最高法院收紧成熟性要求，将限制宗教团体在许可申请未遭明确拒绝时寻求联邦司法救济；若放宽诉终性例外，则可能允许原告搬离后仍继续诉讼。这对理解美国宗教自由恢复法（RFRA）与土地使用规制（RLUIPA）的司法救济路径具有判例意义，也为中国法下行政诉讼原告资格与诉的利益比较研究提供素材。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "宗教自由",
+          "class": "constitutional"
+        },
+        {
+          "name": "可诉性",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "Texas Supreme Court clears way for AI deposition transcripts",
+      "titleCN": "Texas Supreme Court clears way for AI deposition transcripts",
+      "url": "https://www.abajournal.com/news/article/texas-supreme-court-clears-way-for-ai-deposition-transcripts/",
+      "date": "2026-12-07",
+      "addedAt": "2026-12-08T11:06:05.874Z",
+      "summaryCN": "德克萨斯州最高法院周五裁定，州法律并不要求由持证法庭记录员准备证言笔录，从而为人工智能生成的证言笔录打开大门。该判决直接触及民事诉讼中证言证据的法定认证要求，可能改变德州法院对证言笔录制作主体的传统理解，并推动AI转录工具在诉讼证据开示阶段的广泛应用。",
+      "summaryEN": "",
+      "whyMattersCN": "该判决具有明确的证据法与科技法交叉影响：它重新解释了德州关于证言笔录制作主体的成文法要求，可能降低AI转录服务进入诉讼证据开示市场的法律门槛，并引发对证言笔录准确性、认证标准及当事人质证权的后续争议。对中国而言，可比较审视民事诉讼中电子数据与智能转录证据的效力认定规则，以及法院对非人工制作笔录的审查标准，具有比较法参考价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "AI证据",
+          "class": "tech"
+        },
+        {
+          "name": "证言笔录",
+          "class": "tech"
+        }
+      ],
+      "quality_score": 8,
+      "source": "ABA Journal"
+    },
+    {
+      "title": "1,444 Cases: The Government's Habeas Non-Compliance Problem",
+      "titleCN": "1,444 Cases: The Government's Habeas Non-Compliance Problem",
+      "url": "https://www.lawfaremedia.org/article/1-444-cases--the-government's-habeas-non-compliance-problem",
+      "date": "2026-12-07",
+      "addedAt": "2026-12-08T11:06:05.874Z",
+      "summaryCN": "Lawfare基于法院文书统计发现，联邦法官在1,444起移民案件中记录了政府无视人身保护令状（habeas corpus）命令的行为，远高于此前已知的计数。该研究通过系统梳理司法意见中的裁量性表述，揭示了行政机关在移民拘押与遣返程序中系统性不遵守法院释放或听证命令的现象，构成对人身保护令状救济实效的宪政挑战。最新进展是这一统计规模首次被公开量化，为评估行政对司法命令的遵从度提供了实证基础。",
+      "summaryEN": "",
+      "whyMattersCN": "人身保护令状是宪法第三条与《人身保护令状法》保障的核心救济，政府系统性不遵守法院命令直接触及司法审查的实效性与三权分立边界。该统计为移民拘押领域的程序性正当程序诉讼提供了可复用的实证方法，并可能推动法院采用更严格的执行机制（如民事藐视法庭制裁）或促使国会审视移民拘押法定框架。对中国法而言，其启发在于关注行政程序中对司法裁判的遵从度评估，以及人身自由救济制度的实效性测量方法。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "人身保护令状",
+          "class": "constitutional"
+        },
+        {
+          "name": "移民拘押",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "Lawfare"
+    },
+    {
       "title": "A Ticking Time Bomb",
       "titleCN": "A Ticking Time Bomb",
       "url": "https://www.lawfaremedia.org/article/a-ticking-time-bomb",
@@ -7707,6 +7776,52 @@
   ],
   "research": [
     {
+      "title": "Disaster by Design",
+      "titleCN": "Disaster by Design",
+      "url": "https://nyulawreview.org/issues/volume-101-number-5/disaster-by-design/",
+      "date": "2026-11-30",
+      "addedAt": "2026-12-08T11:06:16.454Z",
+      "summaryCN": "论文《Disaster by Design》聚焦自然灾害中被羁押者这一常被遗忘的群体，指出监狱周边社区可撤离而囚犯只能听凭惩教设施处置，而后者历史上长期缺乏应对危机的准备。文章以卡特里娜飓风期间奥尔良教区官员弃置囚犯为典型例证，系统论证这种脆弱性并非偶然疏忽，而是制度设计的产物。论文可能通过规范分析与案例研究，揭示惩教应急义务、囚犯权利保障与政府责任之间的结构性缺陷，并主张改革羁押设施灾害应对的法律框架。",
+      "summaryEN": "",
+      "whyMattersCN": "该文将灾害法与惩教制度交叉，揭示被羁押者在紧急状态下权利保障的制度性盲区，具有明确的宪法与行政法意义。其核心贡献在于把监狱应急准备不足从管理失误重新界定为设计选择，从而为第八修正案禁止残酷异常刑罚、正当程序及平等保护审查提供新的适用场景。对中国法而言，可启发反思看守所、监狱在自然灾害与公共卫生事件中的应急义务、在押人员生命健康权保障及国家赔偿责任，并推动比较法上羁押设施安全标准与检察监督机制的完善。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "灾害法",
+          "class": "constitutional"
+        },
+        {
+          "name": "被羁押者权利",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "NYU Law Review"
+    },
+    {
+      "title": "The wider network of social relationships and desistance from crime",
+      "titleCN": "The wider network of social relationships and desistance from crime",
+      "url": "https://doi.org/10.1111/1745-9125.70057",
+      "date": "2026-11-06",
+      "addedAt": "2026-12-08T11:06:16.454Z",
+      "summaryCN": "该论文挑战以婚姻为中心的犯罪停止理论，基于符号互动论视角，利用22年纵向数据与混合效应模型，检验父母、同伴及其他家庭成员等更广泛社会关系对犯罪停止的影响。研究发现伴侣与同伴的犯罪行为与个体犯罪内部变异相关，且沟通过程在亲密关系中起关键作用，拓展了社会学习理论在犯罪学中的适用边界。",
+      "summaryEN": "",
+      "whyMattersCN": "论文对犯罪停止理论具有重要修正意义，提示刑事司法与社区矫正不能仅聚焦婚姻关系，而应关注父母、同伴等更广泛社会网络及沟通机制。其纵向设计与混合效应模型为实证犯罪学提供方法参考。对中国社区矫正、未成年人犯罪预防及社会支持体系构建有比较法启发，强调关系质量与沟通过程在再犯预防中的制度价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "犯罪停止",
+          "class": "criminal"
+        },
+        {
+          "name": "社会关系",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Criminology"
+    },
+    {
       "title": "An empirical test of the EVIL DONE framework for understanding terrorist incidents in Iran",
       "titleCN": "An empirical test of the EVIL DONE framework for understanding terrorist incidents in Iran",
       "url": "https://doi.org/10.1111/1745-9133.70032",
@@ -12263,11 +12378,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-07T08:44:37.349Z",
+    "updatedAt": "2026-12-08T11:06:45.119Z",
     "generator": "ai",
-    "checkedAt": "2026-12-07T08:44:37.349Z"
+    "checkedAt": "2026-12-08T11:06:45.119Z"
   },
   "digests": [
+    {
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T11:06:45.111Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "Lawfare基于法院文书统计发现，联邦法官在1,444起移民案件中记录了政府无视人身保护令状命令的行为，规模远高于此前已知计数，揭示行政机关在移民拘押与遣返程序中系统性不遵守法院释放或听证命令。该现象触及人身保护令状救济的实效性与司法审查对行政的约束力，也提供了测量司法命令遵从度的实证路径。",
+          "refs": [
+            "https://www.lawfaremedia.org/article/1-444-cases--the-government's-habeas-non-compliance-problem"
+          ],
+          "relevance": "法律实证研究方法：以司法文书统计量化行政对法院命令的遵从度。"
+        },
+        {
+          "text": "论文《Disaster by Design》以卡特里娜飓风期间奥尔良教区官员弃置囚犯为例，指出被羁押者在灾害中的脆弱性并非偶然疏忽，而是惩教设施应急准备长期不足这一制度设计的产物。文章由此讨论惩教应急义务、囚犯权利保障与政府责任之间的结构性缺陷，并主张改革羁押设施灾害应对的法律框架。",
+          "refs": [
+            "https://nyulawreview.org/issues/volume-101-number-5/disaster-by-design/"
+          ],
+          "relevance": "监狱矫正：揭示羁押设施灾害应急中的在押人员权利保障缺口。"
+        },
+        {
+          "text": "论文利用22年纵向数据与混合效应模型，检验父母、同伴及其他家庭成员等更广泛社会关系对犯罪停止的影响，发现伴侣与同伴的犯罪行为与个体犯罪内部变异相关，沟通过程在亲密关系中起关键作用，从而挑战以婚姻为中心的犯罪停止理论。研究提示社区矫正与再犯预防应关注更广泛社会网络及沟通机制。",
+          "refs": [
+            "https://doi.org/10.1111/1745-9125.70057"
+          ],
+          "relevance": "刑罚与矫正：为犯罪停止及社区矫正中的社会关系机制提供纵向实证材料。"
+        },
+        {
+          "text": "德克萨斯州最高法院裁定州法律并不要求由持证法庭记录员准备证言笔录，为人工智能生成的证言笔录打开大门。判决重新解释了证言笔录制作主体的成文法要求，可能降低AI转录进入证据开示的门槛，并引发对笔录准确性、认证标准及当事人质证权的争议。",
+          "refs": [
+            "https://www.abajournal.com/news/article/texas-supreme-court-clears-way-for-ai-deposition-transcripts/"
+          ],
+          "relevance": "人工智能与法律判断：涉及AI转录证据在诉讼中的效力与审查标准。"
+        },
+        {
+          "text": "美国最高法院将听取口头辩论，审理俄亥俄州居民Daniel Grand因在家举行犹太教祈祷活动遭城市阻挠而提起的宗教权利诉讼。争点在于许可申请未遭正式拒绝时联邦法院能否介入，以及原告售房搬离后案件是否因丧失实际争议而不可诉，涉及成熟性与诉终性规则的适用边界。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/court-to-hear-argument-on-whether-mans-religious-rights-case-can-go-forward/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.scotusblog.com/2026/12/court-to-hear-argument-on-whether-mans-religious-rights-case-can-go-forward/",
+        "https://www.abajournal.com/news/article/texas-supreme-court-clears-way-for-ai-deposition-transcripts/",
+        "https://www.lawfaremedia.org/article/1-444-cases--the-government's-habeas-non-compliance-problem",
+        "https://nyulawreview.org/issues/volume-101-number-5/disaster-by-design/",
+        "https://doi.org/10.1111/1745-9125.70057"
+      ]
+    },
     {
       "date": "2026-12-07",
       "generatedAt": "2026-12-07T08:44:37.344Z",
