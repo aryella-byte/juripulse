@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Guantanamo Dispatches: Death Penalty May Be Off Table in 9/11 Case",
+      "titleCN": "Guantanamo Dispatches: Death Penalty May Be Off Table in 9/11 Case",
+      "url": "https://www.justsecurity.org/167213/guantanamo-dispatches-death-penalty-9-11-case/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches-death-penalty-9-11-case",
+      "date": "2026-12-08",
+      "addedAt": "2026-12-09T11:49:01.323Z",
+      "summaryCN": "美国联邦上诉法院重启了9/11共谋案审判可能以非死刑案件推进的可能性。该案涉及关塔那摩军事委员会对五名被告的共谋指控，此前因死刑程序与酷刑证据争议长期停滞。上诉法院的裁决为案件在排除死刑的情况下恢复审理打开空间，可能影响军事委员会审判的走向及被告认罪协议的法律效力。",
+      "summaryEN": "",
+      "whyMattersCN": "该裁决触及关塔那摩军事委员会审判的宪政与刑事程序核心问题，包括死刑案件中的证据可采性、酷刑获取证据的排除规则以及军事审判的正当程序保障。对比较法而言，它提供了国家安全与被告人权利平衡的司法样本，也涉及国际人道法下恐怖主义嫌疑人审判的合法性。中国法可关注军事审判程序、死刑案件证明标准及非法证据排除的域外经验。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "关塔那摩",
+          "class": "criminal"
+        },
+        {
+          "name": "军事委员会",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 8,
+      "source": "Just Security"
+    },
+    {
+      "title": "Dispatch: John Bolton Learns the Rules Apply to Everyone",
+      "titleCN": "Dispatch: John Bolton Learns the Rules Apply to Everyone",
+      "url": "https://www.lawfaremedia.org/article/dispatch--john-bolton-learns-the-rules-apply-to-everyone",
+      "date": "2026-12-08",
+      "addedAt": "2026-12-09T11:49:01.323Z",
+      "summaryCN": "本文讨论约翰·博尔顿因涉嫌不当处理机密信息被起诉一案，核心争议在于案件本身虽具正当性，但检方动机可能带有报复性，引发对选择性起诉和正当程序原则的担忧。文章梳理了相关法律规则，包括特别检察官的任命与权限、被告主张报复性起诉的举证门槛，以及法院对检方动机的审查标准。最新进展显示，该案已进入审前程序，辩方可能提出驳回起诉的动议，案件走向将检验司法系统能否有效制约行政部门的起诉裁量权。",
+      "summaryEN": "",
+      "whyMattersCN": "本案触及美国宪法正当程序原则下禁止报复性起诉的规则，涉及特别检察官制度与行政权力边界。法院如何审查检方动机、被告如何满足举证门槛，将影响未来政治敏感案件中的起诉裁量权行使。对中国法而言，该案启发对起诉法定主义与起诉便宜主义的比较思考，以及如何通过程序性审查防止公诉权滥用。同时，案件涉及机密信息处理与国家安全，为科技法与保密合规提供判例参考。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "报复性起诉",
+          "class": "criminal"
+        },
+        {
+          "name": "特别检察官",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "source": "Lawfare"
+    },
+    {
+      "title": "Mariah Carey’s holiday classic ‘All I Want for Christmas Is You’ wins nearly $600K in attorney fees",
+      "titleCN": "Mariah Carey’s holiday classic ‘All I Want for Christmas Is You’ wins nearly $600K in attorney fees",
+      "url": "https://www.abajournal.com/news/article/mariah-carey-christmas-classic-wins-600k-in-attorneys-fees/",
+      "date": "2026-12-08",
+      "addedAt": "2026-12-09T11:49:01.323Z",
+      "summaryCN": "美国联邦法院在Mariah Carey胜诉的版权案中裁定向其赔偿近60万美元律师费。该案涉及Carey的圣诞经典歌曲All I Want for Christmas Is You被诉侵权，法院认定Carey方胜诉并支持其律师费请求。此裁决体现了美国版权法下胜诉方律师费转移规则的适用，对版权侵权诉讼的成本分配具有示范意义，也提醒权利人在面对无依据侵权指控时可积极主张费用补偿。",
+      "summaryEN": "",
+      "whyMattersCN": "本案核心在于美国版权法第505条赋予法院裁量权，可判败诉方承担胜诉方合理律师费。该裁决强化了版权侵权诉讼中律师费转移的威慑与补偿功能，对遏制轻率诉讼、保护合法版权使用者具有制度价值。对中国法而言，著作权法虽未普遍采纳律师费转移规则，但本案可启发在知识产权诉讼中探索败诉方承担合理维权成本的制度设计，以平衡权利保护与诉讼滥用风险。同时，该案也凸显音乐产业中经典作品版权边界的争议性。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "版权法",
+          "class": ""
+        },
+        {
+          "name": "律师费转移",
+          "class": ""
+        }
+      ],
+      "quality_score": 7,
+      "source": "ABA Journal"
+    },
+    {
       "title": "Court to hear argument on whether man’s religious-rights case can go forward",
       "titleCN": "Court to hear argument on whether man’s religious-rights case can go forward",
       "url": "https://www.scotusblog.com/2026/12/court-to-hear-argument-on-whether-mans-religious-rights-case-can-go-forward/",
@@ -7776,6 +7845,52 @@
   ],
   "research": [
     {
+      "title": "Decision Theory and Proof Standards for Future Crimes: Possible Uses and Open Questions",
+      "titleCN": "Decision Theory and Proof Standards for Future Crimes: Possible Uses and Open Questions",
+      "url": "https://doi.org/10.1002/bsl.70085",
+      "date": "2026-12-08",
+      "addedAt": "2026-12-09T11:49:11.780Z",
+      "summaryCN": "该论文探讨预防性刑事制裁中再犯风险证明标准应如何设定这一全球性开放问题。作者主张运用决策理论将证明标准概念化为概率阈值，只有当个人在未来近期内犯罪概率足够高时方可施加预防性制裁。阈值高低主要取决于社会对两类错误的相对效用赋值：对非危险者施加预防性制裁与对危险者不予制裁。论文分析了该进路的可能用途与未决问题。",
+      "summaryEN": "",
+      "whyMattersCN": "该文将决策理论引入预防性拘禁与保安处分的证明标准设计，为刑法中风险预防与人身自由保障的紧张关系提供可操作的分析框架。其概率阈值思路可启发我国保安处分、强制医疗、社区矫正评估及反恐预防性措施中风险评估证据标准的规范化讨论，并推动对错误成本分配的比较法反思。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "决策理论",
+          "class": "criminal"
+        },
+        {
+          "name": "证明标准",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Behavioral Sciences & the Law"
+    },
+    {
+      "title": "Public Support for Incarceration Declines With Exposure to Evidence That Prison Increases Reoffending",
+      "titleCN": "Public Support for Incarceration Declines With Exposure to Evidence That Prison Increases Reoffending",
+      "url": "https://doi.org/10.1002/bsl.70091",
+      "date": "2026-12-08",
+      "addedAt": "2026-12-09T11:49:11.780Z",
+      "summaryCN": "该论文通过三项实验检验公众对监禁刑态度的可塑性。研究让参与者先阅读不同类型证据（监禁增加再犯、减少再犯、无影响或无证据），再对暴力或非暴力犯罪案例提出刑期建议。结果发现，接触监禁增加再犯的证据后，参与者建议的刑期显著缩短，表明公众惩罚倾向并非固定不变，而是可被关于监狱效果的实证信息修正。",
+      "summaryEN": "",
+      "whyMattersCN": "该研究对刑事政策制定与量刑改革具有直接启示：公众对监禁的支持部分建立在监狱能威慑犯罪的假设上，一旦该假设被实证证据动摇，惩罚意愿即下降。这为减少大规模监禁的政策倡导提供了行为科学依据，也提示法院、量刑委员会和立法者在推动非监禁刑替代时，可借助犯罪学证据引导公众认知。对中国而言，在认罪认罚从宽、社区矫正扩大的背景下，如何通过证据公开提升公众对非监禁刑的接受度，具有比较法参考价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "公众态度",
+          "class": "criminal"
+        },
+        {
+          "name": "监禁效果",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Behavioral Sciences & the Law"
+    },
+    {
       "title": "Disaster by Design",
       "titleCN": "Disaster by Design",
       "url": "https://nyulawreview.org/issues/volume-101-number-5/disaster-by-design/",
@@ -12378,11 +12493,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-08T11:06:45.119Z",
+    "updatedAt": "2026-12-09T11:49:24.810Z",
     "generator": "ai",
-    "checkedAt": "2026-12-08T11:06:45.119Z"
+    "checkedAt": "2026-12-09T11:49:24.810Z"
   },
   "digests": [
+    {
+      "date": "2026-12-09",
+      "generatedAt": "2026-12-09T11:49:24.803Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "三项实验显示，参与者阅读监禁会增加再犯的实证证据后，对暴力与非暴力犯罪案例建议的刑期显著缩短；接触监禁减少再犯或无影响证据则未见同等效果。研究说明公众惩罚倾向可被监狱效果的实证信息修正，涉及量刑政策与公众态度之间的关系。",
+          "refs": [
+            "https://doi.org/10.1002/bsl.70091"
+          ],
+          "relevance": "属于公众对刑罚的态度研究，可用于说明实证证据如何影响量刑意愿。"
+        },
+        {
+          "text": "论文主张以决策理论将预防性制裁的再犯风险证明标准设定为概率阈值，仅当个人近期犯罪概率足够高时才可施加预防性制裁，阈值取决于社会对错误制裁非危险者与放任危险者两类错误的相对效用赋值，并讨论了该进路的用途与未决问题。",
+          "refs": [
+            "https://doi.org/10.1002/bsl.70085"
+          ],
+          "relevance": "涉及预防性拘禁与保安处分的证明标准，可为风险评估证据规范提供分析框架。"
+        },
+        {
+          "text": "美国联邦上诉法院的裁决为9/11共谋案在排除死刑的情况下恢复审理打开空间。该案此前因死刑程序与酷刑证据争议长期停滞，裁决涉及死刑案件证据可采性、非法证据排除及军事委员会审判的正当程序保障。",
+          "refs": [
+            "https://www.justsecurity.org/167213/guantanamo-dispatches-death-penalty-9-11-case/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches-death-penalty-9-11-case"
+          ],
+          "relevance": "涉及死刑程序的证据规则与审判走向，可提供死刑案件程序比较材料。"
+        },
+        {
+          "text": "博尔顿因涉嫌不当处理机密信息被起诉，争议在于检方动机可能带有报复性，涉及特别检察官的任命与权限、被告主张报复性起诉的举证门槛以及法院对检方动机的审查标准；案件已进入审前程序，辩方可能提出驳回起诉动议。",
+          "refs": [
+            "https://www.lawfaremedia.org/article/dispatch--john-bolton-learns-the-rules-apply-to-everyone"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "美国联邦法院在Mariah Carey胜诉的版权案中裁定向其赔偿近60万美元律师费，体现版权法下胜诉方律师费转移规则的适用，涉及法院对败诉方承担合理律师费的裁量，对遏制轻率诉讼与平衡权利保护具有制度意义。",
+          "refs": [
+            "https://www.abajournal.com/news/article/mariah-carey-christmas-classic-wins-600k-in-attorneys-fees/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.justsecurity.org/167213/guantanamo-dispatches-death-penalty-9-11-case/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches-death-penalty-9-11-case",
+        "https://doi.org/10.1002/bsl.70091",
+        "https://www.lawfaremedia.org/article/dispatch--john-bolton-learns-the-rules-apply-to-everyone",
+        "https://www.abajournal.com/news/article/mariah-carey-christmas-classic-wins-600k-in-attorneys-fees/",
+        "https://doi.org/10.1002/bsl.70085"
+      ]
+    },
     {
       "date": "2026-12-08",
       "generatedAt": "2026-12-08T11:06:45.111Z",
