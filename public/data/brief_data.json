@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Supreme Court appears split over Trump administration’s policy for deportation of immigrants to third-party countries",
+      "titleCN": "Supreme Court appears split over Trump administration’s policy for deportation of immigrants to third-party countries",
+      "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-10T14:41:52.191Z",
+      "summaryCN": "美国最高法院就特朗普政府将移民遣送至遣返令未列明国家的第三方遣返政策进行口头辩论。一群非公民主张该做法违反联邦移民法。在近两小时的辩论后，大法官们意见分歧，难以预测裁决结果。戈萨奇大法官称此案为涉及众多变动部分的庞大案件。争议源于特朗普第二任期初签署的行政令。",
+      "summaryEN": "",
+      "whyMattersCN": "本案直接触及联邦移民法下遣返程序的核心规则，即政府能否在遣返令未列明目的国时单方面将非公民送往第三国。若最高法院支持政府，将大幅扩张行政遣返裁量权，削弱非公民对遣返目的地的程序性保障；若否定，则重申法定遣返程序的约束力。该案还涉及行政令与联邦移民法的关系，对理解美国宪政框架下行政权边界具有判例意义，并对比较法上研究遣返程序与行政裁量具有参考价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "移民法",
+          "class": "constitutional"
+        },
+        {
+          "name": "最高法院",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "Guantanamo Dispatches: Army Major Chosen as 9th Panel Member in USS Cole Case",
+      "titleCN": "Guantanamo Dispatches: Army Major Chosen as 9th Panel Member in USS Cole Case",
+      "url": "https://www.justsecurity.org/177844/army-major-9th-panel-member-uss-cole-case/?utm_source=rss&utm_medium=rss&utm_campaign=army-major-9th-panel-member-uss-cole-case",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-10T14:41:52.191Z",
+      "summaryCN": "关塔那摩 USS Cole 爆炸案军事审判中，法官于周二接受一名曾两次在阿富汗服役的陆军少校作为第九名陪审员。该案涉及2000年美军驱逐舰科尔号在也门亚丁港遭袭事件，审判依军事委员会制度进行。此次陪审员遴选进展意味着该案合议庭组成接近完成，为后续实质审理推进奠定程序基础，也再次将关塔那摩军事审判的合法性与程序公正问题置于关注焦点。",
+      "summaryEN": "",
+      "whyMattersCN": "该新闻具有明确刑事司法与国际法制度意义。关塔那摩军事委员会审判长期面临合议庭组成、陪审员独立性及被告公正审判权争议，本案陪审员遴选直接关系军事审判程序合法性。其进展可能影响 USS Cole 案后续定罪与量刑，并为审视美国在反恐语境下军事审判与联邦刑事审判的边界提供样本。对中国法而言，可比较军事司法与普通刑事程序在陪审/合议、证据规则及被告人权利保障上的差异，亦涉及国际人道法下恐怖主义犯罪追诉的程序正当性问题。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "关塔那摩军事审判",
+          "class": "criminal"
+        },
+        {
+          "name": "刑事程序",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "source": "Just Security"
+    },
+    {
+      "title": "Trump federal court nominee rated ‘not qualified’ by ABA committee advances",
+      "titleCN": "Trump federal court nominee rated ‘not qualified’ by ABA committee advances",
+      "url": "https://www.abajournal.com/news/article/trump-federal-court-nominee-rated-not-qualified-by-aba-advances/",
+      "date": "2026-12-09",
+      "addedAt": "2026-12-10T14:41:52.191Z",
+      "summaryCN": "美国参议院司法委员会以12比10票通过特朗普提名的得克萨斯州最高法院大法官詹姆斯·P·沙利文出任联邦法官。美国律师协会（ABA）常设委员会此前将其评为“不合格”，引发对联邦司法提名审查程序与ABA评级效力的争议。该提名现已提交参议院全院表决，若通过将影响联邦法院人事格局及ABA在提名审查中的制度角色。",
+      "summaryEN": "",
+      "whyMattersCN": "本案凸显美国联邦法官提名中ABA独立评级的制度功能与政治张力。ABA常设委员会评级虽无法律约束力，但长期作为参议院司法委员会审查提名的参考基准；此次无视“不合格”评级推进提名，可能削弱ABA评级的制度权威，并引发关于提名审查标准政治化的宪政争议。对中国法而言，可比较法官选任中独立评估机构的程序价值与透明度要求，以及如何平衡政治任命与专业资质审查。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "联邦法官提名",
+          "class": "constitutional"
+        },
+        {
+          "name": "ABA评级",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "ABA Journal"
+    },
+    {
       "title": "Guantanamo Dispatches: Death Penalty May Be Off Table in 9/11 Case",
       "titleCN": "Guantanamo Dispatches: Death Penalty May Be Off Table in 9/11 Case",
       "url": "https://www.justsecurity.org/167213/guantanamo-dispatches-death-penalty-9-11-case/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches-death-penalty-9-11-case",
@@ -7845,6 +7914,52 @@
   ],
   "research": [
     {
+      "title": "The Use of Sexual Grooming by Attorneys in Court",
+      "titleCN": "The Use of Sexual Grooming by Attorneys in Court",
+      "url": "https://doi.org/10.1002/bsl.70080",
+      "date": "2026-12-08",
+      "addedAt": "2026-12-10T14:42:09.893Z",
+      "summaryCN": "该研究探讨美国律师在儿童性虐待案件中如何理解与运用性诱骗（sexual grooming）概念。通过对23个州51名律师的在线调查发现，律师普遍认为性诱骗概念有用（均值8.82/10），88%的律师在案件中曾使用该概念，约55%使用过专家证言且评价极高（均值9.08/10）。研究揭示了律师对性诱骗知识的来源与运用模式，填补了该概念在法律实务中应用情况的实证空白。",
+      "summaryEN": "",
+      "whyMattersCN": "性诱骗是儿童性虐待案件中的核心动态概念，但律师如何理解与运用它直接影响案件事实认定与专家证言的可采性。该实证研究揭示了律师对性诱骗概念的认知偏差与使用习惯，对美国联邦证据规则第702条下专家证言的门槛适用具有反思意义。对中国法而言，性侵未成年人案件中对诱骗行为的认定尚缺乏系统规则，该研究为完善专家辅助人制度、性侵案件证据审查标准及法官培训提供了比较法素材，也提示需关注法律职业群体对心理学概念的误用风险。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "性诱骗",
+          "class": "criminal"
+        },
+        {
+          "name": "儿童性虐待",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Behavioral Sciences & the Law"
+    },
+    {
+      "title": "Fitness to Stand Trial in India: Demographic, Clinical, and Legal Profiles of Court‐Referred Defendants",
+      "titleCN": "Fitness to Stand Trial in India: Demographic, Clinical, and Legal Profiles of Court‐Referred Defendants",
+      "url": "https://doi.org/10.1002/bsl.70086",
+      "date": "2026-12-08",
+      "addedAt": "2026-12-10T14:42:09.893Z",
+      "summaryCN": "该研究对印度新德里某三级法医精神病中心2017至2022年间159名法院转介的受审能力评估对象进行回顾性病历审查，分析其社会人口学特征、ICD-10诊断、当前精神状态、涉嫌罪名及受审能力评估结果，采用卡方检验与Fisher精确检验等统计方法。论文填补了印度受审能力评估实证研究的空白，揭示了精神疾病与智力障碍在刑事司法系统中的分布特征及其对公平审判保障的影响。",
+      "summaryEN": "",
+      "whyMattersCN": "受审能力是刑事程序公正的核心保障，印度缺乏系统性实证数据。该研究为印度法院转介评估实践提供了基线画像，有助于识别评估中的结构性偏差与资源缺口，并推动受审能力立法的精细化。对中国而言，刑事诉讼法虽规定对精神障碍者进行受审能力鉴定，但实证研究同样稀缺；印度经验可为中国完善鉴定启动标准、评估工具与司法审查机制提供比较法参照，尤其对基层法院转介路径与鉴定资源配置具有启发意义。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "受审能力",
+          "class": "criminal"
+        },
+        {
+          "name": "法医精神病学",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Behavioral Sciences & the Law"
+    },
+    {
       "title": "Decision Theory and Proof Standards for Future Crimes: Possible Uses and Open Questions",
       "titleCN": "Decision Theory and Proof Standards for Future Crimes: Possible Uses and Open Questions",
       "url": "https://doi.org/10.1002/bsl.70085",
@@ -12493,11 +12608,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-09T11:49:24.810Z",
+    "updatedAt": "2026-12-10T14:42:24.529Z",
     "generator": "ai",
-    "checkedAt": "2026-12-09T11:49:24.810Z"
+    "checkedAt": "2026-12-10T14:42:24.529Z"
   },
   "digests": [
+    {
+      "date": "2026-12-10",
+      "generatedAt": "2026-12-10T14:42:24.522Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "印度新德里某法医精神病中心2017至2022年159名法院转介受审能力评估对象的病历回顾显示，研究分析了其社会人口学特征、ICD-10诊断、涉嫌罪名与评估结果，填补了印度受审能力实证研究空白。受审能力是刑事程序公正的核心保障，该研究有助于识别评估中的结构性偏差与资源缺口，并推动立法精细化。",
+          "refs": [
+            "https://doi.org/10.1002/bsl.70086"
+          ],
+          "relevance": "刑事司法与监狱矫正：提供受审能力评估的实证数据与转介实践画像。"
+        },
+        {
+          "text": "针对美国23个州51名律师的调查发现，律师普遍认为性诱骗概念有用（均值8.82/10），88%曾在案件中使用，约55%使用过专家证言且评价极高。研究揭示律师对该概念的认知与运用模式，涉及联邦证据规则第702条下专家证言可采性，也提示法律职业群体误用心理学概念的风险。",
+          "refs": [
+            "https://doi.org/10.1002/bsl.70080"
+          ],
+          "relevance": "法律实证研究方法：以问卷调查呈现律师运用性诱骗概念的数据。"
+        },
+        {
+          "text": "美国参议院司法委员会以12比10票通过特朗普提名的得州最高法院大法官沙利文出任联邦法官，此前ABA常设委员会将其评为不合格。ABA评级虽无法律约束力，但长期作为提名审查参考；此次无视评级推进，涉及评级制度权威与提名审查政治化的争议。",
+          "refs": [
+            "https://www.abajournal.com/news/article/trump-federal-court-nominee-rated-not-qualified-by-aba-advances/"
+          ],
+          "relevance": "法官与司法行为：提供法官选任中专业资质评估与政治任命张力的材料。"
+        },
+        {
+          "text": "美国最高法院就特朗普政府将移民遣送至遣返令未列明国家的第三方遣返政策进行口头辩论，大法官意见分歧。争议在于政府能否单方面将非公民送往第三国，涉及行政遣返裁量权与法定遣返程序约束力的边界。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "关塔那摩USS Cole爆炸案军事审判中，法官接受一名曾两次在阿富汗服役的陆军少校作为第九名陪审员，合议庭组成接近完成。该案依军事委员会制度审理，陪审员遴选直接关系审判程序合法性及被告公正审判权争议。",
+          "refs": [
+            "https://www.justsecurity.org/177844/army-major-9th-panel-member-uss-cole-case/?utm_source=rss&utm_medium=rss&utm_campaign=army-major-9th-panel-member-uss-cole-case"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/",
+        "https://www.justsecurity.org/177844/army-major-9th-panel-member-uss-cole-case/?utm_source=rss&utm_medium=rss&utm_campaign=army-major-9th-panel-member-uss-cole-case",
+        "https://www.abajournal.com/news/article/trump-federal-court-nominee-rated-not-qualified-by-aba-advances/",
+        "https://doi.org/10.1002/bsl.70080",
+        "https://doi.org/10.1002/bsl.70086"
+      ]
+    },
     {
       "date": "2026-12-09",
       "generatedAt": "2026-12-09T11:49:24.803Z",
