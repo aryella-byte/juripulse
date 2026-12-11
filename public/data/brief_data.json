@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Freed From ICE Custody, They Faced a Difficult Choice: Stay and Fight or Leave",
+      "titleCN": "Freed From ICE Custody, They Faced a Difficult Choice: Stay and Fight or Leave",
+      "url": "https://www.themarshallproject.org/2026/12/11/mn-ice-metro-surge-detain-release",
+      "date": "2026-12-11",
+      "addedAt": "2026-12-11T15:31:33.772Z",
+      "summaryCN": "该报道追踪明尼苏达州两个家庭在联邦移民执法行动Operation Metro Surge后获释于ICE羁押的经历，揭示其在留美抗争与离境之间的艰难选择。报道聚焦移民执法程序对家庭造成的经济困境、持续心理创伤及遣返威胁，呈现了移民拘留与释放机制在实践中的不确定性，以及当事人面临的法律身份困境与救济途径匮乏。",
+      "summaryEN": "",
+      "whyMattersCN": "报道触及美国移民拘留与遣返程序中的正当程序保障问题，涉及行政羁押的司法审查、释放条件设定及家庭分离对儿童权益的影响。对中国法而言，可比较行政强制措施中的人身自由限制程序、羁押必要性审查及弱势群体保护机制。报道亦提示移民执法中程序透明与救济可及性的制度缺口，对完善行政程序法和人权保障具有参考价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "移民拘留",
+          "class": "constitutional"
+        },
+        {
+          "name": "正当程序",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "The Marshall Project"
+    },
+    {
+      "title": "Collection: The Gambia v. Myanmar at the International Court of Justice",
+      "titleCN": "Collection: The Gambia v. Myanmar at the International Court of Justice",
+      "url": "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj",
+      "date": "2026-12-11",
+      "addedAt": "2026-12-11T15:31:33.772Z",
+      "summaryCN": "该专题汇集了对国际法院就冈比亚诉缅甸案所作里程碑判决的分析。案件核心涉及《防止及惩治灭绝种族罪公约》的适用，国际法院就缅甸对罗兴亚人行为的种族灭绝指控作出实体判决，明确了公约义务的域外适用、国家责任认定标准以及受害群体权利保护等关键规则。专题文章从国际公法、人权法与法院程序等角度评估判决的规范意义与执行前景，标志着国际司法机构在种族灭绝追责领域的重要进展。",
+      "summaryEN": "",
+      "whyMattersCN": "该判决对国际法上种族灭绝罪的认定标准、国家责任与公约义务的域外效力具有判例法意义，强化了国际法院在人权保护领域的司法能动性。对缔约国而言，判决明确了预防与惩治种族灭绝的义务边界，可能影响未来国家间诉讼的策略与外交实践。对中国而言，该案涉及公约解释、国家豁免与人权保护的张力，为理解国际司法机构在敏感议题上的裁判逻辑提供参照，也提示中国在国际公约履约与外交法律应对中需关注相关规则演进。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "国际法院",
+          "class": "international"
+        },
+        {
+          "name": "种族灭绝公约",
+          "class": "international"
+        }
+      ],
+      "quality_score": 9,
+      "source": "Just Security"
+    },
+    {
+      "title": "Guiding the lower courts?",
+      "titleCN": "Guiding the lower courts?",
+      "url": "https://www.scotusblog.com/2026/12/guiding-the-lower-courts/",
+      "date": "2026-12-10",
+      "addedAt": "2026-12-11T15:31:33.772Z",
+      "summaryCN": "本文讨论美国最高法院判决对下级联邦法院的指导效果。传统观点认为最高法院判决后下级法院只需简单执行新规则，但实际并非如此。文章区分两种情形：一是最高法院经完整简报、口头辩论并发布完整意见，此时下级法院获得最多指导，但有时仍不够；二是最高法院在临时（影子）案卷上作出裁决，通常仅以简短命令批准或拒绝中止下级法院行动，不提供理由，导致下级法院缺乏指引。",
+      "summaryEN": "",
+      "whyMattersCN": "本文触及美国司法体系中最高法院与下级法院之间的规则传递机制，尤其关注影子案卷裁决的说理缺失问题。影子案卷命令不提供理由，可能削弱下级法院对法律规则的准确理解与统一适用，影响联邦司法体系的连贯性。对中国法而言，可比较最高人民法院指导性案例、司法解释与下级法院适用之间的关系，反思裁判说理对统一法律适用的制度价值，以及紧急程序裁决中说明理由的必要性。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "美国最高法院",
+          "class": "constitutional"
+        },
+        {
+          "name": "下级法院",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "SCOTUSblog"
+    },
+    {
       "title": "Supreme Court appears split over Trump administration’s policy for deportation of immigrants to third-party countries",
       "titleCN": "Supreme Court appears split over Trump administration’s policy for deportation of immigrants to third-party countries",
       "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/",
@@ -7914,6 +7983,52 @@
   ],
   "research": [
     {
+      "title": "Defining Dangerousness as Domination",
+      "titleCN": "Defining Dangerousness as Domination",
+      "url": "https://doi.org/10.1002/bsl.70112",
+      "date": "2026-12-10",
+      "addedAt": "2026-12-11T15:31:48.523Z",
+      "summaryCN": "本文重新概念化刑法中的危险性，区分既有文献混淆的概念、认识论与正当化三个问题。作者批判性梳理了品格基础、风险基础与混合三种危险性概念并指出其缺陷，进而提出以支配为核心的关系性危险性理论：危险性在于对被害人处于一种控制不足的权力关系中，能够干预他人本可作出的特定选择。该理论将危险性识别为一种当下状态而非单纯预测未来风险。",
+      "summaryEN": "",
+      "whyMattersCN": "该文对危险性概念的重构直接影响预防性拘禁、保安处分与风险刑法的正当性基础。中国刑法中的社会危险性评估、强制医疗与人身危险性量刑情节均预设了某种危险性概念，本文揭示其概念混淆与正当化缺口，为比较法研究提供分析框架。其关系性视角亦可用于审视精神卫生法中的非自愿住院标准与算法风险评估的规范限度，具有方法论与制度批判双重价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "危险性",
+          "class": "criminal"
+        },
+        {
+          "name": "刑法理论",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Behavioral Sciences & the Law"
+    },
+    {
+      "title": "CASA, Young, and Affirmative Relief",
+      "titleCN": "CASA, Young, and Affirmative Relief",
+      "url": "https://harvardlawreview.org/print/vol-140/casa-young-and-affirmative-relief/",
+      "date": "2026-12-10",
+      "addedAt": "2026-12-11T15:31:48.523Z",
+      "summaryCN": "本文围绕 Trump v. CASA 案展开，该案认定联邦法院一般缺乏授予普遍性禁令的法定权限，理由是此类禁令在建国时期的衡平法中缺乏充分先例。由于 CASA 的判决在若干重要方面受到限制，其对普遍性救济的实际影响仍有争议。文章进一步结合 Young 案，分析肯定性救济与普遍性禁令之间的关系，探讨联邦法院在衡平法权限内提供肯定性救济的边界与可能路径。",
+      "summaryEN": "",
+      "whyMattersCN": "本文触及联邦司法救济权限的核心争点：普遍性禁令的合法性基础及其与肯定性救济的区分。CASA 判决虽限缩普遍性禁令，但未彻底关闭联邦法院在衡平法传统下给予肯定性救济的空间，这对理解行政机关与司法审查的互动、以及原告寻求全国性救济的策略具有制度意义。对中国法而言，可比较思考行为保全与预防性救济的边界、法院救济权限的法定化程度，以及个案救济与普遍性救济之间的张力。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "普遍性禁令",
+          "class": "constitutional"
+        },
+        {
+          "name": "衡平法救济",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Harvard Law Review"
+    },
+    {
       "title": "The Use of Sexual Grooming by Attorneys in Court",
       "titleCN": "The Use of Sexual Grooming by Attorneys in Court",
       "url": "https://doi.org/10.1002/bsl.70080",
@@ -12608,11 +12723,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-10T14:42:24.529Z",
+    "updatedAt": "2026-12-11T15:32:18.734Z",
     "generator": "ai",
-    "checkedAt": "2026-12-10T14:42:24.529Z"
+    "checkedAt": "2026-12-11T15:32:18.734Z"
   },
   "digests": [
+    {
+      "date": "2026-12-11",
+      "generatedAt": "2026-12-11T15:32:18.728Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "论文重新界定刑法中的危险性概念，批评品格基础、风险基础与混合三种定义，提出以支配为核心的关系性理论：危险性在于行为人对被害人处于控制不足的权力关系中，可干预其本可作出的选择，因而是一种当下状态而非未来风险预测。这为预防性拘禁、保安处分及社会危险性评估的正当性基础提出概念与规范上的质疑。",
+          "refs": [
+            "https://doi.org/10.1002/bsl.70112"
+          ],
+          "relevance": "刑罚与危险性评估的概念基础，可用于量刑与保安处分研究。"
+        },
+        {
+          "text": "报道追踪明尼苏达州两个家庭在联邦移民执法行动后获释于ICE羁押的经历，呈现其在留美抗争与离境之间的选择，以及程序不确定性带来的经济困境、心理创伤与救济途径匮乏。所涉问题包括行政羁押的司法审查、释放条件设定与家庭分离对儿童权益的影响。",
+          "refs": [
+            "https://www.themarshallproject.org/2026/12/11/mn-ice-metro-surge-detain-release"
+          ],
+          "relevance": "涉及羁押与释放机制的实际运作，可为刑事羁押必要性审查研究提供对照材料。"
+        },
+        {
+          "text": "文章讨论美国最高法院判决对下级法院的指导效果，区分两种情形：经完整简报、口头辩论并发布完整意见时指导较多但仍可能不足；在影子案卷上仅以简短命令批准或拒绝中止，不提供理由，使下级法院缺乏指引。这涉及规则传递与裁判说理对统一法律适用的作用。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/guiding-the-lower-courts/"
+          ],
+          "relevance": "法官行为与裁判说理，可用于研究上级法院裁决如何影响下级法院判断。"
+        },
+        {
+          "text": "Just Security专题汇集对国际法院冈比亚诉缅甸案实体判决的分析，涉及《防止及惩治灭绝种族罪公约》的适用、公约义务的域外效力、国家责任认定标准与受害群体权利保护，并从国际公法、人权法与法院程序角度评估判决的规范意义与执行前景。",
+          "refs": [
+            "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "论文围绕Trump v. CASA案展开，该案认定联邦法院一般缺乏授予普遍性禁令的法定权限，理由是该类禁令在建国时期衡平法中缺乏充分先例；因判决在若干方面受限，其实际影响仍有争议。文章结合Young案分析肯定性救济与普遍性禁令的关系及衡平法权限内的可能路径。",
+          "refs": [
+            "https://harvardlawreview.org/print/vol-140/casa-young-and-affirmative-relief/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj",
+        "https://doi.org/10.1002/bsl.70112",
+        "https://www.themarshallproject.org/2026/12/11/mn-ice-metro-surge-detain-release",
+        "https://www.scotusblog.com/2026/12/guiding-the-lower-courts/",
+        "https://harvardlawreview.org/print/vol-140/casa-young-and-affirmative-relief/"
+      ]
+    },
     {
       "date": "2026-12-10",
       "generatedAt": "2026-12-10T14:42:24.522Z",
