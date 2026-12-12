@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Court agrees to hear cases on governmental power in horseracing and disputes over Trump’s appointments of acting U.S. attorneys",
+      "titleCN": "Court agrees to hear cases on governmental power in horseracing and disputes over Trump’s appointments of acting U.S. attorneys",
+      "url": "https://www.scotusblog.com/2026/12/court-agrees-to-hear-cases-on-governmental-power-in-horseracing-and-disputes-over-trumps-appoint/",
+      "date": "2026-12-11",
+      "addedAt": "2026-12-12T14:58:39.073Z",
+      "summaryCN": "美国最高法院同意审理两起涉及联邦政府权力的案件。第一起案件挑战2020年《赛马诚信与安全法》的合宪性，该法旨在统一赛马反兴奋剂与安全监管，并创设私人非营利机构HISA负责规则制定与执行，争议焦点在于国会授权私人机构行使监管权力是否违反宪法。第二起案件涉及特朗普总统在內华达州和纽约州任命代理联邦检察官的合法性争议。最高法院已受理相关调卷申请，将就这些宪政与行政法问题作出裁决。",
+      "summaryEN": "",
+      "whyMattersCN": "两案均触及美国宪政结构的核心问题。赛马案涉及国会能否将监管权力授予私人非营利机构，关乎行政法与授权原则的边界，可能影响众多公私合作监管模式。代理联邦检察官任命争议则涉及总统任命权与联邦检察官任职程序的宪法张力，可能厘清《联邦空缺改革法》的适用边界。对中国法而言，两案分别启发对行业自律组织监管权配置的合法性审查，以及检察官任命程序的规范设计，具有比较法参考价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "最高法院",
+          "class": "constitutional"
+        },
+        {
+          "name": "授权原则",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 9,
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "Trump’s Third Country Deportations Bear No Resemblance to What Happened in the Munaf Case",
+      "titleCN": "Trump’s Third Country Deportations Bear No Resemblance to What Happened in the Munaf Case",
+      "url": "https://www.justsecurity.org/178367/trumps-third-country-deportations-munaf/?utm_source=rss&utm_medium=rss&utm_campaign=trumps-third-country-deportations-munaf",
+      "date": "2026-12-11",
+      "addedAt": "2026-12-12T14:58:39.073Z",
+      "summaryCN": "文章针对特朗普政府将移民遣送至第三国的政策，反驳了其援引最高法院Munaf v. Geren案判决作为法律依据的主张。作者指出，Munaf案涉及美国军方在伊拉克对在押人员移交外国当局的裁量权，与国土安全部驱逐移民的第三国遣返程序在宪法与制定法框架上存在根本差异，Munaf案并不支持当前政策。文章通过比较两案的法律语境，论证第三国遣返须受移民法程序保障与宪法正当程序约束。",
+      "summaryEN": "",
+      "whyMattersCN": "该文触及第三国遣返的合法性边界，涉及移民法、宪法正当程序与行政裁量权的交叉。Munaf案常被行政分支援引以主张外交与军事领域的高度司法尊重，但作者区分了军事移交与民事移民驱逐，强调后者须遵守《移民与国籍法》的法定程序及宪法保障。这对理解美国第三国遣返诉讼、行政权扩张的司法审查标准具有直接意义，也为比较法上审视遣返目的地保障与不推回原则提供参照。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "第三国遣返",
+          "class": "constitutional"
+        },
+        {
+          "name": "移民法",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "Just Security"
+    },
+    {
+      "title": "Judge strikes Mangione’s double jeopardy defense, opens path for state trial",
+      "titleCN": "Judge strikes Mangione’s double jeopardy defense, opens path for state trial",
+      "url": "https://www.abajournal.com/news/article/mangiones-double-jeopardy-defense-rejected-by-judge/",
+      "date": "2026-12-11",
+      "addedAt": "2026-12-12T14:58:39.073Z",
+      "summaryCN": "纽约法官裁定，路易吉·曼吉奥内不能以双重危险为由阻止州法院对其谋杀联合健康保险公司CEO布莱恩·汤普森的审判。曼吉奥内此前在联邦法院认罪，但州谋杀指控涉及不同法益，法官认为联邦与州的双重主权原则允许州方继续追诉。该裁决为州审判扫清程序障碍，案件将进入实体审理阶段。",
+      "summaryEN": "",
+      "whyMattersCN": "该裁决重申了双重危险条款不禁止联邦与州就同一行为分别追诉的双重主权原则，对理解美国联邦制下刑事管辖权的并行行使具有典型意义。同时，案件涉及企业高管遇害与公众对医保行业的争议，州审判可能引发对陪审团选任、审前 publicity 及死刑适用等问题的进一步讨论。对中国法而言，可比较研究一事不再理原则在单一制与联邦制下的不同制度安排，以及跨法域追诉协调机制。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "双重危险",
+          "class": "criminal"
+        },
+        {
+          "name": "联邦制",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 8,
+      "source": "ABA Journal"
+    },
+    {
       "title": "Freed From ICE Custody, They Faced a Difficult Choice: Stay and Fight or Leave",
       "titleCN": "Freed From ICE Custody, They Faced a Difficult Choice: Stay and Fight or Leave",
       "url": "https://www.themarshallproject.org/2026/12/11/mn-ice-metro-surge-detain-release",
@@ -7983,6 +8052,52 @@
   ],
   "research": [
     {
+      "title": "Legal Professionals Use an Implicit Checklist to Assess Expert Witness Credibility",
+      "titleCN": "Legal Professionals Use an Implicit Checklist to Assess Expert Witness Credibility",
+      "url": "https://doi.org/10.1002/bsl.70089",
+      "date": "2026-12-08",
+      "addedAt": "2026-12-12T14:58:49.964Z",
+      "summaryCN": "该研究通过在线调查比较法律专业人士（n=122）与普通民众（n=109）对专家证人可信度的判断标准。两组对22项描述专家特征的标准进行重要性评分，这些标准以积极或消极措辞呈现。结果显示九项标准存在显著组间差异，其余标准则达成一致。研究表明法律专业人士可能使用隐性清单评估专家证人可信度，且与普通民众的认知存在系统性分歧，这对专家证言的可采性判断和事实认定具有潜在影响。",
+      "summaryEN": "",
+      "whyMattersCN": "该研究直接触及专家证言可信度评估这一证据法核心问题，揭示了法律专业人士与普通民众在判断标准上的认知差异，对完善专家证言可采性规则具有参考价值。中国民事诉讼法与刑事诉讼法均涉及鉴定意见的审查判断，但缺乏对法律人隐性判断标准的实证考察。该研究的方法论可为我国鉴定意见采信机制的实证研究提供借鉴，并启发对法官与陪审员（或人民陪审员）在专家证据评估中角色分工的制度反思。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "专家证人",
+          "class": ""
+        },
+        {
+          "name": "证据法",
+          "class": ""
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Behavioral Sciences & the Law"
+    },
+    {
+      "title": "Assessing Risk for Violent Extremism: Formulation, Theory, and Sensemaking",
+      "titleCN": "Assessing Risk for Violent Extremism: Formulation, Theory, and Sensemaking",
+      "url": "https://doi.org/10.1002/bsl.70090",
+      "date": "2026-12-08",
+      "addedAt": "2026-12-12T14:58:49.964Z",
+      "summaryCN": "本文探讨暴力极端主义背景下基于理论的风险形成（formulation）方法。文章重申了在个案中运用形成方法组织信息、揭示风险关键驱动因素与缓解因素的必要性，并聚焦于如何将情境行动理论与计划行为理论等循证理论应用于将关键操作要素整合为关于个体暴力极端主义风险的解释性陈述的过程。文章通过理论示例展示了从信息组织到风险解释的转化路径，为暴力极端主义风险评估提供了理论驱动的分析框架。",
+      "summaryEN": "",
+      "whyMattersCN": "该文对暴力极端主义风险评估的方法论具有重要推进意义。其核心贡献在于将循证理论系统嵌入风险形成过程，弥补了传统精算工具在个案解释力上的不足，有助于提升风险评估的透明性与可辩护性。对我国反恐法治实践而言，该框架可为极端主义风险评估中的理论依据与个案说理提供比较法参考，尤其在涉及限制人身自由等干预措施时，强化风险评估的规范性与可审查性。同时，其强调理论驱动与个案解释相结合的研究路径，对国内相关实证研究的方法论改进亦有启发。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "暴力极端主义",
+          "class": "criminal"
+        },
+        {
+          "name": "风险评估",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Behavioral Sciences & the Law"
+    },
+    {
       "title": "Defining Dangerousness as Domination",
       "titleCN": "Defining Dangerousness as Domination",
       "url": "https://doi.org/10.1002/bsl.70112",
@@ -12723,11 +12838,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-11T15:32:18.734Z",
+    "updatedAt": "2026-12-12T14:59:05.608Z",
     "generator": "ai",
-    "checkedAt": "2026-12-11T15:32:18.734Z"
+    "checkedAt": "2026-12-12T14:59:05.608Z"
   },
   "digests": [
+    {
+      "date": "2026-12-12",
+      "generatedAt": "2026-12-12T14:59:05.601Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "研究比较法律专业人士与普通民众对专家证人可信度的判断标准，发现九项标准存在显著组间差异，其余标准一致，提示法律人可能使用隐性清单评估专家证言。这涉及专家证言可采性与事实认定的证据法问题。",
+          "refs": [
+            "https://doi.org/10.1002/bsl.70089"
+          ],
+          "relevance": "关涉法官对专家证据的判断方式，可为司法行为与法律实证研究提供材料。"
+        },
+        {
+          "text": "纽约法官裁定曼吉奥内不得以双重危险为由阻止州法院审理谋杀案，理由是联邦与州的双重主权原则允许并行追诉。该裁决涉及一事不再理原则在联邦制下的适用范围及跨法域追诉协调。",
+          "refs": [
+            "https://www.abajournal.com/news/article/mangiones-double-jeopardy-defense-rejected-by-judge/"
+          ],
+          "relevance": "涉及刑事追诉程序与法院裁决，可为刑事司法研究提供比较材料。"
+        },
+        {
+          "text": "论文讨论暴力极端主义风险评估的理论形成方法，主张将情境行动理论与计划行为理论嵌入个案风险解释，以弥补精算工具解释力不足，提升评估的透明性与可辩护性。这涉及限制人身自由措施中风险评估的规范性与可审查性。",
+          "refs": [
+            "https://doi.org/10.1002/bsl.70090"
+          ],
+          "relevance": "关涉风险评估与干预措施，可为刑事司法与矫正研究提供方法论参考。"
+        },
+        {
+          "text": "美国最高法院受理两案：一是赛马法授权私人非营利机构行使监管权是否违宪，二是总统任命代理联邦检察官的合法性争议。两案分别涉及授权原则的边界与检察官任命程序的宪法张力。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/court-agrees-to-hear-cases-on-governmental-power-in-horseracing-and-disputes-over-trumps-appoint/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "文章反驳特朗普政府援引Munaf案为第三国遣返政策辩护的主张，指出该案涉及军事移交裁量权，与民事移民驱逐在宪法与制定法框架上根本不同，第三国遣返须受移民法程序与正当程序约束。",
+          "refs": [
+            "https://www.justsecurity.org/178367/trumps-third-country-deportations-munaf/?utm_source=rss&utm_medium=rss&utm_campaign=trumps-third-country-deportations-munaf"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.scotusblog.com/2026/12/court-agrees-to-hear-cases-on-governmental-power-in-horseracing-and-disputes-over-trumps-appoint/",
+        "https://www.justsecurity.org/178367/trumps-third-country-deportations-munaf/?utm_source=rss&utm_medium=rss&utm_campaign=trumps-third-country-deportations-munaf",
+        "https://www.abajournal.com/news/article/mangiones-double-jeopardy-defense-rejected-by-judge/",
+        "https://doi.org/10.1002/bsl.70089",
+        "https://doi.org/10.1002/bsl.70090"
+      ]
+    },
     {
       "date": "2026-12-11",
       "generatedAt": "2026-12-11T15:32:18.728Z",
