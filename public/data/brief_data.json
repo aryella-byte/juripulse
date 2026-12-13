@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "The Future of the Death Penalty, As Seen in Ohio",
+      "titleCN": "The Future of the Death Penalty, As Seen in Ohio",
+      "url": "https://www.themarshallproject.org/2026/12/12/ohio-death-penalty-us-dewine",
+      "date": "2026-12-12",
+      "addedAt": "2026-12-13T13:42:35.832Z",
+      "summaryCN": "《马歇尔项目》2026年12月12日报道，以俄亥俄州为观察窗口分析死刑的未来走向。摘要指出，未来数月多个州可能启动大规模死刑减刑，或通过废除死刑的法案。报道聚焦州级立法与行政减刑机制的互动，梳理俄亥俄州近年死刑适用萎缩、执行暂停与跨党派推动废除的态势，并对比其他州的类似动向，呈现美国死刑政策在州层面加速收缩的最新进展。",
+      "summaryEN": "",
+      "whyMattersCN": "该报道触及美国联邦制下死刑的制度性收缩：州长行政减刑权、州立法废除法案与第八修正案禁止残酷异常刑罚判例之间的互动，直接关系死刑适用的合宪性边界与程序保障。俄亥俄州的大规模减刑若落地，将影响死囚救济途径、量刑复审标准与被害人权利程序，并为比较法上讨论死刑存废的立法与行政路径提供样本。对中国死刑政策研究而言，其关于减刑程序、民意与跨党派立法的经验，可用于比较分析限制死刑适用的制度工具与司法审查强度。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "死刑",
+          "class": "criminal"
+        },
+        {
+          "name": "州级立法",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "source": "The Marshall Project"
+    },
+    {
+      "title": "Arkansas attorneys suspended in bar exam scandal want answers",
+      "titleCN": "Arkansas attorneys suspended in bar exam scandal want answers",
+      "url": "https://www.abajournal.com/news/article/arkansas-attorneys-suspended-in-bar-exam-scandal-want-answers/",
+      "date": "2026-12-10",
+      "addedAt": "2026-12-13T13:42:35.832Z",
+      "summaryCN": "阿肯色州数十名律师因律师资格考试结果被指遭操纵而面临执业暂停，他们要求当局给出解释。该事件涉及州律师资格考试的管理与评分程序，以及律师执业许可的监管机制。受影响律师质疑暂停依据与程序正当性，事件已引发对考试诚信与许可机构问责的讨论。最新进展是受影响律师正寻求说明，可能引发行政或司法挑战。",
+      "summaryEN": "",
+      "whyMattersCN": "该事件触及律师执业许可这一法定准入制度的程序正当性与监管问责。律师资格考试评分操纵若属实，将动摇许可决定的合法性基础，涉及行政法上的正当程序、听证权与信赖保护。对中国法而言，可比较司法考试与律师执业许可的复核、申诉与信息公开机制，提示许可机关应建立评分复核、异议处理与责任追究制度，避免以结果瑕疵直接剥夺已获资格者的执业权利。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "律师执业许可",
+          "class": ""
+        },
+        {
+          "name": "正当程序",
+          "class": ""
+        }
+      ],
+      "quality_score": 7,
+      "source": "ABA Journal"
+    },
+    {
+      "title": "Law students pass on first-choice schools because of federal loan caps, new survey finds",
+      "titleCN": "Law students pass on first-choice schools because of federal loan caps, new survey finds",
+      "url": "https://www.abajournal.com/news/article/law-students-are-passing-on-first-choice-schools-due-to-federal-loan-caps-survey-finds/",
+      "date": "2026-12-10",
+      "addedAt": "2026-12-13T13:42:35.832Z",
+      "summaryCN": "美国律师协会期刊报道，一项新调查显示，法学生因学费成本与联邦贷款上限而放弃首选法学院。调查发现，贷款额度限制改变了学生的择校决策，使部分学生转向费用更低的院校。该研究聚焦联邦学生贷款政策对法学教育入学选择的影响，揭示了贷款上限作为监管工具在高等教育市场中的行为效应，并引发对法学教育可负担性与入学机会公平的讨论。",
+      "summaryEN": "",
+      "whyMattersCN": "该调查直接触及美国联邦学生贷款上限这一监管工具对法学教育入学决策的塑造作用，涉及高等教育资助制度与职业准入公平。贷款上限作为财政监管手段，实质上影响法学院生源结构与法律服务市场的人才分布，可能加剧低收入学生进入高成本法学院的障碍。对中国法而言，可比较助学贷款额度设计与法学教育成本分担机制，反思贷款政策如何影响法律职业入口的公平性，以及监管规则对教育选择行为的隐性引导效应。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "联邦学生贷款",
+          "class": ""
+        },
+        {
+          "name": "法学教育",
+          "class": ""
+        }
+      ],
+      "quality_score": 7,
+      "source": "ABA Journal"
+    },
+    {
       "title": "Court agrees to hear cases on governmental power in horseracing and disputes over Trump’s appointments of acting U.S. attorneys",
       "titleCN": "Court agrees to hear cases on governmental power in horseracing and disputes over Trump’s appointments of acting U.S. attorneys",
       "url": "https://www.scotusblog.com/2026/12/court-agrees-to-hear-cases-on-governmental-power-in-horseracing-and-disputes-over-trumps-appoint/",
@@ -8052,6 +8121,52 @@
   ],
   "research": [
     {
+      "title": "State Constitutional Amendments and the Dynamics of Democratic Change",
+      "titleCN": "State Constitutional Amendments and the Dynamics of Democratic Change",
+      "url": "https://nyulawreview.org/issues/volume-101-number-4/state-constitutional-amendments-and-the-dynamics-of-democratic-change/",
+      "date": "2026-10-30",
+      "addedAt": "2026-12-13T13:42:44.394Z",
+      "summaryCN": "该文为纽约大学法学院 Brennan 讲座讲稿，聚焦州宪法修正机制与民主变迁的动态关系。文章考察州宪法修正的多种路径（立法提案、公民创制、制宪会议等）如何影响民主制度的回应性与稳定性，论证修正程序的制度设计本身塑造了民主变革的速度、方向与可逆性。核心主张是州宪法修正并非单纯技术性程序，而是民主自我更新与反多数约束之间的结构性调节器。文章结合各州实践比较不同修正路径的民主后果，提出应重视修正程序设计的宪法意义。",
+      "summaryEN": "",
+      "whyMattersCN": "该文对州宪法修正程序的类型化分析，为理解民主制度自我修正能力提供了中层理论框架。其比较各州立法提案、公民创制与制宪会议路径的民主后果，可启发中国法语境下对宪法修改程序、民意吸纳机制与制度稳定性的讨论。研究方法上以制度比较与规范分析为主，强调程序设计的宪法意涵，对比较宪法与立法学研究有参考价值。但作为讲座讲稿，实证深度与系统性论证可能有限，需结合正式论文进一步验证。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "州宪法",
+          "class": "constitutional"
+        },
+        {
+          "name": "宪法修正",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "NYU Law Review"
+    },
+    {
+      "title": "A gendered journey to crime: Routine activities, types of businesses, and neighborhood context",
+      "titleCN": "A gendered journey to crime: Routine activities, types of businesses, and neighborhood context",
+      "url": "https://doi.org/10.1111/1745-9125.70052",
+      "date": "2026-11-06",
+      "addedAt": "2026-12-13T13:42:44.394Z",
+      "summaryCN": "该论文基于佛罗里达州圣彼得堡市3000余起盗窃逮捕数据，运用离散选择模型，检验性别化的日常活动模式与风险感知如何影响男女犯罪人的作案地点选择及出行距离。研究重点考察零售店、杂货店、便利店等可能差异化吸引男女的商业设施是否塑造犯罪地点，以及社区社会结构特征在其中的调节作用。结论揭示女性与男性在犯罪出行距离和目标选择上存在系统性差异，商业环境与邻里语境共同构成性别化的犯罪机会结构。",
+      "summaryEN": "",
+      "whyMattersCN": "该研究将日常活动理论与性别视角结合，推进了犯罪地理学对环境犯罪学的理论细化，对理解犯罪机会的性别分层具有方法示范意义。对中国而言，城市商业空间规划与社区治安防控长期忽视性别差异化的风险感知与出行模式，本研究提示公安机关在犯罪热点预测与防控资源配置中应纳入性别维度，避免以男性犯罪模式简单外推。同时，离散选择模型在犯罪地点选择研究中的应用，为国内实证犯罪学提供了可借鉴的分析框架，有助于推动基于微观地点数据的犯罪治理精细化。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "日常活动理论",
+          "class": "criminal"
+        },
+        {
+          "name": "性别与犯罪",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Criminology"
+    },
+    {
       "title": "Legal Professionals Use an Implicit Checklist to Assess Expert Witness Credibility",
       "titleCN": "Legal Professionals Use an Implicit Checklist to Assess Expert Witness Credibility",
       "url": "https://doi.org/10.1002/bsl.70089",
@@ -12838,11 +12953,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-12T14:59:05.608Z",
+    "updatedAt": "2026-12-13T13:43:00.423Z",
     "generator": "ai",
-    "checkedAt": "2026-12-12T14:59:05.608Z"
+    "checkedAt": "2026-12-13T13:43:00.423Z"
   },
   "digests": [
+    {
+      "date": "2026-12-13",
+      "generatedAt": "2026-12-13T13:43:00.417Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "《马歇尔项目》以俄亥俄州为窗口报道美国死刑政策的州层面收缩：多个州可能启动大规模减刑或通过废除死刑法案，俄亥俄州呈现死刑适用萎缩、执行暂停与跨党派推动废除的态势。报道涉及州长行政减刑权、州立法废除与第八修正案判例的互动，关系死刑适用的合宪性边界、死囚救济途径与量刑复审标准。",
+          "refs": [
+            "https://www.themarshallproject.org/2026/12/12/ohio-death-penalty-us-dewine"
+          ],
+          "relevance": "涉及死刑减刑与刑罚收缩的州级制度实践，可为量刑与刑罚研究提供比较材料。"
+        },
+        {
+          "text": "《Criminology》论文基于佛罗里达州圣彼得堡市3000余起盗窃逮捕数据，用离散选择模型检验性别化的日常活动模式与风险感知如何影响男女犯罪人的作案地点选择与出行距离，发现零售店、杂货店、便利店等商业设施与社区结构共同构成性别化的犯罪机会结构。研究提示犯罪热点预测与防控资源配置应纳入性别维度。",
+          "refs": [
+            "https://doi.org/10.1111/1745-9125.70052"
+          ],
+          "relevance": "属法律实证研究，其离散选择模型与微观地点数据可用于犯罪地点选择与治安资源配置分析。"
+        },
+        {
+          "text": "ABA Journal 报道，一项新调查显示美国法学生因学费成本与联邦贷款上限而放弃首选法学院，转向费用更低的院校。贷款上限作为财政监管工具改变了学生的择校决策，影响法学院生源结构与法律服务市场的人才分布，并引发对法学教育可负担性与入学机会公平的讨论。",
+          "refs": [
+            "https://www.abajournal.com/news/article/law-students-are-passing-on-first-choice-schools-due-to-federal-loan-caps-survey-finds/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "阿肯色州数十名律师因律师资格考试结果被指遭操纵而面临执业暂停，受影响律师要求当局说明暂停依据与程序正当性，事件涉及考试管理与评分程序及许可机构的问责，可能引发行政或司法挑战。评分操纵若属实将动摇许可决定的合法性基础，涉及正当程序、听证权与信赖保护。",
+          "refs": [
+            "https://www.abajournal.com/news/article/arkansas-attorneys-suspended-in-bar-exam-scandal-want-answers/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "NYU Law Review 刊载的 Brennan 讲座讲稿考察州宪法修正的多种路径（立法提案、公民创制、制宪会议）如何影响民主制度的回应性与稳定性，主张修正程序的设计本身塑造民主变革的速度、方向与可逆性，是民主自我更新与反多数约束之间的结构性调节器。文章比较各州实践的民主后果，强调修正程序设计的宪法意义。",
+          "refs": [
+            "https://nyulawreview.org/issues/volume-101-number-4/state-constitutional-amendments-and-the-dynamics-of-democratic-change/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.themarshallproject.org/2026/12/12/ohio-death-penalty-us-dewine",
+        "https://www.abajournal.com/news/article/arkansas-attorneys-suspended-in-bar-exam-scandal-want-answers/",
+        "https://www.abajournal.com/news/article/law-students-are-passing-on-first-choice-schools-due-to-federal-loan-caps-survey-finds/",
+        "https://nyulawreview.org/issues/volume-101-number-4/state-constitutional-amendments-and-the-dynamics-of-democratic-change/",
+        "https://doi.org/10.1111/1745-9125.70052"
+      ]
+    },
     {
       "date": "2026-12-12",
       "generatedAt": "2026-12-12T14:59:05.601Z",
