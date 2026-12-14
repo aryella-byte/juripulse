@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "A collision between markets: The Kalshi litigation before the court",
+      "titleCN": "A collision between markets: The Kalshi litigation before the court",
+      "url": "https://www.scotusblog.com/2026/12/a-collision-between-markets-the-kalshi-litigation-before-the-court/",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-14T14:40:15.555Z",
+      "summaryCN": "美国最高法院将于2027年初决定是否受理Kalshi与Polymarket等在线体育预测市场诉讼。争议焦点是联邦商品期货交易委员会对预测市场的管辖权限，以及联邦体育博彩禁令是否适用于此类平台。截至2026年5月，全球预测市场月交易量已超240亿美元。该案还涉及联邦法院对专业行政机构的尊重程度，以及联邦与州监管权限的宪法分配。",
+      "summaryEN": "",
+      "whyMattersCN": "此案可能重塑美国预测市场的联邦监管框架，直接影响CFTC与州博彩监管机构之间的权限划分。核心争点包括行政法上的Chevron尊重原则在预测市场领域的适用边界，以及联邦体育博彩禁令与商品交易法之间的法律冲突。若最高法院受理，将为数字资产与新兴金融产品的联邦优先权问题提供重要判例指引，对中国在跨境数字交易监管、金融创新与地方监管协调方面具有比较法参考价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "预测市场",
+          "class": "constitutional"
+        },
+        {
+          "name": "行政法",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "Beyond the Purse: How Congress Can Restrain Trump’s War with Iran",
+      "titleCN": "Beyond the Purse: How Congress Can Restrain Trump’s War with Iran",
+      "url": "https://www.justsecurity.org/177239/how-congress-end-trump-war-iran/?utm_source=rss&utm_medium=rss&utm_campaign=how-congress-end-trump-war-iran",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-14T14:40:15.555Z",
+      "summaryCN": "Just Security 刊文讨论美国国会在总统对伊朗动武问题上可采取的十项制衡措施，核心在于超越传统财政拨款权，综合运用战争权力决议、授权立法、监督听证、情报共享条件、军售审查与外交拨款限制等工具。文章主张这些措施相互强化，既对白宫形成持续压力，也为谈判结束伊朗战争创造外交空间，实质是探讨国会如何在宪法战争权分配中从被动拨款者转为主动约束者。",
+      "summaryEN": "",
+      "whyMattersCN": "该文触及美国宪法第一条与第二条之间战争权分配的核心争议，即国会能否以及如何通过非拨款手段约束总统单方面动武。其价值在于系统梳理战争权力决议、授权使用武力立法、情报监督与军售审查等制度工具的组合运用，对研究行政权扩张下的立法制衡具有比较法意义。对中国法而言，可启发对重大军事行动决策程序、全国人大监督权与预算控制之外的非财政约束机制的讨论，也提示立法机关在国家安全领域事前授权与事后问责的制度设计问题。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "战争权",
+          "class": "constitutional"
+        },
+        {
+          "name": "国会监督",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 6,
+      "source": "Just Security"
+    },
+    {
+      "title": "Case About Alabama’s Chaotic Prisons Reaches Settlement",
+      "titleCN": "Case About Alabama’s Chaotic Prisons Reaches Settlement",
+      "url": "https://www.themarshallproject.org/2026/11/23/court-alabama-prison-trial-justice",
+      "date": "2026-11-23",
+      "addedAt": "2026-12-14T14:40:15.555Z",
+      "summaryCN": "美国司法部自2019年起调查阿拉巴马州监狱系统，指控其存在系统性虐待在押人员问题。此后逾1700名在押人员死亡。该案历经多年诉讼后达成和解，涉及州监狱医疗照护、暴力防控与监管条件等争议。和解协议的具体条款尚未完整公开，但标志着联邦对州监狱系统的结构性监督进入执行阶段。",
+      "summaryEN": "",
+      "whyMattersCN": "本案体现联邦法院对州监狱系统的结构性救济路径：司法部依据宪法第八修正案及联邦民权法提起诉讼，法院通过同意令或和解协议对监狱医疗、人员配置、暴力防控等设定可执行的整改标准与监督机制。其制度意义在于展示联邦行政调查、司法监督与州矫正机构治理之间的互动，以及同意令如何将抽象宪法义务转化为可核查的运营指标。对中国法而言，可比较刑事执行场所检察监督、在押人员健康权保障及监管场所条件改善的制度设计。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "监狱改革",
+          "class": "constitutional"
+        },
+        {
+          "name": "第八修正案",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "The Marshall Project"
+    },
+    {
       "title": "The Future of the Death Penalty, As Seen in Ohio",
       "titleCN": "The Future of the Death Penalty, As Seen in Ohio",
       "url": "https://www.themarshallproject.org/2026/12/12/ohio-death-penalty-us-dewine",
@@ -8121,6 +8190,52 @@
   ],
   "research": [
     {
+      "title": "“A Settlement with Myself”: Can The President Sue The United States In An Article III Court?",
+      "titleCN": "“A Settlement with Myself”: Can The President Sue The United States In An Article III Court?",
+      "url": "https://pennlawreview.com/2026/12/14/a-settlement-with-myself-can-the-president-sue-the-united-states-in-an-article-iii-court/",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-14T14:40:26.446Z",
+      "summaryCN": "本文追问总统能否以原告身份在第三条法院起诉美国，并以特朗普诉国税局案为切入点：该案索赔百亿美元隐私损害赔偿，109天内无律师代表美国政府应诉，最终以私下宣布的和解设立17.76亿美元基金并赋予总统永久审计豁免。文章由此分析第三条司法权、主权豁免与行政伦理规则，指出此类诉讼可能使总统同时充当原告、被告与和解决定者，形成自我和解。",
+      "summaryEN": "",
+      "whyMattersCN": "该文触及第三条司法权、主权豁免、政府律师应诉义务与行政伦理之间的制度缝隙，具体涉及总统作为原告起诉联邦机构时，司法部是否必须代表美国应诉、法院能否在无对抗辩论下批准和解，以及和解条款是否构成对总统的永久性审计豁免。其比较法价值在于提示中国法下行政相对人起诉行政机关、检察机关参与公益诉讼及和解协议司法审查等机制的设计，如何避免原告与被告实质同一或和解缺乏对抗性。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "总统诉讼",
+          "class": "constitutional"
+        },
+        {
+          "name": "主权豁免",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Penn Law Review"
+    },
+    {
+      "title": "Selling the Rule of Law",
+      "titleCN": "Selling the Rule of Law",
+      "url": "https://pennlawreview.com/2026/12/14/selling-the-rule-of-law/",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-14T14:40:26.446Z",
+      "summaryCN": "该文以美国全国代表性调查实验为基础，考察公众对法治的支持如何受政治极化与制度信任分化的影响。论文将高层面对法治的挑战与持续存在的民事司法可及性危机并置，提出公众作为法律机构屏障的角色日益关键，但极化正在侵蚀这一基础。研究通过实验设计检验不同信息框架下公众对法治及相关制度的态度变化，为理解公众法治支持的构成条件与脆弱性提供实证证据，并讨论其对法律机构正当性与司法改革的意义。",
+      "summaryEN": "",
+      "whyMattersCN": "该文的方法论价值在于以全国代表性调查实验识别公众法治支持的因果机制，而非依赖横截面态度测量，可为司法信任研究提供可复制的实验范式。制度层面，它直接关联民事司法可及性危机与法院正当性，对法律援助制度设计、司法公开与公众沟通策略具有参考意义。比较法上，其关于极化条件下制度信任分化的发现，可启发中国在司法公信力建设、法治宣传教育效果评估及多元纠纷解决机制中的公众参与研究，提示需关注信息框架对制度评价的塑造作用。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "法治",
+          "class": "constitutional"
+        },
+        {
+          "name": "公众态度",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Penn Law Review"
+    },
+    {
       "title": "State Constitutional Amendments and the Dynamics of Democratic Change",
       "titleCN": "State Constitutional Amendments and the Dynamics of Democratic Change",
       "url": "https://nyulawreview.org/issues/volume-101-number-4/state-constitutional-amendments-and-the-dynamics-of-democratic-change/",
@@ -12953,11 +13068,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-13T13:43:00.423Z",
+    "updatedAt": "2026-12-14T14:40:40.389Z",
     "generator": "ai",
-    "checkedAt": "2026-12-13T13:43:00.423Z"
+    "checkedAt": "2026-12-14T14:40:40.389Z"
   },
   "digests": [
+    {
+      "date": "2026-12-14",
+      "generatedAt": "2026-12-14T14:40:40.381Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "阿拉巴马州监狱系统在联邦司法部多年调查与诉讼后达成和解，涉及在押人员医疗照护、暴力防控与监管条件；逾1700名在押人员死亡。该案展示联邦法院以同意令或和解协议设定可执行整改标准与监督机制，将宪法义务转化为可核查的运营指标。",
+          "refs": [
+            "https://www.themarshallproject.org/2026/11/23/court-alabama-prison-trial-justice"
+          ],
+          "relevance": "监狱与矫正方向：联邦结构性救济与同意令监督机制的材料。"
+        },
+        {
+          "text": "Penn Law Review 以全国代表性调查实验考察公众法治支持如何受政治极化与制度信任分化影响，将高层对法治的挑战与民事司法可及性危机并置，检验不同信息框架下公众态度的变化。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/14/selling-the-rule-of-law/"
+          ],
+          "relevance": "公众对司法公正的感知方向：调查实验设计与法治支持因果机制的材料。"
+        },
+        {
+          "text": "Penn Law Review 追问总统能否以原告身份在第三条法院起诉美国，以特朗普诉国税局案为切入点：109天内无律师代表美国政府应诉，最终以私下宣布的和解设立基金并赋予总统永久审计豁免，形成原告、被告与和解决定者同一的局面。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/14/a-settlement-with-myself-can-the-president-sue-the-united-states-in-an-article-iii-court/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "美国最高法院将于2027年初决定是否受理Kalshi与Polymarket等在线体育预测市场诉讼，争点为CFTC对预测市场的管辖权限及联邦体育博彩禁令是否适用，并涉及联邦法院对专业行政机构的尊重程度与联邦、州监管权限分配。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/a-collision-between-markets-the-kalshi-litigation-before-the-court/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Just Security 刊文梳理国会在总统对伊朗动武问题上可采取的十项制衡措施，主张超越财政拨款权，综合运用战争权力决议、授权立法、监督听证、情报共享条件与军售审查等工具，使国会从被动拨款者转为主动约束者。",
+          "refs": [
+            "https://www.justsecurity.org/177239/how-congress-end-trump-war-iran/?utm_source=rss&utm_medium=rss&utm_campaign=how-congress-end-trump-war-iran"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.scotusblog.com/2026/12/a-collision-between-markets-the-kalshi-litigation-before-the-court/",
+        "https://www.themarshallproject.org/2026/11/23/court-alabama-prison-trial-justice",
+        "https://pennlawreview.com/2026/12/14/a-settlement-with-myself-can-the-president-sue-the-united-states-in-an-article-iii-court/",
+        "https://pennlawreview.com/2026/12/14/selling-the-rule-of-law/",
+        "https://www.justsecurity.org/177239/how-congress-end-trump-war-iran/?utm_source=rss&utm_medium=rss&utm_campaign=how-congress-end-trump-war-iran"
+      ]
+    },
     {
       "date": "2026-12-13",
       "generatedAt": "2026-12-13T13:43:00.417Z",
