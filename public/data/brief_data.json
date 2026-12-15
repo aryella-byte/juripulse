@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Court declines to hear cases on Ten Commandments in public schools",
+      "titleCN": "Court declines to hear cases on Ten Commandments in public schools",
+      "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-15T19:44:01.106Z",
+      "summaryCN": "美国最高法院于2026年12月14日拒绝受理得克萨斯州和路易斯安那州关于公立学校教室须展示《十诫》的法律合宪性争议，未推翻第五巡回上诉法院维持该等法律效力的裁决。同日，法院亦未对包括特朗普就E·让·卡罗尔诽谤案8300万美元赔偿判决提出的上诉在内的多项高关注度调卷申请采取行动。",
+      "summaryEN": "",
+      "whyMattersCN": "该拒绝受理决定使第五巡回法院的立场成为事实上的终局规则，即州法要求公立学校展示《十诫》在相关巡回区内暂可继续执行，但并未确立全国性宪法标准，其他巡回区仍可能作出相反认定，形成地区分裂。其制度意义在于凸显最高法院通过拒绝调卷对政教分离条款争议的沉默策略，以及下级法院在公立教育宗教表达问题上的实际裁量空间。对中国法比较研究而言，可观察教育场所宗教符号展示与未成年人宗教自由、国家中立义务之间的张力，以及司法审查介入时机与门槛。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "最高法院",
+          "class": "constitutional"
+        },
+        {
+          "name": "政教分离",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "Senator Durbin Introduces Justice for Victims of Atrocities Act",
+      "titleCN": "Senator Durbin Introduces Justice for Victims of Atrocities Act",
+      "url": "https://www.justsecurity.org/178772/senator-durbin-justice-victims-atrocities-act/?utm_source=rss&utm_medium=rss&utm_campaign=senator-durbin-justice-victims-atrocities-act",
+      "date": "2026-12-15",
+      "addedAt": "2026-12-15T19:44:01.106Z",
+      "summaryCN": "美国参议员德宾提出《暴行受害者正义法案》（JVAA），拟将危害人类罪纳入联邦刑法，并为特定人权侵害创设明示民事诉讼请求权。该法案若通过，将填补美国联邦法缺乏危害人类罪罪名的空白，使联邦检察官可直接追诉此类犯罪，同时为受害者提供在联邦法院起诉侵权者的法定依据，改变目前主要依赖《酷刑受害者保护法》等有限路径的格局。",
+      "summaryEN": "",
+      "whyMattersCN": "该法案具有明确的刑事与民事诉讼制度增量：一方面将危害人类罪法典化，可能影响联邦法院对国际刑法罪名的适用与解释，并与《外国主权豁免法》《酷刑受害者保护法》等既有机制形成衔接或张力；另一方面创设明示诉权，涉及普遍管辖、属人管辖与不方便法院原则的适用边界。对中国法而言，可比较观察危害人类罪入刑与受害者民事救济的立法技术，以及国内法院处理涉外人权侵权诉讼的管辖权配置。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "危害人类罪",
+          "class": "international"
+        },
+        {
+          "name": "联邦刑法",
+          "class": "international"
+        }
+      ],
+      "quality_score": 7,
+      "source": "Just Security"
+    },
+    {
+      "title": "Judge orders attorneys to pay over $53K for fake citations in Phoenix Suns case",
+      "titleCN": "Judge orders attorneys to pay over $53K for fake citations in Phoenix Suns case",
+      "url": "https://www.abajournal.com/news/article/judge-orders-attorneys-to-pay-53k-for-fake-citations-in-phoenix-suns-case/",
+      "date": "2026-12-15",
+      "addedAt": "2026-12-15T19:44:01.106Z",
+      "summaryCN": "亚利桑那州联邦法官在一起前菲尼克斯太阳队员工诉NBA球队歧视案中，认定代理律师提交了伪造判例引证，裁定相关律所支付超过5.3万美元制裁金。该案凸显生成式人工智能或人工编造引证进入法庭文件的现实风险，法院依据联邦民事诉讼规则第11条对律师的核实义务作出惩戒，明确律师不得依赖未经核验的引证。",
+      "summaryEN": "",
+      "whyMattersCN": "该裁定强化了联邦民事诉讼规则第11条下律师对提交文件真实性的核实义务，将虚假引证从职业伦理问题转化为可量化的金钱制裁，为美国法院处理AI幻觉引证提供了具体裁量范例。对中国法而言，可类比民事诉讼法及律师执业规范中关于证据与法律依据真实性的要求，提示律所建立引证核验与AI使用内控流程；对比较法研究，则提供了制裁标准、金额裁量与责任分配的可观察样本。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "律师制裁",
+          "class": ""
+        },
+        {
+          "name": "虚假引证",
+          "class": ""
+        }
+      ],
+      "quality_score": 7,
+      "source": "ABA Journal"
+    },
+    {
       "title": "A collision between markets: The Kalshi litigation before the court",
       "titleCN": "A collision between markets: The Kalshi litigation before the court",
       "url": "https://www.scotusblog.com/2026/12/a-collision-between-markets-the-kalshi-litigation-before-the-court/",
@@ -22,29 +91,6 @@
       ],
       "quality_score": 8,
       "source": "SCOTUSblog"
-    },
-    {
-      "title": "Beyond the Purse: How Congress Can Restrain Trump’s War with Iran",
-      "titleCN": "Beyond the Purse: How Congress Can Restrain Trump’s War with Iran",
-      "url": "https://www.justsecurity.org/177239/how-congress-end-trump-war-iran/?utm_source=rss&utm_medium=rss&utm_campaign=how-congress-end-trump-war-iran",
-      "date": "2026-12-14",
-      "addedAt": "2026-12-14T14:40:15.555Z",
-      "summaryCN": "Just Security 刊文讨论美国国会在总统对伊朗动武问题上可采取的十项制衡措施，核心在于超越传统财政拨款权，综合运用战争权力决议、授权立法、监督听证、情报共享条件、军售审查与外交拨款限制等工具。文章主张这些措施相互强化，既对白宫形成持续压力，也为谈判结束伊朗战争创造外交空间，实质是探讨国会如何在宪法战争权分配中从被动拨款者转为主动约束者。",
-      "summaryEN": "",
-      "whyMattersCN": "该文触及美国宪法第一条与第二条之间战争权分配的核心争议，即国会能否以及如何通过非拨款手段约束总统单方面动武。其价值在于系统梳理战争权力决议、授权使用武力立法、情报监督与军售审查等制度工具的组合运用，对研究行政权扩张下的立法制衡具有比较法意义。对中国法而言，可启发对重大军事行动决策程序、全国人大监督权与预算控制之外的非财政约束机制的讨论，也提示立法机关在国家安全领域事前授权与事后问责的制度设计问题。",
-      "whyMattersEN": "",
-      "tags": [
-        {
-          "name": "战争权",
-          "class": "constitutional"
-        },
-        {
-          "name": "国会监督",
-          "class": "constitutional"
-        }
-      ],
-      "quality_score": 6,
-      "source": "Just Security"
     },
     {
       "title": "Case About Alabama’s Chaotic Prisons Reaches Settlement",
@@ -8190,6 +8236,52 @@
   ],
   "research": [
     {
+      "title": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
+      "titleCN": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
+      "url": "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-15T19:44:10.077Z",
+      "summaryCN": "本文以圣诞歌曲《奶奶被驯鹿撞倒》及其续作《爷爷要告圣诞老人》为叙事框架，考察虚构侵权故事中的法律问题。论文围绕圣诞老人撞死祖母后，遗属向圣诞老人索赔所涉及的侵权责任、因果关系、损害赔偿及诉讼程序展开分析，借流行文化文本讨论法律如何回应荒诞事实情境，并反思侵权法在虚构叙事中的适用边界与论证方法。",
+      "summaryEN": "",
+      "whyMattersCN": "该文以流行文化中的虚构侵权事件为切入点，属于法律与文学交叉的法学评论，有助于讨论侵权责任构成、因果关系认定和损害赔偿计算在极端假设情境中的适用逻辑。其价值不在于提出新规则，而在于以叙事案例训练法律推理，并提示比较法研究中可借虚构事实检验制度弹性。对中国法而言，可启发侵权法教学与案例方法中对假设性事实的运用，但制度贡献有限。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "侵权法",
+          "class": ""
+        },
+        {
+          "name": "法律与文学",
+          "class": ""
+        }
+      ],
+      "quality_score": 6,
+      "journal": "Penn Law Review"
+    },
+    {
+      "title": "A Right to Resist Masked Arrest",
+      "titleCN": "A Right to Resist Masked Arrest",
+      "url": "https://pennlawreview.com/2026/12/14/a-right-to-resist-masked-arrest/",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-15T19:44:10.077Z",
+      "summaryCN": "论文以第二任特朗普政府时期联邦执法人员隐匿身份、街头抓捕乃至私人冒充执法者绑架的现象为切入点，追问公民在遭遇蒙面逮捕时是否享有抵抗权。文章区分合法与非法执法、真实执法者与冒充者，指出身份隐匿使被逮捕者几乎无法辨别对方性质，进而分析抵抗权的普通法传统、宪法第四修正案与正当程序约束，并评估对蒙面执法施加身份披露义务的规范路径。",
+      "summaryEN": "",
+      "whyMattersCN": "该文触及美国第四修正案搜查扣押、普通法抵抗非法逮捕传统与联邦执法问责的制度交叉点，对蒙面执法是否构成可抵抗的非法侵害提出规范判断，并涉及私人冒充执法者的刑事责任与联邦执法人员身份披露的监管设计。其比较法价值在于：中国法上警察执法须出示证件、表明身份，可借此反思身份隐匿与公民抵抗权、执法合法性推定之间的张力，以及执法记录与问责机制如何替代私力救济。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "抵抗权",
+          "class": "constitutional"
+        },
+        {
+          "name": "蒙面执法",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Penn Law Review"
+    },
+    {
       "title": "“A Settlement with Myself”: Can The President Sue The United States In An Article III Court?",
       "titleCN": "“A Settlement with Myself”: Can The President Sue The United States In An Article III Court?",
       "url": "https://pennlawreview.com/2026/12/14/a-settlement-with-myself-can-the-president-sue-the-united-states-in-an-article-iii-court/",
@@ -13068,11 +13160,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-14T14:40:40.389Z",
+    "updatedAt": "2026-12-15T19:44:22.497Z",
     "generator": "ai",
-    "checkedAt": "2026-12-14T14:40:40.389Z"
+    "checkedAt": "2026-12-15T19:44:22.497Z"
   },
   "digests": [
+    {
+      "date": "2026-12-16",
+      "generatedAt": "2026-12-15T19:44:22.491Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "亚利桑那州联邦法官在一起前菲尼克斯太阳队员工诉NBA球队歧视案中，认定代理律师提交伪造判例引证，依联邦民事诉讼规则第11条裁定相关律所支付逾5.3万美元制裁金，明确律师不得依赖未经核验的引证。该案将虚假引证从职业伦理问题转化为可量化的金钱制裁，为法院处理生成式人工智能幻觉引证提供了裁量范例。",
+          "refs": [
+            "https://www.abajournal.com/news/article/judge-orders-attorneys-to-pay-53k-for-fake-citations-in-phoenix-suns-case/"
+          ],
+          "relevance": "涉及AI生成虚假引证进入法庭文件，可为人工智能与法律判断提供制裁裁量样本。"
+        },
+        {
+          "text": "美国最高法院拒绝受理得克萨斯州和路易斯安那州关于公立学校教室展示《十诫》的合宪性争议，未推翻第五巡回上诉法院维持该等法律效力的裁决，同日亦未对包括特朗普就E·让·卡罗尔诽谤案8300万美元赔偿判决上诉在内的多项调卷申请采取行动。该决定使第五巡回法院立场成为事实上的终局规则，但未确立全国性宪法标准，其他巡回区仍可能作出相反认定。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "参议员德宾提出《暴行受害者正义法案》，拟将危害人类罪纳入联邦刑法，并为特定人权侵害创设明示民事诉讼请求权，填补美国联邦法缺乏该罪名的空白，使联邦检察官可直接追诉，并为受害者提供在联邦法院起诉的法定依据，改变目前主要依赖《酷刑受害者保护法》等有限路径的格局。",
+          "refs": [
+            "https://www.justsecurity.org/178772/senator-durbin-justice-victims-atrocities-act/?utm_source=rss&utm_medium=rss&utm_campaign=senator-durbin-justice-victims-atrocities-act"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "论文以联邦执法人员隐匿身份、街头抓捕乃至私人冒充执法者绑架为切入点，追问公民遭遇蒙面逮捕时是否享有抵抗权，区分合法与非法执法、真实执法者与冒充者，分析抵抗权的普通法传统、第四修正案与正当程序约束，并评估对蒙面执法施加身份披露义务的规范路径。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/14/a-right-to-resist-masked-arrest/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "论文以圣诞歌曲《奶奶被驯鹿撞倒》及其续作为叙事框架，围绕圣诞老人撞死祖母后遗属索赔所涉侵权责任、因果关系、损害赔偿及诉讼程序展开分析，借流行文化文本讨论法律如何回应荒诞事实情境，反思侵权法在虚构叙事中的适用边界与论证方法。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
+        "https://www.justsecurity.org/178772/senator-durbin-justice-victims-atrocities-act/?utm_source=rss&utm_medium=rss&utm_campaign=senator-durbin-justice-victims-atrocities-act",
+        "https://www.abajournal.com/news/article/judge-orders-attorneys-to-pay-53k-for-fake-citations-in-phoenix-suns-case/",
+        "https://pennlawreview.com/2026/12/14/a-right-to-resist-masked-arrest/",
+        "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+      ]
+    },
     {
       "date": "2026-12-14",
       "generatedAt": "2026-12-14T14:40:40.381Z",
