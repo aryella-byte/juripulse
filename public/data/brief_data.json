@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Race Against the Court: The J.G.G. Case Epitomizes Trump DOJ Abuses",
+      "titleCN": "Race Against the Court: The J.G.G. Case Epitomizes Trump DOJ Abuses",
+      "url": "https://www.lawfaremedia.org/article/race-against-the-court--the-j.g.g.-case-epitomizes-trump-doj-abuses",
+      "date": "2026-12-15",
+      "addedAt": "2026-12-16T11:51:34.186Z",
+      "summaryCN": "美国政府以隐蔽方式将137名委内瑞拉人遣送至萨尔瓦多监狱，涉嫌规避法院禁令与藐视法庭。司法部主张法院无权审查此类遣返决定，引发行政权与司法审查边界的宪政争议。J.G.G.案集中体现了特朗普政府司法部在移民执法中滥用程序、规避司法监督的做法，核心问题在于法院对国家安全与外交相关遣返行动是否享有审查权，以及行政机关能否以保密为由拒绝司法 inquiry。",
+      "summaryEN": "",
+      "whyMattersCN": "本案触及美国宪政体制中司法审查与行政裁量的核心张力，涉及法院禁令的域外效力、藐视法庭制裁的适用以及国家安全例外原则的边界。若司法部主张成立，将实质削弱法院对移民遣返的监督能力，影响《禁止酷刑公约》不遣返原则的国内执行。对中国法比较研究而言，本案为行政强制措施的可诉性、司法审查强度及行政机关程序透明义务提供了重要参照，也提示在国家安全与人权保障之间建立可操作的司法审查标准的必要性。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "移民遣返",
+          "class": "constitutional"
+        },
+        {
+          "name": "司法审查",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "Lawfare"
+    },
+    {
+      "title": "They Went to Fox Run to Help Children. What They Saw Made Them Go to the Police.",
+      "titleCN": "They Went to Fox Run to Help Children. What They Saw Made Them Go to the Police.",
+      "url": "https://www.themarshallproject.org/2026/12/15/fox-run-workers-violence-police",
+      "date": "2026-12-15",
+      "addedAt": "2026-12-16T11:51:34.186Z",
+      "summaryCN": "《马歇尔计划》调查报道揭露俄亥俄州Fox Run青少年寄宿治疗中心长期存在暴力、自残与监管失序。前员工证词与警方记录显示，机构未能有效防止员工对儿童施暴，也未及时干预儿童自伤行为，部分事件被内部淡化或延迟报告。报道促使警方介入调查，并引发对州级青少年寄宿治疗机构许可、巡查与强制报告制度的质疑。",
+      "summaryEN": "",
+      "whyMattersCN": "该报道直指青少年寄宿治疗机构的许可监管、强制报告义务与警方介入机制。美国各州对儿童福利机构负有巡查与执法责任，但本案显示许可审查与事件报告制度可能流于形式。对中国而言，民办康复、特教与寄宿照护机构的准入、日常监管及虐待强制报告制度同样薄弱，可借鉴其独立调查、跨部门信息共享与举报人保护机制，避免监管俘获与内部掩盖。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "青少年司法",
+          "class": "criminal"
+        },
+        {
+          "name": "机构监管",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "source": "The Marshall Project"
+    },
+    {
+      "title": "Guantanamo Dispatches: Judge Forecasts the USS Cole Bombing Trial Will Take a Year",
+      "titleCN": "Guantanamo Dispatches: Judge Forecasts the USS Cole Bombing Trial Will Take a Year",
+      "url": "https://www.justsecurity.org/178873/uss-cole-bombing-trial-will-take-year/?utm_source=rss&utm_medium=rss&utm_campaign=uss-cole-bombing-trial-will-take-year",
+      "date": "2026-12-15",
+      "addedAt": "2026-12-16T11:51:34.186Z",
+      "summaryCN": "关塔那摩军事委员会审理的科尔号驱逐舰爆炸案出现程序性进展：陪审团遴选将延续至2027年初，主审法官预计整个审判将贯穿2027年全年。该案涉及2000年美军科尔号在也门亚丁港遭袭、17名美军死亡，被告面临战争罪指控。法官的时间表预测反映出军事委员会在陪审团遴选、证据开示与安全审查等环节的长期拖延，也凸显该案自2000年代起诉以来历经多年仍未进入实体审理的司法困境。",
+      "summaryEN": "",
+      "whyMattersCN": "该案是检验关塔那摩军事委员会制度合法性与效率的关键样本。陪审团遴选跨年、审判预计耗时一年，直接涉及军事委员会规则下陪审员资格筛选、被告获得迅速审判权与国家安全保密审查之间的张力，并与联邦法院刑事审判程序形成比较法参照。其长期拖延也牵涉美国最高法院在Hamdan、Boumediene等案中确立的关押者司法审查框架，以及军事委员会与联邦法院管辖分工的宪政争议。对中国法而言，该案为研究特别法庭程序正当性、涉恐案件证据保密与被告人权利保障的平衡提供了比较法素材。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "关塔那摩军事委员会",
+          "class": "international"
+        },
+        {
+          "name": "战争罪审判",
+          "class": "international"
+        }
+      ],
+      "quality_score": 7,
+      "source": "Just Security"
+    },
+    {
       "title": "Court declines to hear cases on Ten Commandments in public schools",
       "titleCN": "Court declines to hear cases on Ten Commandments in public schools",
       "url": "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
@@ -8236,14 +8305,37 @@
   ],
   "research": [
     {
+      "title": "Dangerous Unaccountable Defendants? Revisiting the Somatic–Psychiatric Divide in Criminal Law Through Diabetes and Schizophrenia",
+      "titleCN": "Dangerous Unaccountable Defendants? Revisiting the Somatic–Psychiatric Divide in Criminal Law Through Diabetes and Schizophrenia",
+      "url": "https://doi.org/10.1002/bsl.70110",
+      "date": "2026-12-15",
+      "addedAt": "2026-12-16T11:51:46.602Z",
+      "summaryCN": "本文以挪威法为切入点，考察刑法对无责任能力被告人的分类与处理，重点分析特别犯罪预防措施的适用。作者指出，刑法对躯体疾病患者与精神障碍患者采取不同对待，并以精神分裂症与糖尿病为例揭示这一躯体—精神二分。论文认为现行法律建立在对两类现象的可质疑理解之上，可能损害相关原则，主张重新审视该区分。",
+      "summaryEN": "",
+      "whyMattersCN": "该文对刑事责任能力、强制医疗与特别预防措施的适用边界提出比较法视角，尤其涉及挪威刑法中躯体疾病与精神障碍的差异化处理，可为中国刑法第18条精神病人责任能力规则、强制医疗程序及保安处分研究提供参照。其价值在于挑战以疾病类型而非功能标准划分责任能力的传统思路，提示立法与司法应关注具体认知控制能力而非诊断标签，对完善司法精神病鉴定与预防性羁押制度具有启发。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "刑事责任能力",
+          "class": "criminal"
+        },
+        {
+          "name": "强制医疗",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Behavioral Sciences & the Law"
+    },
+    {
       "title": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
       "titleCN": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
       "url": "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/",
       "date": "2026-12-14",
-      "addedAt": "2026-12-15T19:44:10.077Z",
-      "summaryCN": "本文以圣诞歌曲《奶奶被驯鹿撞倒》及其续作《爷爷要告圣诞老人》为叙事框架，考察虚构侵权故事中的法律问题。论文围绕圣诞老人撞死祖母后，遗属向圣诞老人索赔所涉及的侵权责任、因果关系、损害赔偿及诉讼程序展开分析，借流行文化文本讨论法律如何回应荒诞事实情境，并反思侵权法在虚构叙事中的适用边界与论证方法。",
+      "addedAt": "2026-12-16T11:51:46.602Z",
+      "summaryCN": "本文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人破产》为切入点，将虚构的圣诞事故转化为侵权法教学与研究场景。论文围绕圣诞老人驾驶雪橇致人死亡后，遗属能否向圣诞老人及其雇主主张赔偿展开，讨论过失认定、因果关系、豁免与责任保险等核心规则，并以戏谑叙事检验侵权法教义在非典型事实中的适用边界。文章属于法律评论中的教学性论文，结论强调虚构案例对理解侵权责任构成与救济路径的启发价值。",
       "summaryEN": "",
-      "whyMattersCN": "该文以流行文化中的虚构侵权事件为切入点，属于法律与文学交叉的法学评论，有助于讨论侵权责任构成、因果关系认定和损害赔偿计算在极端假设情境中的适用逻辑。其价值不在于提出新规则，而在于以叙事案例训练法律推理，并提示比较法研究中可借虚构事实检验制度弹性。对中国法而言，可启发侵权法教学与案例方法中对假设性事实的运用，但制度贡献有限。",
+      "whyMattersCN": "该文的价值不在于提出新判例或实证数据，而在于以圣诞歌曲虚构事故为素材，系统演练侵权责任构成要件：注意义务标准、因果关系判断、雇主替代责任、慈善或主权豁免抗辩以及责任保险的分散功能。对中国法而言，其启发在于如何用非典型、低风险的事实场景训练法律适用能力，并反思过失认定中理性人标准与风险可预见性的关系。研究方法上属于教义学案例分析，适合作为侵权法课程与比较法讨论的辅助材料，但制度贡献有限。",
       "whyMattersEN": "",
       "tags": [
         {
@@ -8251,7 +8343,7 @@
           "class": ""
         },
         {
-          "name": "法律与文学",
+          "name": "法律教育",
           "class": ""
         }
       ],
@@ -13160,46 +13252,74 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-15T19:44:22.497Z",
+    "updatedAt": "2026-12-16T11:52:01.202Z",
     "generator": "ai",
-    "checkedAt": "2026-12-15T19:44:22.497Z"
+    "checkedAt": "2026-12-16T11:52:01.202Z"
   },
   "digests": [
     {
       "date": "2026-12-16",
-      "generatedAt": "2026-12-15T19:44:22.491Z",
+      "generatedAt": "2026-12-16T11:52:01.194Z",
       "model": "deepseek-flash",
       "points": [
         {
-          "text": "亚利桑那州联邦法官在一起前菲尼克斯太阳队员工诉NBA球队歧视案中，认定代理律师提交伪造判例引证，依联邦民事诉讼规则第11条裁定相关律所支付逾5.3万美元制裁金，明确律师不得依赖未经核验的引证。该案将虚假引证从职业伦理问题转化为可量化的金钱制裁，为法院处理生成式人工智能幻觉引证提供了裁量范例。",
+          "text": "亚利桑那州联邦法官认定前菲尼克斯太阳队员工诉NBA球队歧视案中代理律师提交伪造判例引证，依联邦民事诉讼规则第11条裁定律所支付逾5.3万美元制裁金。该案将虚假引证从职业伦理问题转化为可量化的金钱制裁，为法院处理生成式人工智能幻觉引证提供了裁量范例。",
           "refs": [
             "https://www.abajournal.com/news/article/judge-orders-attorneys-to-pay-53k-for-fake-citations-in-phoenix-suns-case/"
           ],
           "relevance": "涉及AI生成虚假引证进入法庭文件，可为人工智能与法律判断提供制裁裁量样本。"
         },
         {
-          "text": "美国最高法院拒绝受理得克萨斯州和路易斯安那州关于公立学校教室展示《十诫》的合宪性争议，未推翻第五巡回上诉法院维持该等法律效力的裁决，同日亦未对包括特朗普就E·让·卡罗尔诽谤案8300万美元赔偿判决上诉在内的多项调卷申请采取行动。该决定使第五巡回法院立场成为事实上的终局规则，但未确立全国性宪法标准，其他巡回区仍可能作出相反认定。",
+          "text": "《马歇尔计划》调查报道揭露俄亥俄州Fox Run青少年寄宿治疗中心长期存在暴力、自残与监管失序，前员工证词与警方记录显示机构未有效防止员工施暴、未及时干预儿童自伤，部分事件被内部淡化或延迟报告。报道引发对州级机构许可、巡查与强制报告制度的质疑。",
           "refs": [
-            "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/"
+            "https://www.themarshallproject.org/2026/12/15/fox-run-workers-violence-police"
           ],
-          "relevance": ""
+          "relevance": "涉及青少年寄宿治疗机构的监管失序与强制报告，可为监狱矫正与机构监管提供材料。"
         },
         {
-          "text": "参议员德宾提出《暴行受害者正义法案》，拟将危害人类罪纳入联邦刑法，并为特定人权侵害创设明示民事诉讼请求权，填补美国联邦法缺乏该罪名的空白，使联邦检察官可直接追诉，并为受害者提供在联邦法院起诉的法定依据，改变目前主要依赖《酷刑受害者保护法》等有限路径的格局。",
+          "text": "论文以挪威法为切入点，考察刑法对无责任能力被告人的分类与处理，指出法律对躯体疾病患者与精神障碍患者采取不同对待，并以精神分裂症与糖尿病为例揭示这一躯体—精神二分，认为现行区分建立在对两类现象的可质疑理解之上，主张重新审视。",
           "refs": [
-            "https://www.justsecurity.org/178772/senator-durbin-justice-victims-atrocities-act/?utm_source=rss&utm_medium=rss&utm_campaign=senator-durbin-justice-victims-atrocities-act"
+            "https://doi.org/10.1002/bsl.70110"
           ],
-          "relevance": ""
+          "relevance": "涉及刑事责任能力与特别预防措施的适用边界，可为刑罚与强制医疗研究提供比较材料。"
         },
         {
-          "text": "论文以联邦执法人员隐匿身份、街头抓捕乃至私人冒充执法者绑架为切入点，追问公民遭遇蒙面逮捕时是否享有抵抗权，区分合法与非法执法、真实执法者与冒充者，分析抵抗权的普通法传统、第四修正案与正当程序约束，并评估对蒙面执法施加身份披露义务的规范路径。",
+          "text": "论文以第二任特朗普政府时期联邦执法人员隐匿身份、街头抓捕乃至私人冒充执法者绑架为切入点，追问公民遭遇蒙面逮捕时是否享有抵抗权，区分合法与非法执法、真实执法者与冒充者，分析抵抗权的普通法传统与第四修正案约束，并评估身份披露义务的规范路径。",
           "refs": [
             "https://pennlawreview.com/2026/12/14/a-right-to-resist-masked-arrest/"
           ],
           "relevance": ""
         },
         {
-          "text": "论文以圣诞歌曲《奶奶被驯鹿撞倒》及其续作为叙事框架，围绕圣诞老人撞死祖母后遗属索赔所涉侵权责任、因果关系、损害赔偿及诉讼程序展开分析，借流行文化文本讨论法律如何回应荒诞事实情境，反思侵权法在虚构叙事中的适用边界与论证方法。",
+          "text": "美国参议员德宾提出《暴行受害者正义法案》，拟将危害人类罪纳入联邦刑法并为特定人权侵害创设明示民事诉讼请求权，填补联邦法缺乏该罪名的空白，使联邦检察官可直接追诉并为受害者提供在联邦法院起诉的法定依据，改变目前主要依赖《酷刑受害者保护法》等有限路径的格局。",
+          "refs": [
+            "https://www.justsecurity.org/178772/senator-durbin-justice-victims-atrocities-act/?utm_source=rss&utm_medium=rss&utm_campaign=senator-durbin-justice-victims-atrocities-act"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "美国最高法院拒绝受理得克萨斯州和路易斯安那州关于公立学校教室须展示《十诫》的法律合宪性争议，未推翻第五巡回上诉法院维持该等法律效力的裁决，使该立场在相关巡回区内成为事实上的终局规则，但未确立全国性宪法标准。同日法院亦未对包括特朗普就E·让·卡罗尔诽谤案赔偿判决提出的上诉在内的多项调卷申请采取行动。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "美国政府以隐蔽方式将137名委内瑞拉人遣送至萨尔瓦多监狱，涉嫌规避法院禁令与藐视法庭，司法部主张法院无权审查此类遣返决定，引发行政权与司法审查边界的宪政争议。J.G.G.案集中体现移民执法中滥用程序、规避司法监督的做法，核心在于法院对国家安全相关遣返行动是否享有审查权。",
+          "refs": [
+            "https://www.lawfaremedia.org/article/race-against-the-court--the-j.g.g.-case-epitomizes-trump-doj-abuses"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "关塔那摩军事委员会审理的科尔号驱逐舰爆炸案出现程序性进展，陪审团遴选将延续至2027年初，主审法官预计整个审判将贯穿2027年全年。该案涉及2000年美军科尔号在也门亚丁港遭袭、17名美军死亡，被告面临战争罪指控，长期拖延凸显军事委员会在陪审团遴选、证据开示与安全审查等环节的困境。",
+          "refs": [
+            "https://www.justsecurity.org/178873/uss-cole-bombing-trial-will-take-year/?utm_source=rss&utm_medium=rss&utm_campaign=uss-cole-bombing-trial-will-take-year"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "论文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作为切入点，将虚构的圣诞事故转化为侵权法教学与研究场景，围绕圣诞老人驾驶雪橇致人死亡后遗属能否向圣诞老人及其雇主主张赔偿，讨论过失认定、因果关系、豁免与责任保险等核心规则，以戏谑叙事检验侵权法教义在非典型事实中的适用边界。",
           "refs": [
             "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
           ],
@@ -13207,10 +13327,14 @@
         }
       ],
       "items": [
+        "https://www.lawfaremedia.org/article/race-against-the-court--the-j.g.g.-case-epitomizes-trump-doj-abuses",
         "https://www.scotusblog.com/2026/12/court-declines-to-hear-cases-on-ten-commandments-in-public-schools/",
         "https://www.justsecurity.org/178772/senator-durbin-justice-victims-atrocities-act/?utm_source=rss&utm_medium=rss&utm_campaign=senator-durbin-justice-victims-atrocities-act",
         "https://www.abajournal.com/news/article/judge-orders-attorneys-to-pay-53k-for-fake-citations-in-phoenix-suns-case/",
+        "https://www.themarshallproject.org/2026/12/15/fox-run-workers-violence-police",
+        "https://www.justsecurity.org/178873/uss-cole-bombing-trial-will-take-year/?utm_source=rss&utm_medium=rss&utm_campaign=uss-cole-bombing-trial-will-take-year",
         "https://pennlawreview.com/2026/12/14/a-right-to-resist-masked-arrest/",
+        "https://doi.org/10.1002/bsl.70110",
         "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
       ]
     },
