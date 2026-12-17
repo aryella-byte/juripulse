@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "What the AFGE v. Trump Settlement Does — and Doesn’t — Do for Federal Workers",
+      "titleCN": "What the AFGE v. Trump Settlement Does — and Doesn’t — Do for Federal Workers",
+      "url": "https://www.justsecurity.org/179093/afge-v-trump-settlement-federal-workers/?utm_source=rss&utm_medium=rss&utm_campaign=afge-v-trump-settlement-federal-workers",
+      "date": "2026-12-16",
+      "addedAt": "2026-12-17T06:19:12.198Z",
+      "summaryCN": "Just Security 刊文分析 AFGE 诉特朗普政府和解协议对联邦雇员的实际效力。文章围绕 DOGE 推动的大规模裁员（RIF）展开，梳理和解协议在恢复职位、补发工资、程序性权利保障等方面的具体安排，并区分协议已解决的问题与仍悬而未决的争议，如裁员合法性、工会谈判权及后续救济路径。核心结论是：和解提供了即时救济，但并未确立关于总统人事管理权与公务员保护边界的普遍规则。",
+      "summaryEN": "",
+      "whyMattersCN": "该文触及美国联邦公务员制度的核心张力：总统对行政分支的人事管理权与《公务员改革法》下雇员程序性保护之间的边界。和解协议虽属个案，却为评估大规模 RIF 的合法性审查、工会集体谈判权范围及 Merit Systems Protection Board 救济机制的实际运作提供观察窗口。对中国法而言，其启发在于比较行政机构精简中程序正义与效率的平衡，以及和解式救济在公职人员权益保障中的制度定位，而非仅关注政治对抗。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "联邦公务员制度",
+          "class": "constitutional"
+        },
+        {
+          "name": "大规模裁员",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "Just Security"
+    },
+    {
+      "title": "Israel’s Supreme Court Criticizes the State’s Role in Settler Violence",
+      "titleCN": "Israel’s Supreme Court Criticizes the State’s Role in Settler Violence",
+      "url": "https://www.lawfaremedia.org/article/israel-s-supreme-court-criticizes-the-state-s-role-in-settler-violence",
+      "date": "2026-12-16",
+      "addedAt": "2026-12-17T06:19:12.198Z",
+      "summaryCN": "以色列最高法院近期就约旦河西岸定居者暴力问题作出判决，批评国家在保护巴勒斯坦受害者方面的失职，并命令以色列军方采取积极措施保护巴勒斯坦平民免受定居者暴力侵害。该判决确立了国家在占领区对平民安全承担积极保护义务的司法立场，将国家责任从消极不干预转向主动预防与执法，对军方和执法机构的行动义务提出明确要求。",
+      "summaryEN": "",
+      "whyMattersCN": "该判决在国际人道法与占领法领域具有制度意义：它明确国家在占领区对受保护平民负有积极保护义务，而非仅承担消极不侵害义务，为追究国家对非国家行为者暴力的责任提供了司法路径。比较法上，这涉及国家保护义务的边界、军事占领下的执法责任分配，以及法院对安全机构裁量权的审查强度。对中国法研究而言，可启发对国家机关保护义务、行政不作为司法审查标准及国际法在国内适用问题的讨论。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "国际人道法",
+          "class": "international"
+        },
+        {
+          "name": "占领法",
+          "class": "international"
+        }
+      ],
+      "quality_score": 8,
+      "source": "Lawfare"
+    },
+    {
+      "title": "Lawyer impacted by Arkansas bar exam scandal asks state supreme court to nix plan to suspend licenses",
+      "titleCN": "Lawyer impacted by Arkansas bar exam scandal asks state supreme court to nix plan to suspend licenses",
+      "url": "https://www.abajournal.com/news/article/lawyer-impacted-by-arkansas-bar-exam-scandal-asks-state-supreme-court-to-kill-plan-to-suspend-licenses/",
+      "date": "2026-12-15",
+      "addedAt": "2026-12-17T06:19:12.198Z",
+      "summaryCN": "阿肯色州律师资格考试丑闻导致82名律师执照将于2027年1月被暂停，其中一名受影响律师周一向州最高法院提起诉讼，请求阻止该暂停计划。该案涉及州最高法院对律师执业监管的权限边界、正当程序保障以及集体性纪律处分是否需逐案审查等核心问题。最新进展为当事人已向州最高法院提交诉状，要求撤销批量暂停执照的安排。",
+      "summaryEN": "",
+      "whyMattersCN": "本案触及律师监管中的正当程序与比例原则：州最高法院能否以统一行政决定批量暂停数十名律师执照，抑或须逐案审查各律师的过错程度与执业风险，直接关系到职业纪律处分的程序正义标准。对中国法而言，可比较律师执业证吊销与暂扣的法定程序、听证权保障及集体性处罚的合法性审查；对比较法研究，则提供了司法权自我监督与律师自治之间张力的样本，值得关注州最高法院如何回应针对自身监管决定的诉讼。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "律师监管",
+          "class": "constitutional"
+        },
+        {
+          "name": "正当程序",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "ABA Journal"
+    },
+    {
       "title": "Race Against the Court: The J.G.G. Case Epitomizes Trump DOJ Abuses",
       "titleCN": "Race Against the Court: The J.G.G. Case Epitomizes Trump DOJ Abuses",
       "url": "https://www.lawfaremedia.org/article/race-against-the-court--the-j.g.g.-case-epitomizes-trump-doj-abuses",
@@ -8305,6 +8374,52 @@
   ],
   "research": [
     {
+      "title": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
+      "titleCN": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
+      "url": "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-17T06:19:25.167Z",
+      "summaryCN": "本文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人破产》为素材，虚构地考察圣诞老人雪橇撞死祖母后，遗属向圣诞老人索赔所引发的侵权法问题。论文借这一荒诞叙事讨论过失认定、因果关系、损害赔偿范围、被告适格与主权豁免等传统侵权法要件，并追问节日虚构叙事如何映射真实诉讼中的责任分配与司法救济边界。",
+      "summaryEN": "",
+      "whyMattersCN": "该文以流行文化文本为切入点，将侵权责任构成、损害赔偿与豁免抗辩等核心制度置于假设性事实中检验，属于法学教育与法律写作中的叙事方法实验。其价值在于提示：虚构案例可用于训练要件涵摄与反事实推理，但也需警惕以娱乐化叙事替代严谨教义分析。对中国法而言，可比较侵权责任构成要件、精神损害赔偿与替代责任的处理，并反思案例教学与普法传播中事实虚构与规范论证的界限。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "侵权法",
+          "class": ""
+        },
+        {
+          "name": "法律与流行文化",
+          "class": ""
+        }
+      ],
+      "quality_score": 6,
+      "journal": "Penn Law Review"
+    },
+    {
+      "title": "Originalist Reform in a Common-Law System: Notes on Barnett, Solum, and Party Presentation",
+      "titleCN": "Originalist Reform in a Common-Law System: Notes on Barnett, Solum, and Party Presentation",
+      "url": "https://pennlawreview.com/2026/12/14/originalist-reform-in-a-common-law-system-notes-on-barnett-solum-and-party-presentation/",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-17T06:19:25.167Z",
+      "summaryCN": "本文针对 Barnett 与 Solum 近期主张展开评论：二人为推进原旨主义法理，提议限缩当事人陈述原则的适用范围，即减少法院受当事人诉讼主张约束的程度。作者指出，二人所识别的制度动力未必支持该结论，反而可能指向相反的改革方向——限缩司法原旨主义的适用范围。论文以普通法体系中法官造法与当事人主导诉讼的结构性张力为切入点，论证原旨主义与当事人陈述原则之间的互动关系，并主张改革对象应是司法原旨主义的边界而非当事人陈述原则。",
+      "summaryEN": "",
+      "whyMattersCN": "本文触及美国宪法解释与民事程序交叉地带的核心制度问题：法院能否超越当事人主张主动适用原旨主义解释，以及当事人陈述原则对司法审查范围的约束。对比较法研究有直接启发——中国法院在宪法性论证、合宪性审查与法律解释中同样面临当事人主张与法院职权调查的边界问题，尤其在依职权审查与辩论主义之间如何配置。论文提示，程序原则与实体解释方法之间存在相互塑造关系，改革一方会改变另一方的实际运作空间，这一分析框架可用于评估我国民事审判中法院释明权、依职权调查取证与法律适用说理的制度设计。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "原旨主义",
+          "class": "constitutional"
+        },
+        {
+          "name": "当事人陈述原则",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Penn Law Review"
+    },
+    {
       "title": "Dangerous Unaccountable Defendants? Revisiting the Somatic–Psychiatric Divide in Criminal Law Through Diabetes and Schizophrenia",
       "titleCN": "Dangerous Unaccountable Defendants? Revisiting the Somatic–Psychiatric Divide in Criminal Law Through Diabetes and Schizophrenia",
       "url": "https://doi.org/10.1002/bsl.70110",
@@ -8326,29 +8441,6 @@
       ],
       "quality_score": 7,
       "journal": "Behavioral Sciences & the Law"
-    },
-    {
-      "title": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
-      "titleCN": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
-      "url": "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/",
-      "date": "2026-12-14",
-      "addedAt": "2026-12-16T11:51:46.602Z",
-      "summaryCN": "本文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人破产》为切入点，将虚构的圣诞事故转化为侵权法教学与研究场景。论文围绕圣诞老人驾驶雪橇致人死亡后，遗属能否向圣诞老人及其雇主主张赔偿展开，讨论过失认定、因果关系、豁免与责任保险等核心规则，并以戏谑叙事检验侵权法教义在非典型事实中的适用边界。文章属于法律评论中的教学性论文，结论强调虚构案例对理解侵权责任构成与救济路径的启发价值。",
-      "summaryEN": "",
-      "whyMattersCN": "该文的价值不在于提出新判例或实证数据，而在于以圣诞歌曲虚构事故为素材，系统演练侵权责任构成要件：注意义务标准、因果关系判断、雇主替代责任、慈善或主权豁免抗辩以及责任保险的分散功能。对中国法而言，其启发在于如何用非典型、低风险的事实场景训练法律适用能力，并反思过失认定中理性人标准与风险可预见性的关系。研究方法上属于教义学案例分析，适合作为侵权法课程与比较法讨论的辅助材料，但制度贡献有限。",
-      "whyMattersEN": "",
-      "tags": [
-        {
-          "name": "侵权法",
-          "class": ""
-        },
-        {
-          "name": "法律教育",
-          "class": ""
-        }
-      ],
-      "quality_score": 6,
-      "journal": "Penn Law Review"
     },
     {
       "title": "A Right to Resist Masked Arrest",
@@ -13252,11 +13344,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-16T11:52:01.202Z",
+    "updatedAt": "2026-12-17T06:19:39.495Z",
     "generator": "ai",
-    "checkedAt": "2026-12-16T11:52:01.202Z"
+    "checkedAt": "2026-12-17T06:19:39.495Z"
   },
   "digests": [
+    {
+      "date": "2026-12-17",
+      "generatedAt": "2026-12-17T06:19:39.489Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "以色列最高法院就约旦河西岸定居者暴力作出判决，批评国家在保护巴勒斯坦受害者方面失职，并命令军方采取积极措施保护平民。判决将国家责任从消极不干预转向主动预防与执法，涉及占领区保护义务边界与法院对安全机构裁量权的审查强度。",
+          "refs": [
+            "https://www.lawfaremedia.org/article/israel-s-supreme-court-criticizes-the-state-s-role-in-settler-violence"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Penn Law Review 刊文评论 Barnett 与 Solum 主张限缩当事人陈述原则以推进原旨主义的提议，认为二人识别的制度动力反而可能指向限缩司法原旨主义适用范围。论文以普通法体系中法官造法与当事人主导诉讼的张力为切入点，讨论法院能否超越当事人主张主动适用原旨主义解释。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/14/originalist-reform-in-a-common-law-system-notes-on-barnett-solum-and-party-presentation/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "阿肯色州律师资格考试丑闻致82名律师执照将于2027年1月被暂停，一名受影响律师向州最高法院起诉请求阻止该计划。案件涉及州最高法院对律师执业监管的权限边界、正当程序保障，以及批量纪律处分是否须逐案审查各律师过错程度与执业风险。",
+          "refs": [
+            "https://www.abajournal.com/news/article/lawyer-impacted-by-arkansas-bar-exam-scandal-asks-state-supreme-court-to-kill-plan-to-suspend-licenses/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Just Security 分析 AFGE 诉特朗普政府和解协议对联邦雇员的实际效力，梳理协议在恢复职位、补发工资与程序性权利保障方面的安排，并区分已解决与悬而未决的争议。文章指出和解提供即时救济，但未确立总统人事管理权与公务员保护边界的普遍规则。",
+          "refs": [
+            "https://www.justsecurity.org/179093/afge-v-trump-settlement-federal-workers/?utm_source=rss&utm_medium=rss&utm_campaign=afge-v-trump-settlement-federal-workers"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Penn Law Review 一文以圣诞歌曲《奶奶被驯鹿撞倒》及其续作为素材，虚构考察雪橇撞死祖母后遗属向圣诞老人索赔的侵权法问题，讨论过失认定、因果关系、损害赔偿范围、被告适格与主权豁免等要件，并追问虚构叙事如何映射真实诉讼中的责任分配。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.lawfaremedia.org/article/israel-s-supreme-court-criticizes-the-state-s-role-in-settler-violence",
+        "https://www.justsecurity.org/179093/afge-v-trump-settlement-federal-workers/?utm_source=rss&utm_medium=rss&utm_campaign=afge-v-trump-settlement-federal-workers",
+        "https://www.abajournal.com/news/article/lawyer-impacted-by-arkansas-bar-exam-scandal-asks-state-supreme-court-to-kill-plan-to-suspend-licenses/",
+        "https://pennlawreview.com/2026/12/14/originalist-reform-in-a-common-law-system-notes-on-barnett-solum-and-party-presentation/",
+        "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+      ]
+    },
     {
       "date": "2026-12-16",
       "generatedAt": "2026-12-16T11:52:01.194Z",
