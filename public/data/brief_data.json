@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Trump administration stumbles over basic questions at third-country removal oral argument",
+      "titleCN": "Trump administration stumbles over basic questions at third-country removal oral argument",
+      "url": "https://www.scotusblog.com/2026/12/trump-administration-stumbles-over-basic-questions-at-third-country-removal-oral-argument/",
+      "date": "2026-12-17",
+      "addedAt": "2026-12-18T05:43:37.165Z",
+      "summaryCN": "美国最高法院就特朗普政府第三国遣返政策举行口头辩论。总检察长D. John Sauer在多位大法官追问下，承认对该政策的基本特征并不了解，暴露出司法部与移民执法部门之间存在信息断层。案件涉及行政部门在遣返决定中的裁量权边界，以及被遣返者能否获得程序性保障。",
+      "summaryEN": "",
+      "whyMattersCN": "该案直接触及移民遣返中行政裁量与正当程序保障的宪政边界，可能影响第三国遣返政策的合法性审查标准。口头辩论暴露的部门信息断层，也凸显总检察长办公室在复杂行政政策诉讼中的代理能力问题，对理解美国行政法与移民法的互动具有参考价值。对中国而言，可比较观察行政机关在涉外遣返中的程序义务与司法审查强度。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "移民法",
+          "class": "constitutional"
+        },
+        {
+          "name": "行政裁量",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "Arkansas chief justice suspended for ‘irreparable harm’ in bar exam scandal",
+      "titleCN": "Arkansas chief justice suspended for ‘irreparable harm’ in bar exam scandal",
+      "url": "https://www.abajournal.com/news/article/arkansas-chief-justice-suspended-for-irreparable-harm-in-bar-exam-scandal/",
+      "date": "2026-12-17",
+      "addedAt": "2026-12-18T05:43:37.165Z",
+      "summaryCN": "阿肯色州最高法院于周四暂停首席大法官凯伦·R·贝克（Karen R. Baker）的职务，认定其行为造成“不可弥补的损害”。该州正深陷一场律师资格考试丑闻，涉及贝克之子及另外81名考生的成绩处理问题。暂停令使该州最高司法职位出现空缺，也引发对法院内部治理、利益冲突回避及司法独立性的质疑。案件仍在调查中，贝克尚未被正式指控。",
+      "summaryEN": "",
+      "whyMattersCN": "本案触及司法伦理与法院自我监督的核心制度问题：州最高法院如何处置本院首席大法官的潜在利益冲突，以及律师资格考试这一司法准入环节的公正性保障。对中国法的启发在于，司法人员亲属回避制度、法官惩戒程序的独立性与透明度，以及法律职业资格考试组织中的利益冲突防控，均需制度化设计。比较法上，美国州级司法纪律委员会与最高法院的权限划分亦值得关注。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "司法伦理",
+          "class": "constitutional"
+        },
+        {
+          "name": "利益冲突回避",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "ABA Journal"
+    },
+    {
+      "title": "Justices to decide constitutionality of large-capacity magazine bans",
+      "titleCN": "Justices to decide constitutionality of large-capacity magazine bans",
+      "url": "https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/",
+      "date": "2026-12-16",
+      "addedAt": "2026-12-18T05:43:37.165Z",
+      "summaryCN": "美国最高法院于2026年12月16日受理Davenport诉新泽西州步枪与手枪俱乐部协会案，审查新泽西州禁止持有突击火器及限制大容量弹匣（超过10发）的法律是否合宪。该案此前由第三巡回上诉法院全体法官以10比5裁定，推翻该禁令对半自动突击步枪的适用。最高法院将在2026-27开庭期审理，这是继近期另一重大持枪权案件口头辩论后，法院再度将第二修正案核心争议纳入议程。",
+      "summaryEN": "",
+      "whyMattersCN": "该案将直接检验最高法院在Bruen案确立的历史传统测试框架下，各州大容量弹匣禁令的合宪边界，可能重塑第二修正案下武器与配件监管的审查标准。第三巡回法院的全体法官裁决与最高法院受理形成联邦上诉法院分歧的典型样本，其裁判将影响新泽西、加州、纽约等多州类似禁令的存废，并为国会与州立法机关设定监管权限上限。对中国法比较研究而言，该案展示了宪法权利与公共安全立法之间的比例审查方法，对理解域外枪支管制立法权限与司法审查强度具有参考价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "第二修正案",
+          "class": "constitutional"
+        },
+        {
+          "name": "枪支管制",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "SCOTUSblog"
+    },
+    {
       "title": "What the AFGE v. Trump Settlement Does — and Doesn’t — Do for Federal Workers",
       "titleCN": "What the AFGE v. Trump Settlement Does — and Doesn’t — Do for Federal Workers",
       "url": "https://www.justsecurity.org/179093/afge-v-trump-settlement-federal-workers/?utm_source=rss&utm_medium=rss&utm_campaign=afge-v-trump-settlement-federal-workers",
@@ -8374,14 +8443,37 @@
   ],
   "research": [
     {
+      "title": "When Suicidality and Autonomous Choice Coexist: Evidentiary Ambivalence and the Justification of Psychiatric Medical Assistance in Dying",
+      "titleCN": "When Suicidality and Autonomous Choice Coexist: Evidentiary Ambivalence and the Justification of Psychiatric Medical Assistance in Dying",
+      "url": "https://doi.org/10.1002/bsl.70114",
+      "date": "2026-12-16",
+      "addedAt": "2026-12-18T05:43:54.438Z",
+      "summaryCN": "本文聚焦精神科医疗协助死亡（MAID）中的证据难题：仅凭决策能力无法解决自杀倾向与自主选择并存时的合法性判断。作者提出证据两可性概念，区分决策能力与法律授权所需的其他独立认定，并借鉴荷兰实践、加拿大法律与职业标准以及德国自由责任性理论，主张采用诊断中立的框架，以积极支持、识别相关因素等要件来评估请求。",
+      "summaryEN": "",
+      "whyMattersCN": "该文对精神科MAID的授权标准提出可操作的分析框架，区分能力认定与实质合法性要件，避免将精神疾病诊断本身作为排除或准入的唯一依据。其比较法素材覆盖荷兰、加拿大与德国，对中国安宁疗护、协助死亡立法讨论及精神卫生法中的自主决定与保护性干预边界具有参考价值，也为监管者设计证据审查清单和程序保障提供思路。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "医疗协助死亡",
+          "class": ""
+        },
+        {
+          "name": "精神卫生法",
+          "class": ""
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Behavioral Sciences & the Law"
+    },
+    {
       "title": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
       "titleCN": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
       "url": "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/",
       "date": "2026-12-14",
-      "addedAt": "2026-12-17T06:19:25.167Z",
-      "summaryCN": "本文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人破产》为素材，虚构地考察圣诞老人雪橇撞死祖母后，遗属向圣诞老人索赔所引发的侵权法问题。论文借这一荒诞叙事讨论过失认定、因果关系、损害赔偿范围、被告适格与主权豁免等传统侵权法要件，并追问节日虚构叙事如何映射真实诉讼中的责任分配与司法救济边界。",
+      "addedAt": "2026-12-18T05:43:54.438Z",
+      "summaryCN": "该文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人倾家荡产》为切入点，虚构祖母被圣诞老人雪橇撞死后其配偶寻求赔偿的叙事，借以讨论侵权法中的责任认定、因果关系与损害赔偿问题。论文属于法律与流行文化交叉的随笔式评论，通过圣诞诉讼的荒诞情节反思侵权归责与司法救济的边界，但未提出明确的实证方法或系统性制度方案。",
       "summaryEN": "",
-      "whyMattersCN": "该文以流行文化文本为切入点，将侵权责任构成、损害赔偿与豁免抗辩等核心制度置于假设性事实中检验，属于法学教育与法律写作中的叙事方法实验。其价值在于提示：虚构案例可用于训练要件涵摄与反事实推理，但也需警惕以娱乐化叙事替代严谨教义分析。对中国法而言，可比较侵权责任构成要件、精神损害赔偿与替代责任的处理，并反思案例教学与普法传播中事实虚构与规范论证的界限。",
+      "whyMattersCN": "该文的价值在于以流行文化叙事作为侵权法教学与公众法意识研究的素材，提示研究者关注虚构案例在归责原则、注意义务与损害赔偿计算中的分析功能。其局限在于缺乏实证数据与比较法框架，难以直接为中国侵权责任法或司法实践提供制度性启发；若作为法律与文学、法学教育方法的辅助材料，可参考其以通俗文本训练法律推理的思路，但不宜作为核心学术贡献收录。",
       "whyMattersEN": "",
       "tags": [
         {
@@ -13344,11 +13436,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-17T06:19:39.495Z",
+    "updatedAt": "2026-12-18T05:44:10.604Z",
     "generator": "ai",
-    "checkedAt": "2026-12-17T06:19:39.495Z"
+    "checkedAt": "2026-12-18T05:44:10.604Z"
   },
   "digests": [
+    {
+      "date": "2026-12-18",
+      "generatedAt": "2026-12-18T05:44:10.598Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "阿肯色州最高法院暂停首席大法官凯伦·R·贝克职务，认定其行为造成不可弥补的损害；该州律师资格考试丑闻涉及其子及另外81名考生的成绩处理。案件仍在调查，贝克未被正式指控，引发对法院内部治理与利益冲突回避的质疑。",
+          "refs": [
+            "https://www.abajournal.com/news/article/arkansas-chief-justice-suspended-for-irreparable-harm-in-bar-exam-scandal/"
+          ],
+          "relevance": "涉及法官惩戒程序与司法伦理，可为法官行为规范提供材料。"
+        },
+        {
+          "text": "美国最高法院受理Davenport诉新泽西州步枪与手枪俱乐部协会案，审查新泽西州禁止突击火器及超过10发大容量弹匣的法律是否合宪。第三巡回上诉法院此前以10比5推翻该禁令对半自动突击步枪的适用，最高法院将在2026-27开庭期审理。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "论文讨论精神科医疗协助死亡中的证据难题，指出仅凭决策能力无法解决自杀倾向与自主选择并存时的合法性判断，提出证据两可性概念，区分能力认定与法律授权所需的其他独立认定，并借鉴荷兰、加拿大与德国经验主张诊断中立的评估框架。",
+          "refs": [
+            "https://doi.org/10.1002/bsl.70114"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "美国最高法院就特朗普政府第三国遣返政策举行口头辩论，总检察长D. John Sauer在多位大法官追问下承认对该政策基本特征并不了解，暴露司法部与移民执法部门之间的信息断层。案件涉及遣返裁量权边界与被遣返者的程序性保障。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/trump-administration-stumbles-over-basic-questions-at-third-country-removal-oral-argument/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Penn Law Review刊发随笔式评论，以1979年圣诞歌曲及其1992年续作为切入点，虚构祖母被圣诞老人雪橇撞死后配偶寻求赔偿的叙事，讨论侵权法中的责任认定、因果关系与损害赔偿，属于法律与流行文化交叉的评论，未提出实证方法或系统性制度方案。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.abajournal.com/news/article/arkansas-chief-justice-suspended-for-irreparable-harm-in-bar-exam-scandal/",
+        "https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/",
+        "https://doi.org/10.1002/bsl.70114",
+        "https://www.scotusblog.com/2026/12/trump-administration-stumbles-over-basic-questions-at-third-country-removal-oral-argument/",
+        "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+      ]
+    },
     {
       "date": "2026-12-17",
       "generatedAt": "2026-12-17T06:19:39.489Z",
