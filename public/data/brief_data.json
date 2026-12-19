@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "‘Why Won’t Anyone Do Anything?’ For These Women in Prison, Rape Came With Their Sentence",
+      "titleCN": "‘Why Won’t Anyone Do Anything?’ For These Women in Prison, Rape Came With Their Sentence",
+      "url": "https://www.themarshallproject.org/2026/12/18/federal-prison-sexual-abuse-women-profiles",
+      "date": "2026-12-18",
+      "addedAt": "2026-12-19T05:32:57.963Z",
+      "summaryCN": "《马歇尔计划》调查报道披露，数十名女性在联邦监狱服刑期间遭受监狱工作人员性侵，并称举报后遭到报复、调查拖延或无人追责。报道聚焦美国联邦监狱局（BOP）长期存在的监管失职：狱警利用职权实施性胁迫，内部申诉机制形同虚设，外部监督缺位。该报道为2024年《监狱强奸消除法》（PREA）实施二十余年后的执法效果评估提供了实证素材，也呼应了国会与司法部监察长办公室此前对BOP性侵案件处理不力的批评。",
+      "summaryEN": "",
+      "whyMattersCN": "该报道触及美国联邦监狱性侵治理的制度性缺陷：PREA虽要求零容忍政策、独立调查与受害者保护，但BOP内部调查缺乏独立性，狱警性侵案件常以行政处分结案，刑事追诉率极低。这为比较法研究提供了样本——中国《监狱法》及检察机关派驻监狱检察制度同样面临服刑人员性侵举报渠道不畅、狱内权力不对等问题。报道揭示的举报报复机制与外部监督缺位，可用于评估监所检察监督、独立投诉受理与第三方调查制度的必要性，对完善服刑人员权利保障具有参考价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "监狱性侵",
+          "class": "criminal"
+        },
+        {
+          "name": "联邦监狱局",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 8,
+      "source": "The Marshall Project"
+    },
+    {
+      "title": "In Third-Country Deportation Case, Supreme Court Should Reject False Analogy to Expedited Removal",
+      "titleCN": "In Third-Country Deportation Case, Supreme Court Should Reject False Analogy to Expedited Removal",
+      "url": "https://www.justsecurity.org/179477/third-country-deportation-case-scotus-false-analogy/?utm_source=rss&utm_medium=rss&utm_campaign=third-country-deportation-case-scotus-false-analogy",
+      "date": "2026-12-18",
+      "addedAt": "2026-12-19T05:32:57.963Z",
+      "summaryCN": "Just Security 刊文分析特朗普政府第三国遣返政策与快速遣返制度的类比争议。文章指出，第三国遣返涉及将非公民送往与其无实质联系的国家，程序保障与快速遣返存在本质差异，最高法院不应接受行政机关的类比主张。该文主张，快速遣返的法定前提是入境或特定情形下的简易程序，而第三国遣返缺乏相应法定授权与程序约束，若最高法院认可该类比，将削弱非公民的正当程序与免于酷刑保护。",
+      "summaryEN": "",
+      "whyMattersCN": "该争议直接关系美国移民法中快速遣返（INA §235(b)）与第三国遣返的适用边界，涉及最高法院对行政机关解释权的审查，以及第五修正案正当程序和不推回原则的适用。若最高法院接受类比，可能扩大行政裁量、压缩司法审查；若拒绝，则强化第三国遣返需个案程序保障的规则。对中国法比较研究而言，可对照出境入境管理法与遣返程序中的程序保障、行政复议与司法审查，提示行政简易程序扩张时的权利保护边界。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "移民法",
+          "class": "constitutional"
+        },
+        {
+          "name": "正当程序",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "Just Security"
+    },
+    {
+      "title": "Prosecutors drop case of man facing return to prison",
+      "titleCN": "Prosecutors drop case of man facing return to prison",
+      "url": "https://www.abajournal.com/news/article/prosecutors-drop-case-of-miami-man-facing-return-to-prison/",
+      "date": "2026-12-18",
+      "addedAt": "2026-12-19T05:32:57.963Z",
+      "summaryCN": "美国联邦上诉法院合议庭于周一批准检方撤销对迈阿密地区一名男子的刑事指控，该男子此前面临重返监狱的风险。案件涉及检方在被告已服刑或处于监督释放期间主动放弃追诉的裁量权，以及上诉法院对该撤诉决定的司法审查。最新进展是上诉法院正式认可撤诉，使被告免于再次入狱，但具体罪名与撤诉理由在现有摘要中未充分披露。",
+      "summaryEN": "",
+      "whyMattersCN": "该案体现美国联邦刑事司法中检方撤诉裁量权与上诉审监督的互动：检方可在被告面临再监禁时主动撤案，而上诉法院对撤诉决定的审查边界值得关注。对中国法而言，可比较检察机关撤回起诉的制度设计——中国刑诉法及司法解释对撤回起诉的条件、时点和效力有严格限制，且撤回后原则上不得再行起诉。本案提示撤诉并非纯粹程序技术，而涉及被告人身自由、一事不再理与司法资源配置，对完善撤回起诉的司法审查标准具有参考价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "刑事司法",
+          "class": "criminal"
+        },
+        {
+          "name": "检方裁量权",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 6,
+      "source": "ABA Journal"
+    },
+    {
       "title": "Trump administration stumbles over basic questions at third-country removal oral argument",
       "titleCN": "Trump administration stumbles over basic questions at third-country removal oral argument",
       "url": "https://www.scotusblog.com/2026/12/trump-administration-stumbles-over-basic-questions-at-third-country-removal-oral-argument/",
@@ -8443,6 +8512,52 @@
   ],
   "research": [
     {
+      "title": "Beyond Gatekeeping: The Decision Making and Discretionary Practices of Police Communications Personnel",
+      "titleCN": "Beyond Gatekeeping: The Decision Making and Discretionary Practices of Police Communications Personnel",
+      "url": "https://doi.org/10.1080/07418825.2026.2777100",
+      "date": "2026-12-18",
+      "addedAt": "2026-12-19T05:33:07.759Z",
+      "summaryCN": "本文聚焦警察通讯人员（接警员与调度员）在警务流程中的决策与裁量实践，挑战将其仅视为信息传递中介的传统定位。研究通过实证方法考察通讯人员如何在接警、分类、优先级排序与资源调度中行使实质性裁量，揭示其判断如何影响警力配置、案件分流与当事人权益。结论表明，通讯环节构成警务决策的关键节点，其裁量实践具有独立研究价值，需纳入警务治理与问责框架。",
+      "summaryEN": "",
+      "whyMattersCN": "该研究将警察裁量权研究从一线警员扩展至通讯调度环节，对警务问责、程序正义与算法辅助调度监管具有直接启示。在比较法层面，中国110接处警与警情分流机制同样依赖接警员的分类裁量，本文的实证框架可用于评估警情分级、非警务警情分流及接警质量监督制度。研究方法上，其将组织社会学与街头官僚理论延伸至后台警务，为警务治理研究提供新路径。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "警察裁量权",
+          "class": "criminal"
+        },
+        {
+          "name": "警务治理",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Justice Quarterly"
+    },
+    {
+      "title": "A picture worth a thousand words: The effect of murals on crime",
+      "titleCN": "A picture worth a thousand words: The effect of murals on crime",
+      "url": "https://doi.org/10.1111/1745-9133.70046",
+      "date": "2026-12-05",
+      "addedAt": "2026-12-19T05:33:07.759Z",
+      "summaryCN": "该文以情境犯罪预防理论为基础，利用费城壁画艺术项目分批实施的时空差异构建准实验设计，检验大型户外壁画对犯罪的影响。研究发现，壁画绘制开始后相关街段犯罪显著下降，主要集中在夜间财产犯罪，降幅约23%，相当于每街段每季度减少约0.06起案件。论文将壁画纳入场所导向干预的实证评估框架，为低成本环境设计预防犯罪提供了新证据。",
+      "summaryEN": "",
+      "whyMattersCN": "该文对刑事政策与犯罪预防具有直接启发：其一，将公共艺术纳入情境犯罪预防的场所干预工具箱，拓展了环境设计预防犯罪的理论边界；其二，采用交错实施准实验设计，为评估城市更新、社区营造等政策的犯罪外溢效应提供了可复制的方法论模板；其三，对中国城市更新、老旧小区改造及公共空间治理具有比较法参考价值，提示在评估环境整治成效时应纳入犯罪与治安指标，并关注夜间财产犯罪的时空分布。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "情境犯罪预防",
+          "class": "criminal"
+        },
+        {
+          "name": "准实验设计",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Criminology & Public Policy"
+    },
+    {
       "title": "When Suicidality and Autonomous Choice Coexist: Evidentiary Ambivalence and the Justification of Psychiatric Medical Assistance in Dying",
       "titleCN": "When Suicidality and Autonomous Choice Coexist: Evidentiary Ambivalence and the Justification of Psychiatric Medical Assistance in Dying",
       "url": "https://doi.org/10.1002/bsl.70114",
@@ -8464,29 +8579,6 @@
       ],
       "quality_score": 8,
       "journal": "Behavioral Sciences & the Law"
-    },
-    {
-      "title": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
-      "titleCN": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
-      "url": "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/",
-      "date": "2026-12-14",
-      "addedAt": "2026-12-18T05:43:54.438Z",
-      "summaryCN": "该文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人倾家荡产》为切入点，虚构祖母被圣诞老人雪橇撞死后其配偶寻求赔偿的叙事，借以讨论侵权法中的责任认定、因果关系与损害赔偿问题。论文属于法律与流行文化交叉的随笔式评论，通过圣诞诉讼的荒诞情节反思侵权归责与司法救济的边界，但未提出明确的实证方法或系统性制度方案。",
-      "summaryEN": "",
-      "whyMattersCN": "该文的价值在于以流行文化叙事作为侵权法教学与公众法意识研究的素材，提示研究者关注虚构案例在归责原则、注意义务与损害赔偿计算中的分析功能。其局限在于缺乏实证数据与比较法框架，难以直接为中国侵权责任法或司法实践提供制度性启发；若作为法律与文学、法学教育方法的辅助材料，可参考其以通俗文本训练法律推理的思路，但不宜作为核心学术贡献收录。",
-      "whyMattersEN": "",
-      "tags": [
-        {
-          "name": "侵权法",
-          "class": ""
-        },
-        {
-          "name": "法律与流行文化",
-          "class": ""
-        }
-      ],
-      "quality_score": 6,
-      "journal": "Penn Law Review"
     },
     {
       "title": "Originalist Reform in a Common-Law System: Notes on Barnett, Solum, and Party Presentation",
@@ -13436,11 +13528,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-18T05:44:10.604Z",
+    "updatedAt": "2026-12-19T05:33:25.495Z",
     "generator": "ai",
-    "checkedAt": "2026-12-18T05:44:10.604Z"
+    "checkedAt": "2026-12-19T05:33:25.495Z"
   },
   "digests": [
+    {
+      "date": "2026-12-19",
+      "generatedAt": "2026-12-19T05:33:25.489Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "《马歇尔计划》调查报道披露，数十名女性在联邦监狱服刑期间遭监狱工作人员性侵，举报后遭报复、调查拖延或无人追责，指向联邦监狱局内部申诉机制与外部监督的长期失职。该报道为评估《监狱强奸消除法》实施二十余年后的执法效果提供了实证素材。",
+          "refs": [
+            "https://www.themarshallproject.org/2026/12/18/federal-prison-sexual-abuse-women-profiles"
+          ],
+          "relevance": "监狱与矫正方向：服刑人员性侵举报与狱内监督失效的实证材料。"
+        },
+        {
+          "text": "Justice Quarterly 论文考察警察通讯人员在接警、分类、优先级排序与资源调度中的裁量实践，认为其判断影响警力配置、案件分流与当事人权益，通讯环节构成警务决策的关键节点，应纳入警务治理与问责框架。",
+          "refs": [
+            "https://doi.org/10.1080/07418825.2026.2777100"
+          ],
+          "relevance": "法律实证研究方法方向：将裁量研究扩展至后台警务的实证框架。"
+        },
+        {
+          "text": "Criminology & Public Policy 论文利用费城壁画项目分批实施的时空差异构建准实验设计，发现壁画绘制开始后相关街段犯罪显著下降，主要集中在夜间财产犯罪，降幅约23%，为低成本环境设计预防犯罪提供新证据。",
+          "refs": [
+            "https://doi.org/10.1111/1745-9133.70046"
+          ],
+          "relevance": "法律实证研究方法方向：交错实施准实验设计评估场所干预的犯罪效应。"
+        },
+        {
+          "text": "Just Security 刊文分析第三国遣返与快速遣返的类比争议，指出第三国遣返涉及将非公民送往与其无实质联系的国家，程序保障与快速遣返存在本质差异，主张最高法院不应接受行政机关的类比主张，否则将削弱正当程序与免于酷刑保护。",
+          "refs": [
+            "https://www.justsecurity.org/179477/third-country-deportation-case-scotus-false-analogy/?utm_source=rss&utm_medium=rss&utm_campaign=third-country-deportation-case-scotus-false-analogy"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "美国联邦上诉法院合议庭批准检方撤销对迈阿密地区一名男子的刑事指控，该男子此前面临重返监狱的风险。案件涉及检方在被告已服刑或处于监督释放期间主动放弃追诉的裁量权，以及上诉法院对该撤诉决定的司法审查边界。",
+          "refs": [
+            "https://www.abajournal.com/news/article/prosecutors-drop-case-of-miami-man-facing-return-to-prison/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.themarshallproject.org/2026/12/18/federal-prison-sexual-abuse-women-profiles",
+        "https://www.justsecurity.org/179477/third-country-deportation-case-scotus-false-analogy/?utm_source=rss&utm_medium=rss&utm_campaign=third-country-deportation-case-scotus-false-analogy",
+        "https://doi.org/10.1080/07418825.2026.2777100",
+        "https://doi.org/10.1111/1745-9133.70046",
+        "https://www.abajournal.com/news/article/prosecutors-drop-case-of-miami-man-facing-return-to-prison/"
+      ]
+    },
     {
       "date": "2026-12-18",
       "generatedAt": "2026-12-18T05:44:10.598Z",
