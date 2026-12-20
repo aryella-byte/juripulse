@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Prosecutors drop case of man facing return to prison",
+      "titleCN": "Prosecutors drop case of man facing return to prison",
+      "url": "https://www.abajournal.com/news/article/prosecutors-drop-case-of-miami-man-facing-return-to-prison/",
+      "date": "2026-12-18",
+      "addedAt": "2026-12-20T05:28:01.109Z",
+      "summaryCN": "美国联邦上诉法院合议庭周一批准检方撤销对迈阿密地区一名男子的起诉，该男子此前面临重返监狱的风险。案件涉及检方在被告可能因违反监督释放条件而被重新收监时主动撤诉的程序选择。上诉法院的批准意味着检方撤案决定获得司法确认，被告不再面临基于该案的监禁执行。摘要未披露具体罪名、撤诉理由及合议庭说理，但该案凸显联邦刑事程序中检方撤诉权与被告程序保障之间的张力。",
+      "summaryEN": "",
+      "whyMattersCN": "该案触及联邦刑事司法中检方撤诉权的边界与被告的程序性保护。在监督释放或缓刑撤销程序中，检方撤诉可能使被告免于重新收监，但也引发被告是否应获得终局性处理、撤诉是否需法院审查等争议。上诉法院对撤诉决定的批准，为下级法院如何处理检方在收监执行阶段的撤诉请求提供了程序参照。对中国法而言，可比较检察机关撤回起诉的审查机制、被告人权利保障及撤诉后是否可再诉等规则，提示在刑事追诉终结环节强化司法审查与被告救济的制度价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "刑事程序",
+          "class": "criminal"
+        },
+        {
+          "name": "检方撤诉",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 6,
+      "source": "ABA Journal"
+    },
+    {
+      "title": "Secret Arrests Have Been Rare in the U.S. — Until Now",
+      "titleCN": "Secret Arrests Have Been Rare in the U.S. — Until Now",
+      "url": "https://www.themarshallproject.org/2026/12/19/ice-public-police-jail-arrest",
+      "date": "2026-12-19",
+      "addedAt": "2026-12-20T05:28:01.109Z",
+      "summaryCN": "《马歇尔计划》报道指出，美国地方监狱在押人员姓名历来向公众开放，构成刑事司法透明度的基础。但在特朗普政府时期，移民与海关执法局（ICE）开始在地方监狱中临时隐藏被拘留者身份信息，使秘密逮捕从罕见现象变为系统性做法。报道梳理了这一做法对公开记录制度、被拘留者家属知情权及律师会见权的冲击，并指出其与宪法第一修正案公众知情权、正当程序保障之间的张力。",
+      "summaryEN": "",
+      "whyMattersCN": "该报道触及美国刑事司法与移民执法交叉领域的核心制度问题：地方监狱在押人员名单的公开性源于普通法传统与州公开记录法，是家属寻人、律师代理、媒体监督和学术研究的基础设施。ICE系统性隐匿被拘留者身份，实质上绕过了公开记录法的透明要求，可能削弱人身保护令救济的可及性，并使被拘留者面临无法联系律师的风险。比较法上，中国刑事诉讼法与看守所条例同样规定在押人员信息告知家属的义务，此案提示执法透明与国家安全例外之间需要明确的法定边界与司法审查机制。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "移民执法",
+          "class": "constitutional"
+        },
+        {
+          "name": "刑事司法透明度",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "The Marshall Project"
+    },
+    {
+      "title": "Trans troops can’t be forced to serve as assigned birth sex, federal judge rules",
+      "titleCN": "Trans troops can’t be forced to serve as assigned birth sex, federal judge rules",
+      "url": "https://www.abajournal.com/news/article/federal-judge-rules-transgender-troops-cant-be-forced-to-serve-in-their-assigned-birth-sex/",
+      "date": "2026-12-18",
+      "addedAt": "2026-12-20T05:28:01.109Z",
+      "summaryCN": "美国联邦法官周四裁定，其2025年阻止驱逐跨性别军人的禁令，同时禁止五角大楼要求跨性别军人按出生指定性别着装或呈现。该裁定将此前禁令的保护范围延伸至服役期间的性别表达要求，实质限制了军方以行政规章方式强制跨性别军人服从出生性别规范的做法。案件涉及联邦法院对军队人事政策与性别平等保护的司法审查边界，最新进展是法院明确禁令涵盖着装与呈现要求，而非仅限驱逐。",
+      "summaryEN": "",
+      "whyMattersCN": "该裁定触及美国宪政体制下司法审查与军事人事自主权的张力：法院以初步禁令延伸保护范围，表明性别表达要求可能构成对跨性别军人的差别对待，需接受平等保护审查。制度上，它强化了联邦法院对国防部行政规章的司法约束，并为后续类似案件确立禁令解释先例。比较法上，中国法语境下军队纪律与性别平等、人格尊严保护的协调亦具参考意义，提示军事管理规范须受比例原则与基本权利保障的检验。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "跨性别军人",
+          "class": "constitutional"
+        },
+        {
+          "name": "平等保护",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "ABA Journal"
+    },
+    {
       "title": "‘Why Won’t Anyone Do Anything?’ For These Women in Prison, Rape Came With Their Sentence",
       "titleCN": "‘Why Won’t Anyone Do Anything?’ For These Women in Prison, Rape Came With Their Sentence",
       "url": "https://www.themarshallproject.org/2026/12/18/federal-prison-sexual-abuse-women-profiles",
@@ -45,29 +114,6 @@
       ],
       "quality_score": 7,
       "source": "Just Security"
-    },
-    {
-      "title": "Prosecutors drop case of man facing return to prison",
-      "titleCN": "Prosecutors drop case of man facing return to prison",
-      "url": "https://www.abajournal.com/news/article/prosecutors-drop-case-of-miami-man-facing-return-to-prison/",
-      "date": "2026-12-18",
-      "addedAt": "2026-12-19T05:32:57.963Z",
-      "summaryCN": "美国联邦上诉法院合议庭于周一批准检方撤销对迈阿密地区一名男子的刑事指控，该男子此前面临重返监狱的风险。案件涉及检方在被告已服刑或处于监督释放期间主动放弃追诉的裁量权，以及上诉法院对该撤诉决定的司法审查。最新进展是上诉法院正式认可撤诉，使被告免于再次入狱，但具体罪名与撤诉理由在现有摘要中未充分披露。",
-      "summaryEN": "",
-      "whyMattersCN": "该案体现美国联邦刑事司法中检方撤诉裁量权与上诉审监督的互动：检方可在被告面临再监禁时主动撤案，而上诉法院对撤诉决定的审查边界值得关注。对中国法而言，可比较检察机关撤回起诉的制度设计——中国刑诉法及司法解释对撤回起诉的条件、时点和效力有严格限制，且撤回后原则上不得再行起诉。本案提示撤诉并非纯粹程序技术，而涉及被告人身自由、一事不再理与司法资源配置，对完善撤回起诉的司法审查标准具有参考价值。",
-      "whyMattersEN": "",
-      "tags": [
-        {
-          "name": "刑事司法",
-          "class": "criminal"
-        },
-        {
-          "name": "检方裁量权",
-          "class": "criminal"
-        }
-      ],
-      "quality_score": 6,
-      "source": "ABA Journal"
     },
     {
       "title": "Trump administration stumbles over basic questions at third-country removal oral argument",
@@ -8512,6 +8558,52 @@
   ],
   "research": [
     {
+      "title": "Using <i>PanelMatch</i> to Estimate the Causal Effects of Police Interventions with Irregular Treatment Patterns: An Assessment of the NYPD’s Summer All Out, 2014–2019",
+      "titleCN": "Using <i>PanelMatch</i> to Estimate the Causal Effects of Police Interventions with Irregular Treatment Patterns: An Assessment of the NYPD’s Summer All Out, 2014–2019",
+      "url": "https://link.springer.com/article/10.1007/s10940-026-09678-2",
+      "date": "2026-08-03",
+      "addedAt": "2026-12-20T05:28:14.078Z",
+      "summaryCN": "本文评估纽约市警察局2014至2019年间间歇性部署的夏季全勤步行巡逻项目对犯罪结果的影响。由于处理时点不规则且非随机，作者先以双向固定效应双重差分分析十年分局月度面板，再引入此前未用于犯罪学的PanelMatch匹配加权估计量，按处理前结果轨迹选择并重加权控制单元，以检验部署是否降低犯罪。",
+      "summaryEN": "",
+      "whyMattersCN": "该文的方法论贡献在于将PanelMatch用于处理模式不规则的警务干预评估，回应了双向固定效应在交错处理与异质效应下可能产生的偏误，对治安干预的因果识别具有直接借鉴意义。制度层面，它提示以警力存在为基础的巡逻项目需在部署时点、持续期与对照选择上审慎设计，否则难以区分项目效应与分局间既有差异。对中国警务资源配置、巡逻勤务评估及治安政策成本收益分析亦有比较法启发。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "警务干预",
+          "class": "criminal"
+        },
+        {
+          "name": "因果推断",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "J Quantitative Criminology"
+    },
+    {
+      "title": "Violence, Inflation, and Income: Homicides in Sweden, 1861-2020",
+      "titleCN": "Violence, Inflation, and Income: Homicides in Sweden, 1861-2020",
+      "url": "https://link.springer.com/article/10.1007/s10940-026-09695-1",
+      "date": "2026-10-23",
+      "addedAt": "2026-12-20T05:28:14.078Z",
+      "summaryCN": "该文考察1861至2020年瑞典凶杀率与宏观经济条件之间的长期关系，重点检验通货膨胀与人均收入增长是否系统性地关联凶杀率，并评估二者是否存在非对称或非线性模式。研究使用瑞典年度历史时间序列数据，涵盖凶杀率、人均GDP、消费者价格指数与酒精消费量，采用FMOLS、CCR、DOLS等协整技术估计长期关系，并以ARDL模型补充考察均衡调整过程。",
+      "summaryEN": "",
+      "whyMattersCN": "该文对刑事政策与宏观治理的交叉研究具有方法示范意义：以160年长时段历史序列检验通胀、收入增长与暴力犯罪的长期协整关系，并引入非对称与非线性设定，可为中国犯罪学实证研究提供时间序列与协整分析范式。其结论有助于反思经济下行期以治安扩张回应犯罪的政策假设，提示刑事立法与资源配置应区分短期波动与长期结构因素，并关注酒精消费等中介变量在暴力治理中的作用。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "凶杀率",
+          "class": "criminal"
+        },
+        {
+          "name": "宏观经济",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "J Quantitative Criminology"
+    },
+    {
       "title": "Beyond Gatekeeping: The Decision Making and Discretionary Practices of Police Communications Personnel",
       "titleCN": "Beyond Gatekeeping: The Decision Making and Discretionary Practices of Police Communications Personnel",
       "url": "https://doi.org/10.1080/07418825.2026.2777100",
@@ -13528,11 +13620,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-19T05:33:25.495Z",
+    "updatedAt": "2026-12-20T05:28:30.664Z",
     "generator": "ai",
-    "checkedAt": "2026-12-19T05:33:25.495Z"
+    "checkedAt": "2026-12-20T05:28:30.664Z"
   },
   "digests": [
+    {
+      "date": "2026-12-20",
+      "generatedAt": "2026-12-20T05:28:30.658Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "《马歇尔计划》报道，ICE 在特朗普政府时期于地方监狱临时隐藏被拘留者身份信息，使秘密逮捕从罕见变为系统性做法。地方监狱在押人员名单的公开性本是家属寻人、律师代理与媒体监督的基础，此举冲击公开记录制度、家属知情权与律师会见权，并与第一修正案公众知情权、正当程序保障形成张力。",
+          "refs": [
+            "https://www.themarshallproject.org/2026/12/19/ice-public-police-jail-arrest"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "美国联邦上诉法院合议庭批准检方撤销对迈阿密一名男子的起诉，该男子此前可能因违反监督释放条件被重新收监。案件凸显联邦刑事程序中检方撤诉权与被告程序保障的张力，涉及撤诉是否需法院审查、被告能否获得终局性处理等争议，为收监执行阶段的撤诉请求提供程序参照。",
+          "refs": [
+            "https://www.abajournal.com/news/article/prosecutors-drop-case-of-miami-man-facing-return-to-prison/"
+          ],
+          "relevance": "涉及监督释放撤销与重新收监的程序规则，可提供刑罚执行与程序保障的材料。"
+        },
+        {
+          "text": "《定量犯罪学杂志》一文评估纽约市警察局2014至2019年间间歇性部署的夏季全勤步行巡逻项目对犯罪的影响。作者先以双向固定效应双重差分分析分局月度面板，再引入此前未用于犯罪学的 PanelMatch 匹配加权估计量，按处理前结果轨迹选择并重加权控制单元，以应对处理时点不规则与非随机部署带来的识别问题。",
+          "refs": [
+            "https://link.springer.com/article/10.1007/s10940-026-09678-2"
+          ],
+          "relevance": "法律实证研究方法：PanelMatch 用于处理模式不规则的警务干预因果评估。"
+        },
+        {
+          "text": "该文考察1861至2020年瑞典凶杀率与宏观经济条件的长期关系，检验通货膨胀与人均收入增长是否系统关联凶杀率，并评估非对称或非线性模式。研究使用年度历史时间序列数据，涵盖凶杀率、人均GDP、消费者价格指数与酒精消费量，采用 FMOLS、CCR、DOLS 等协整技术估计长期关系，并以 ARDL 模型补充考察均衡调整过程。",
+          "refs": [
+            "https://link.springer.com/article/10.1007/s10940-026-09695-1"
+          ],
+          "relevance": "法律实证研究方法：长时段时间序列与协整分析用于检验经济条件与暴力犯罪的关系。"
+        },
+        {
+          "text": "美国联邦法官裁定，其2025年阻止驱逐跨性别军人的禁令同时禁止五角大楼要求跨性别军人按出生指定性别着装或呈现，将保护范围延伸至服役期间的性别表达要求。该裁定涉及联邦法院对军队人事政策与性别平等保护的司法审查边界，实质限制了军方以行政规章强制服从出生性别规范的做法。",
+          "refs": [
+            "https://www.abajournal.com/news/article/federal-judge-rules-transgender-troops-cant-be-forced-to-serve-in-their-assigned-birth-sex/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.themarshallproject.org/2026/12/19/ice-public-police-jail-arrest",
+        "https://www.abajournal.com/news/article/federal-judge-rules-transgender-troops-cant-be-forced-to-serve-in-their-assigned-birth-sex/",
+        "https://link.springer.com/article/10.1007/s10940-026-09678-2",
+        "https://link.springer.com/article/10.1007/s10940-026-09695-1",
+        "https://www.abajournal.com/news/article/prosecutors-drop-case-of-miami-man-facing-return-to-prison/"
+      ]
+    },
     {
       "date": "2026-12-19",
       "generatedAt": "2026-12-19T05:33:25.489Z",
