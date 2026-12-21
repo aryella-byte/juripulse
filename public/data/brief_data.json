@@ -1,27 +1,73 @@
 {
   "news": [
     {
+      "title": "No Conceivable Legal Basis: White House Targeting of Somali Refugees",
+      "titleCN": "No Conceivable Legal Basis: White House Targeting of Somali Refugees",
+      "url": "https://www.justsecurity.org/179988/rubio-somali-mass-deportation-law/?utm_source=rss&utm_medium=rss&utm_campaign=rubio-somali-mass-deportation-law",
+      "date": "2026-12-20",
+      "addedAt": "2026-12-21T06:00:26.723Z",
+      "summaryCN": "白宫宣布针对索马里难民的新计划，拟扩大对外交政策驱逐理由的适用。Just Security 评论指出，该计划实质上是在规避联邦法院既有裁决，并将《移民与国籍法》中的外交政策驱逐条款拉伸至难以辨认的程度，缺乏可想象的法律依据。文章认为此举可能构成对司法审查的架空，并挑战行政驱逐权与法院禁令之间的边界。",
+      "summaryEN": "",
+      "whyMattersCN": "该争议直接触及美国移民法中外交政策驱逐理由的适用范围，以及行政机关能否以国家安全为由绕过联邦法院禁令。若白宫计划落地，将检验法院对行政驱逐决定的审查强度，并可能重塑《移民与国籍法》第237条相关判例的边界。对中国法而言，可比较行政裁量权与司法审查的张力，以及国家安全例外条款在移民与出入境管理中的解释限度，具有制度借鉴意义。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "移民法",
+          "class": "constitutional"
+        },
+        {
+          "name": "外交政策驱逐",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "Just Security"
+    },
+    {
       "title": "Prosecutors drop case of man facing return to prison",
       "titleCN": "Prosecutors drop case of man facing return to prison",
       "url": "https://www.abajournal.com/news/article/prosecutors-drop-case-of-miami-man-facing-return-to-prison/",
       "date": "2026-12-18",
-      "addedAt": "2026-12-20T05:28:01.109Z",
-      "summaryCN": "美国联邦上诉法院合议庭周一批准检方撤销对迈阿密地区一名男子的起诉，该男子此前面临重返监狱的风险。案件涉及检方在被告可能因违反监督释放条件而被重新收监时主动撤诉的程序选择。上诉法院的批准意味着检方撤案决定获得司法确认，被告不再面临基于该案的监禁执行。摘要未披露具体罪名、撤诉理由及合议庭说理，但该案凸显联邦刑事程序中检方撤诉权与被告程序保障之间的张力。",
+      "addedAt": "2026-12-21T06:00:26.723Z",
+      "summaryCN": "美国联邦上诉法院合议庭批准检方撤销对迈阿密地区一名男子的起诉，该男子原本面临重返监狱。此案涉及检方在定罪或量刑后主动放弃追诉的裁量权，以及被告在程序中的处境。最新进展是上诉法院确认撤案决定，使该男子免于再次入狱。",
       "summaryEN": "",
-      "whyMattersCN": "该案触及联邦刑事司法中检方撤诉权的边界与被告的程序性保护。在监督释放或缓刑撤销程序中，检方撤诉可能使被告免于重新收监，但也引发被告是否应获得终局性处理、撤诉是否需法院审查等争议。上诉法院对撤诉决定的批准，为下级法院如何处理检方在收监执行阶段的撤诉请求提供了程序参照。对中国法而言，可比较检察机关撤回起诉的审查机制、被告人权利保障及撤诉后是否可再诉等规则，提示在刑事追诉终结环节强化司法审查与被告救济的制度价值。",
+      "whyMattersCN": "该案凸显联邦刑事司法中检方撤诉裁量权与被告程序保障之间的张力。检方在被告已面临重返监狱风险时撤案，涉及撤诉是否需经法院审查、被告能否主张恶意追诉或程序性救济等制度问题。对中国法而言，可比较检察机关撤回起诉的审查机制、被告人权利保障及撤诉后国家赔偿或程序终结规则，具有比较法参考价值。",
       "whyMattersEN": "",
       "tags": [
         {
-          "name": "刑事程序",
+          "name": "刑事司法",
           "class": "criminal"
         },
         {
-          "name": "检方撤诉",
+          "name": "检方裁量权",
           "class": "criminal"
         }
       ],
       "quality_score": 6,
       "source": "ABA Journal"
+    },
+    {
+      "title": "Court agrees to hear Trump administration's appeal in E. Jean Carroll suit",
+      "titleCN": "Court agrees to hear Trump administration's appeal in E. Jean Carroll suit",
+      "url": "https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/",
+      "date": "2026-12-16",
+      "addedAt": "2026-12-21T06:00:26.723Z",
+      "summaryCN": "美国最高法院同意受理特朗普政府在E. Jean Carroll诽谤案中的上诉。政府主张，特朗普发表涉案言论时系以总统身份行事，故联邦政府应可代替其成为被告。法院周三发布的简短命令清单批准了政府的调卷申请，但未对特朗普本人另行提交的、要求审查其总统任内免于民事诉讼问题的申请作出处理。该案涉及总统言论的官方行为认定与联邦政府替代被告（Westfall Act）的适用边界。",
+      "summaryEN": "",
+      "whyMattersCN": "本案核心是总统职务行为与个人行为的区分标准，以及联邦政府能否依《联邦侵权索赔法》下的Westfall Act替代总统成为被告。若最高法院支持政府立场，将实质改变针对总统诽谤言论的诉讼结构，并影响总统在任期间言论的民事责任分配。该问题与克林顿诉琼斯案、特朗普诉万斯案确立的总统民事诉讼豁免边界形成对照，也为比较法上研究国家元首职务行为认定、政府替代责任与个人责任划分提供重要参照。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "最高法院",
+          "class": "constitutional"
+        },
+        {
+          "name": "总统豁免",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "SCOTUSblog"
     },
     {
       "title": "Secret Arrests Have Been Rare in the U.S. — Until Now",
@@ -8558,6 +8604,52 @@
   ],
   "research": [
     {
+      "title": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
+      "titleCN": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
+      "url": "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-21T06:00:52.171Z",
+      "summaryCN": "本文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人破产》为切入点，虚构地考察圣诞老人雪橇致人死亡后的侵权责任问题。论文借这一荒诞情境讨论过失认定、因果关系、损害赔偿范围以及圣诞老人作为被告的诉讼资格与豁免抗辩等传统侵权法规则，并追问节日虚构叙事如何映射真实法律体系中的责任分配逻辑。",
+      "summaryEN": "",
+      "whyMattersCN": "该文虽以节日歌曲为素材，但实质是以假设案例方法检验侵权法核心要件：注意义务标准、因果关系判断、损害赔偿计算及被告适格与豁免问题。其价值在于示范如何用极端虚构事实暴露规则边界与论证漏洞，对侵权法教学与比较法研究具有启发意义；对中国法而言，可借以反思民法典侵权责任编中过失认定与责任免除条款在非常规情境下的适用弹性，并提示假设案例方法在法学论证中的方法论价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "侵权法",
+          "class": ""
+        },
+        {
+          "name": "假设案例方法",
+          "class": ""
+        }
+      ],
+      "quality_score": 6,
+      "journal": "Penn Law Review"
+    },
+    {
+      "title": "Different Targets, Different Warning Signs: Pre‐Attack Communication and Target Selection in Lone‐Offender Violence",
+      "titleCN": "Different Targets, Different Warning Signs: Pre‐Attack Communication and Target Selection in Lone‐Offender Violence",
+      "url": "https://doi.org/10.1002/bsl.70115",
+      "date": "2026-12-19",
+      "addedAt": "2026-12-21T06:00:52.171Z",
+      "summaryCN": "本文基于81名已实施或经定罪策划袭击的暴力独狼犯罪者新数据库，将袭击前通信中的12项风险指标编码为有或无，考察风险信号与目标选择之间的关联。结果显示，平均每人呈现6.2项指标，其中不满与信息泄露最为普遍，极端意识形态关联最少；不同目标类型的犯罪者画像存在系统性差异，表明袭击前通信中的风险指标可作为目标选择的预警信号。",
+      "summaryEN": "",
+      "whyMattersCN": "该研究对反恐预警、威胁评估与刑事侦查具有直接制度意义：传统风险评估多聚焦意识形态动机，而本文证明即便缺乏连贯意识形态，通信中的不满表达与信息泄露等行为指标仍能区分目标类型，为情报筛查、社区预警和平台内容监测提供可操作的风险分层依据。方法上，其编码框架与81例数据库可为我国涉恐涉暴案件的风险评估量表本土化、独狼犯罪预防立法及跨部门信息共享机制提供比较法参照。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "独狼暴力",
+          "class": "criminal"
+        },
+        {
+          "name": "威胁评估",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Behavioral Sciences & the Law"
+    },
+    {
       "title": "Using <i>PanelMatch</i> to Estimate the Causal Effects of Police Interventions with Irregular Treatment Patterns: An Assessment of the NYPD’s Summer All Out, 2014–2019",
       "titleCN": "Using <i>PanelMatch</i> to Estimate the Causal Effects of Police Interventions with Irregular Treatment Patterns: An Assessment of the NYPD’s Summer All Out, 2014–2019",
       "url": "https://link.springer.com/article/10.1007/s10940-026-09678-2",
@@ -13620,11 +13712,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-20T05:28:30.664Z",
+    "updatedAt": "2026-12-21T06:01:06.318Z",
     "generator": "ai",
-    "checkedAt": "2026-12-20T05:28:30.664Z"
+    "checkedAt": "2026-12-21T06:01:06.318Z"
   },
   "digests": [
+    {
+      "date": "2026-12-21",
+      "generatedAt": "2026-12-21T06:01:06.311Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "美国最高法院同意受理特朗普政府在E. Jean Carroll诽谤案中的上诉，政府主张特朗普发表涉案言论时系以总统身份行事，联邦政府应可依Westfall Act替代其成为被告；法院未处理特朗普本人关于总统任内民事豁免的申请。核心问题是总统职务行为与个人行为的区分标准及政府替代责任的边界。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "白宫宣布针对索马里难民的新计划，拟扩大外交政策驱逐理由的适用。Just Security评论认为该计划实质在规避联邦法院既有裁决，将《移民与国籍法》外交政策驱逐条款拉伸至难以辨认的程度，缺乏可想象的法律依据，可能架空司法审查。争议在于行政驱逐权与法院禁令的边界。",
+          "refs": [
+            "https://www.justsecurity.org/179988/rubio-somali-mass-deportation-law/?utm_source=rss&utm_medium=rss&utm_campaign=rubio-somali-mass-deportation-law"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "论文基于81名已实施或经定罪策划袭击的独狼犯罪者数据库，将袭击前通信中的12项风险指标编码为有或无，考察其与目标选择的关联。结果显示平均每人呈现6.2项指标，不满与信息泄露最普遍，极端意识形态关联最少，不同目标类型的犯罪者画像存在系统性差异。",
+          "refs": [
+            "https://doi.org/10.1002/bsl.70115"
+          ],
+          "relevance": "刑事司法与监狱矫正：独狼犯罪者袭击前通信的风险指标与目标选择数据，可用于威胁评估与预警研究。"
+        },
+        {
+          "text": "美国联邦上诉法院合议庭批准检方撤销对迈阿密地区一名男子的起诉，该男子原本面临重返监狱。案件涉及检方在定罪或量刑后主动放弃追诉的裁量权，以及撤诉是否需经法院审查、被告能否主张恶意追诉或程序性救济等问题。",
+          "refs": [
+            "https://www.abajournal.com/news/article/prosecutors-drop-case-of-miami-man-facing-return-to-prison/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "论文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作为切入点，虚构考察圣诞老人雪橇致人死亡后的侵权责任，讨论过失认定、因果关系、损害赔偿范围及被告资格与豁免抗辩等传统侵权法规则，示范以极端虚构事实检验规则边界与论证漏洞的假设案例方法。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/",
+        "https://www.justsecurity.org/179988/rubio-somali-mass-deportation-law/?utm_source=rss&utm_medium=rss&utm_campaign=rubio-somali-mass-deportation-law",
+        "https://doi.org/10.1002/bsl.70115",
+        "https://www.abajournal.com/news/article/prosecutors-drop-case-of-miami-man-facing-return-to-prison/",
+        "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+      ]
+    },
     {
       "date": "2026-12-20",
       "generatedAt": "2026-12-20T05:28:30.658Z",
