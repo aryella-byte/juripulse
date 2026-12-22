@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Should the court find a friend to defend a conviction?",
+      "titleCN": "Should the court find a friend to defend a conviction?",
+      "url": "https://www.scotusblog.com/2026/12/should-the-court-find-a-friend-to-defend-a-conviction/",
+      "date": "2026-12-21",
+      "addedAt": "2026-12-22T06:54:41.343Z",
+      "summaryCN": "文章以Glossip诉俄克拉荷马州案为切入点：该案中州总检察长基于独立调查和独立律师审查承认错误，最高法院据此撤销死刑判决并发回重审，但州刑事上诉法院拒绝给予救济。文章讨论的核心问题是，当控方承认错误而州法院仍维持定罪时，联邦最高法院是否有权、以及在何种条件下介入，并探讨法院是否应指定一名“法庭之友”来为定罪辩护，以保障对抗性程序的完整性。",
+      "summaryEN": "",
+      "whyMattersCN": "该文触及联邦最高法院对州刑事判决的审查边界、控方认错后的程序保障，以及对抗制中“无对抗”情形的制度补救。若法院在控方放弃辩护时指定法庭之友，将影响联邦人身保护令审查、州法院终局性以及死刑案件中的错误纠正机制。对中国法而言，可比较检察机关认错与法院纠错的关系、审判监督程序的启动条件，以及死刑复核中如何确保控辩平衡，具有程序法比较价值。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "死刑复核",
+          "class": "criminal"
+        },
+        {
+          "name": "联邦最高法院",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 8,
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "Prosecutors Criminally Charge More Migrants Crossing Border, Overwhelming Federal Courts",
+      "titleCN": "Prosecutors Criminally Charge More Migrants Crossing Border, Overwhelming Federal Courts",
+      "url": "https://www.themarshallproject.org/2026/12/21/border-federal-courts-migrants-crimes-entry",
+      "date": "2026-12-21",
+      "addedAt": "2026-12-22T06:54:41.343Z",
+      "summaryCN": "《马歇尔计划》报道称，美国联邦检察官在亚利桑那、新墨西哥和得克萨斯等边境州大幅增加对移民的刑事起诉，主要依据非法入境罪，导致联邦法院案件积压、庭审排期紧张。报道揭示刑事司法系统在边境执法中的负荷与资源分配问题，涉及联邦刑事管辖权、快速审理与被告辩护权之间的张力。",
+      "summaryEN": "",
+      "whyMattersCN": "该报道触及美国边境刑事执法的制度性后果：非法入境罪的大量适用使联邦法院从审理复杂案件转向处理轻罪，影响司法资源配置与被告获得律师、快速审理的权利。比较法上，可启发中国对行政违法与刑事犯罪边界、轻微犯罪治理及司法负荷的讨论；也提示研究刑事起诉政策与移民执法交叉时的实证方法。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "移民刑事执法",
+          "class": "criminal"
+        },
+        {
+          "name": "联邦法院负荷",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 7,
+      "source": "The Marshall Project"
+    },
+    {
+      "title": "The Possibility of Surrender: Why Rubio’s End State for the ICC Would be so Damaging",
+      "titleCN": "The Possibility of Surrender: Why Rubio’s End State for the ICC Would be so Damaging",
+      "url": "https://www.justsecurity.org/179229/rubios-end-state-icc-damaging/?utm_source=rss&utm_medium=rss&utm_campaign=rubios-end-state-icc-damaging",
+      "date": "2026-12-21",
+      "addedAt": "2026-12-22T06:54:41.343Z",
+      "summaryCN": "文章分析美国国务卿鲁比奥提出的国际刑事法院改革终局方案，指出该方案实质是要求ICC向美国政治压力让步。作者认为，一旦接受此类要求，ICC将被迫在管辖与起诉上作出结构性退让，例如以国籍为由限制对特定国家国民的追诉，从而削弱其追究战争罪与危害人类罪的能力。文章将当前美方施压置于ICC与美国长期对抗的脉络中，论证这种让步不仅损害法院独立性，也会为基于国籍的豁免打开缺口。",
+      "summaryEN": "",
+      "whyMattersCN": "该文触及国际刑事司法制度的核心问题：ICC的补充性原则、缔约国合作义务与安理会转介机制如何抵御大国政治压力。若法院以国籍为标准限制管辖或起诉，将直接冲击《罗马规约》第12条属地管辖与第27条官方身份无关原则，并可能形成事实上的选择性豁免，削弱对战争罪的普遍追诉。对中国而言，这涉及是否加入ICC、如何在国际刑事司法合作中处理主权与普遍管辖张力，以及在大国博弈下维护国际法规则稳定性的比较法启示。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "国际刑事法院",
+          "class": "international"
+        },
+        {
+          "name": "罗马规约",
+          "class": "international"
+        }
+      ],
+      "quality_score": 7,
+      "source": "Just Security"
+    },
+    {
       "title": "No Conceivable Legal Basis: White House Targeting of Somali Refugees",
       "titleCN": "No Conceivable Legal Basis: White House Targeting of Somali Refugees",
       "url": "https://www.justsecurity.org/179988/rubio-somali-mass-deportation-law/?utm_source=rss&utm_medium=rss&utm_campaign=rubio-somali-mass-deportation-law",
@@ -22,29 +91,6 @@
       ],
       "quality_score": 7,
       "source": "Just Security"
-    },
-    {
-      "title": "Prosecutors drop case of man facing return to prison",
-      "titleCN": "Prosecutors drop case of man facing return to prison",
-      "url": "https://www.abajournal.com/news/article/prosecutors-drop-case-of-miami-man-facing-return-to-prison/",
-      "date": "2026-12-18",
-      "addedAt": "2026-12-21T06:00:26.723Z",
-      "summaryCN": "美国联邦上诉法院合议庭批准检方撤销对迈阿密地区一名男子的起诉，该男子原本面临重返监狱。此案涉及检方在定罪或量刑后主动放弃追诉的裁量权，以及被告在程序中的处境。最新进展是上诉法院确认撤案决定，使该男子免于再次入狱。",
-      "summaryEN": "",
-      "whyMattersCN": "该案凸显联邦刑事司法中检方撤诉裁量权与被告程序保障之间的张力。检方在被告已面临重返监狱风险时撤案，涉及撤诉是否需经法院审查、被告能否主张恶意追诉或程序性救济等制度问题。对中国法而言，可比较检察机关撤回起诉的审查机制、被告人权利保障及撤诉后国家赔偿或程序终结规则，具有比较法参考价值。",
-      "whyMattersEN": "",
-      "tags": [
-        {
-          "name": "刑事司法",
-          "class": "criminal"
-        },
-        {
-          "name": "检方裁量权",
-          "class": "criminal"
-        }
-      ],
-      "quality_score": 6,
-      "source": "ABA Journal"
     },
     {
       "title": "Court agrees to hear Trump administration's appeal in E. Jean Carroll suit",
@@ -8604,14 +8650,37 @@
   ],
   "research": [
     {
+      "title": "The Price of Care: Medicaid Records, Predictive Algorithms, and Family Separation",
+      "titleCN": "The Price of Care: Medicaid Records, Predictive Algorithms, and Family Separation",
+      "url": "https://pennlawreview.com/2026/12/21/the-price-of-care-medicaid-records-predictive-algorithms-and-family-separation/",
+      "date": "2026-12-21",
+      "addedAt": "2026-12-22T06:54:52.391Z",
+      "summaryCN": "本文聚焦美国各地儿童福利热线接案中使用的预测性算法工具，以阿勒格尼县家庭筛查工具（AFST）为典型，追问一个前置性法律问题：该工具所依赖的医疗补助（Medicaid）记录等数据，其获取与使用是否具备合法授权。作者在既有研究批评算法变量充当种族与残障代理指标的基础上，转向数据来源本身的合法性审查，分析医疗补助保密规则、儿童福利调查权限与算法治理之间的张力，主张在评估算法公平性之前须先厘清数据收集的法律边界。",
+      "summaryEN": "",
+      "whyMattersCN": "该文将算法歧视讨论从模型变量层面推进到数据获取合法性层面，具有明确的制度贡献。其核心问题是：儿童福利机构能否以筛查为目的调取受医疗补助保密规则保护的记录，这涉及联邦医疗补助保密条款、州儿童福利法授权范围与行政数据共享协议的交叉解释。对比较法而言，中国在未成年人保护、社会救助与医保数据跨部门共享的实践中同样面临目的限定与最小必要原则的适用难题，本文的数据合法性前置审查思路可为医保信息用于风险预警的边界划定提供参照，并提示算法治理应先解决数据来源的授权基础问题。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "预测性算法",
+          "class": "tech"
+        },
+        {
+          "name": "儿童福利",
+          "class": "tech"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Penn Law Review"
+    },
+    {
       "title": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
       "titleCN": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
       "url": "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/",
       "date": "2026-12-14",
-      "addedAt": "2026-12-21T06:00:52.171Z",
-      "summaryCN": "本文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人破产》为切入点，虚构地考察圣诞老人雪橇致人死亡后的侵权责任问题。论文借这一荒诞情境讨论过失认定、因果关系、损害赔偿范围以及圣诞老人作为被告的诉讼资格与豁免抗辩等传统侵权法规则，并追问节日虚构叙事如何映射真实法律体系中的责任分配逻辑。",
+      "addedAt": "2026-12-22T06:54:52.391Z",
+      "summaryCN": "本文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人破产》为切入点，借虚构的圣诞老人雪橇致人死亡与遗属索赔故事，考察侵权法中的责任主体认定、注意义务、损害赔偿与诉讼策略等问题。作者通过流行文化叙事展开法学分析，讨论圣诞老人作为侵权行为人是否可诉、其法律身份与责任基础，以及遗属在诉讼中面临的程序与实体障碍，进而反思侵权制度在虚构情境中的适用边界与叙事功能。",
       "summaryEN": "",
-      "whyMattersCN": "该文虽以节日歌曲为素材，但实质是以假设案例方法检验侵权法核心要件：注意义务标准、因果关系判断、损害赔偿计算及被告适格与豁免问题。其价值在于示范如何用极端虚构事实暴露规则边界与论证漏洞，对侵权法教学与比较法研究具有启发意义；对中国法而言，可借以反思民法典侵权责任编中过失认定与责任免除条款在非常规情境下的适用弹性，并提示假设案例方法在法学论证中的方法论价值。",
+      "whyMattersCN": "本文的贡献在于以流行文化文本作为侵权法教学与研究的分析素材，将责任主体、注意义务标准、损害赔偿范围与诉讼可行性等核心问题置于虚构但具体的叙事中检验。其方法提示中国侵权法研究可借鉴叙事法学与案例教学路径，借助大众文化情境澄清加害人身份认定、雇主责任或替代责任、精神损害赔偿等争议。对比较法而言，该文亦展示美国侵权法在非现实情境中的论证方式，有助于反思法律规则适用的语境依赖与教义弹性。",
       "whyMattersEN": "",
       "tags": [
         {
@@ -8619,7 +8688,7 @@
           "class": ""
         },
         {
-          "name": "假设案例方法",
+          "name": "叙事法学",
           "class": ""
         }
       ],
@@ -13712,11 +13781,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-21T06:01:06.318Z",
+    "updatedAt": "2026-12-22T06:55:08.778Z",
     "generator": "ai",
-    "checkedAt": "2026-12-21T06:01:06.318Z"
+    "checkedAt": "2026-12-22T06:55:08.778Z"
   },
   "digests": [
+    {
+      "date": "2026-12-22",
+      "generatedAt": "2026-12-22T06:55:08.772Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "《马歇尔计划》报道，美国联邦检察官在亚利桑那、新墨西哥和得克萨斯等边境州大幅增加对移民的刑事起诉，主要依据非法入境罪，导致联邦法院案件积压、庭审排期紧张。报道揭示刑事司法系统在边境执法中的负荷与资源分配问题，涉及联邦刑事管辖权、快速审理与被告辩护权之间的张力。",
+          "refs": [
+            "https://www.themarshallproject.org/2026/12/21/border-federal-courts-migrants-crimes-entry"
+          ],
+          "relevance": "刑事起诉政策与司法资源配置的实证材料。"
+        },
+        {
+          "text": "SCOTUSblog 以 Glossip 诉俄克拉荷马州案为切入点：州总检察长基于独立调查承认错误，最高法院据此撤销死刑判决并发回重审，但州刑事上诉法院拒绝给予救济。文章讨论控方认错而州法院仍维持定罪时，联邦最高法院是否有权介入，以及是否应指定法庭之友为定罪辩护，以保障对抗性程序的完整性。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/should-the-court-find-a-friend-to-defend-a-conviction/"
+          ],
+          "relevance": "死刑纠错与控辩平衡的程序材料。"
+        },
+        {
+          "text": "Penn Law Review 论文聚焦儿童福利热线接案中使用的预测性算法工具，以阿勒格尼县家庭筛查工具（AFST）为例，追问其依赖的医疗补助记录等数据获取与使用是否具备合法授权。作者主张在评估算法公平性之前须先厘清数据收集的法律边界，分析医疗补助保密规则、儿童福利调查权限与算法治理之间的张力。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/21/the-price-of-care-medicaid-records-predictive-algorithms-and-family-separation/"
+          ],
+          "relevance": "AI 用于风险筛查时的数据授权与法律判断边界。"
+        },
+        {
+          "text": "Just Security 分析美国国务卿鲁比奥提出的国际刑事法院改革终局方案，认为其实质是要求 ICC 向美国政治压力让步。作者指出，一旦接受此类要求，ICC 将被迫在管辖与起诉上作出结构性退让，例如以国籍为由限制对特定国家国民的追诉，从而削弱其追究战争罪与危害人类罪的能力，并为基于国籍的豁免打开缺口。",
+          "refs": [
+            "https://www.justsecurity.org/179229/rubios-end-state-icc-damaging/?utm_source=rss&utm_medium=rss&utm_campaign=rubios-end-state-icc-damaging"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Penn Law Review 论文以 1979 年圣诞歌曲《奶奶被驯鹿撞倒》及其 1992 年续作为切入点，借虚构的圣诞老人雪橇致人死亡与遗属索赔故事，考察侵权法中的责任主体认定、注意义务、损害赔偿与诉讼策略等问题，讨论圣诞老人作为侵权行为人是否可诉、其法律身份与责任基础，以及遗属在诉讼中面临的程序与实体障碍。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.scotusblog.com/2026/12/should-the-court-find-a-friend-to-defend-a-conviction/",
+        "https://pennlawreview.com/2026/12/21/the-price-of-care-medicaid-records-predictive-algorithms-and-family-separation/",
+        "https://www.themarshallproject.org/2026/12/21/border-federal-courts-migrants-crimes-entry",
+        "https://www.justsecurity.org/179229/rubios-end-state-icc-damaging/?utm_source=rss&utm_medium=rss&utm_campaign=rubios-end-state-icc-damaging",
+        "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+      ]
+    },
     {
       "date": "2026-12-21",
       "generatedAt": "2026-12-21T06:01:06.311Z",
