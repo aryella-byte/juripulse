@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Ohio Supreme Court continues ban on transgender treatments for minors",
+      "titleCN": "Ohio Supreme Court continues ban on transgender treatments for minors",
+      "url": "https://www.abajournal.com/news/article/ohio-supreme-court-continues-ban-on-transgender-treatments-for-minors/",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-23T06:22:37.646Z",
+      "summaryCN": "俄亥俄州最高法院裁定，该州禁止医生为未成年人开具跨性别激素或青春期阻断药物以进行性别转换的法律合宪。该判决维持了州立法对未成年人性别确认医疗的全面限制，并确认州政府在监管医疗实践与保护未成年人方面享有广泛裁量权。法院认为，该法并未基于性别或跨性别身份进行歧视性分类，而是针对特定医疗程序设定年龄限制，属于合理的州利益范畴。该案是继多州立法争议后，州最高法院层级对未成年人性别确认医疗禁令合宪性的重要确认。",
+      "summaryEN": "",
+      "whyMattersCN": "该判决在美国宪政层面具有显著制度意义：它确认州立法机关可以基于未成年人保护与医疗伦理理由，对特定医疗程序设定年龄门槛，并回避了将跨性别身份作为可疑分类进行严格审查的路径。这为其他州类似禁令提供了司法先例支撑，也可能加剧联邦与州之间、以及不同巡回法院之间的宪法解释分歧。对中国法比较研究而言，该案涉及未成年人医疗同意权、父母监护权与州监管权的边界，以及医疗行为规制中的比例原则适用，可为讨论未成年人医疗决策能力与公权力干预限度提供比较法素材。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "未成年人医疗",
+          "class": "constitutional"
+        },
+        {
+          "name": "州最高法院",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "source": "ABA Journal"
+    },
+    {
+      "title": "Scaling Laws: Tenn. AG Jonathan Skrmetti on the Role of AGs in Governing AI",
+      "titleCN": "Scaling Laws: Tenn. AG Jonathan Skrmetti on the Role of AGs in Governing AI",
+      "url": "https://www.lawfaremedia.org/article/scaling-laws--tenn.-ag-jonathan-skrmetti-on-the-role-of-ags-in-governing-ai",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-23T06:22:37.646Z",
+      "summaryCN": "田纳西州总检察长 Jonathan Skrmetti 在 Lawfare 播客中与德州大学 AI 创新与法律项目主任 Kevin Frazier 对谈，梳理总检察长历史上如何借助普通法权限填补强大企业造成的监管空白，并论证这些权限在人工智能时代比以往更为关键。Skrmetti 被视为分析总检察长权限如何适用于 AI 的前沿人物，其办公室已运用向私营实体索取信息、代表公众提起诉讼等权限开展执法。",
+      "summaryEN": "",
+      "whyMattersCN": "该访谈揭示美国州总检察长以普通法上的调查权与公益诉讼权填补联邦 AI 监管空白的路径，涉及信息索取、消费者保护与反欺诈执法等具体制度工具，对理解州级执法如何与联邦机构、州立法形成多层监管格局具有参考价值。对中国而言，可比较检察机关公益诉讼、市场监管部门调查权在算法与生成式 AI 治理中的配置，并思考在缺乏专门 AI 立法时如何激活既有法律工具实现事前信息获取与事后追责。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "人工智能监管",
+          "class": "tech"
+        },
+        {
+          "name": "州总检察长执法",
+          "class": "tech"
+        }
+      ],
+      "quality_score": 7,
+      "source": "Lawfare"
+    },
+    {
+      "title": "Judge censured but avoids removal for unauthorized private communications",
+      "titleCN": "Judge censured but avoids removal for unauthorized private communications",
+      "url": "https://www.abajournal.com/news/article/ny-judge-censured-but-avoids-removal-for-unauthorized-private-communications/",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-23T06:22:37.646Z",
+      "summaryCN": "纽约州一名镇村治安法官因就两起待决案件进行未经授权的私下沟通，于周一被州司法行为委员会公开谴责，但未被免职。该法官在案件审理期间与一方当事人或相关人士私下接触，违反了司法伦理规范中关于禁止单方接触和保持司法公正的要求。委员会认定其行为构成不当司法行为，但考虑到情节、配合程度及无前科等因素，决定以谴责代替撤职。该案体现了州司法纪律机构对基层法官不当沟通行为的惩戒尺度，也凸显了单方接触禁令在维护程序公正中的核心地位。",
+      "summaryEN": "",
+      "whyMattersCN": "本案涉及司法伦理中禁止单方接触这一核心规则，对理解法官不当沟通的认定标准与惩戒梯度具有参考价值。纽约州司法行为委员会以公开谴责替代免职，展示了纪律处分比例原则的适用逻辑，即综合考量行为性质、主观过错与补救态度。对中国法而言，法官法及法官职业道德基本准则同样禁止法官私下会见当事人及其代理人，本案可为完善法官惩戒委员会的量纪标准、区分违纪与违法边界提供比较法素材，也有助于思考基层司法中程序公正保障与惩戒谦抑之间的平衡。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "司法伦理",
+          "class": ""
+        },
+        {
+          "name": "法官惩戒",
+          "class": ""
+        }
+      ],
+      "quality_score": 6,
+      "source": "ABA Journal"
+    },
+    {
       "title": "Should the court find a friend to defend a conviction?",
       "titleCN": "Should the court find a friend to defend a conviction?",
       "url": "https://www.scotusblog.com/2026/12/should-the-court-find-a-friend-to-defend-a-conviction/",
@@ -8650,6 +8719,52 @@
   ],
   "research": [
     {
+      "title": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
+      "titleCN": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
+      "url": "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-23T06:23:01.800Z",
+      "summaryCN": "本文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人破产》为叙事素材，虚构祖母被圣诞老人雪橇撞死、祖父向圣诞老人索赔的情节，借以讨论侵权责任、因果关系、损害赔偿与诉讼资格等法律问题。作者通过流行文化中的圣诞诉讼想象，考察法律如何回应荒诞事实与虚构损害，并反思侵权法在节日语境下的适用边界与叙事功能。",
+      "summaryEN": "",
+      "whyMattersCN": "该文以流行文化文本为切入点，将侵权法中的因果关系、注意义务、损害赔偿与诉讼资格等核心问题置于虚构情境中检验，具有教学与理论反思价值。其方法提示中国侵权法研究可关注非典型事实与虚构叙事对规则适用的压力测试，尤其对因果关系认定、精神损害赔偿及被告适格等问题的比较法讨论有启发。但论文属随笔式评论，实证与比较法深度有限，制度贡献偏弱。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "侵权法",
+          "class": ""
+        },
+        {
+          "name": "流行文化与法律",
+          "class": ""
+        }
+      ],
+      "quality_score": 6,
+      "journal": "Penn Law Review"
+    },
+    {
+      "title": "LegalMALR: multi-agent query understanding and LLM-based reranking for Chinese statute retrieval",
+      "titleCN": "LegalMALR: multi-agent query understanding and LLM-based reranking for Chinese statute retrieval",
+      "url": "https://link.springer.com/article/10.1007/s10506-026-09541-6",
+      "date": "2026-10-12",
+      "addedAt": "2026-12-23T06:23:01.800Z",
+      "summaryCN": "针对现实法律查询隐含、多争点且口语化导致传统检索增强生成难以还原法定要件的问题，论文提出LegalMALR框架，将多智能体查询理解系统与零样本大语言模型重排序相结合。其核心论证是稠密检索器偏重字面形式，轻量重排序器缺乏法律推理能力，因而需先由多智能体拆解并补全查询中的法律要素，再由大语言模型评估法条适用性。论文报告了该框架在中文法条检索任务上的效果，显示查询理解与重排序的协同可提升检索准确性。",
+      "summaryEN": "",
+      "whyMattersCN": "该研究对法律信息检索与智能司法辅助具有直接的方法论意义。中国法条检索长期面临口语化咨询与规范要件之间的语义鸿沟，尤其在多争点、要件不全的当事人提问场景中，单纯依赖向量相似度易漏检关键条文。LegalMALR将多智能体查询理解与零样本大模型重排序结合，为法律问答、类案检索和裁判文书说理辅助提供了可迁移的技术路径，也提示在智慧法院建设中应重视查询端的法律要素还原，而非仅优化检索端模型。其局限在于评测范围与可解释性仍需进一步验证。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "法律信息检索",
+          "class": "tech"
+        },
+        {
+          "name": "大语言模型",
+          "class": "tech"
+        }
+      ],
+      "quality_score": 7,
+      "journal": "Artificial Intelligence and Law"
+    },
+    {
       "title": "The Price of Care: Medicaid Records, Predictive Algorithms, and Family Separation",
       "titleCN": "The Price of Care: Medicaid Records, Predictive Algorithms, and Family Separation",
       "url": "https://pennlawreview.com/2026/12/21/the-price-of-care-medicaid-records-predictive-algorithms-and-family-separation/",
@@ -8670,29 +8785,6 @@
         }
       ],
       "quality_score": 8,
-      "journal": "Penn Law Review"
-    },
-    {
-      "title": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
-      "titleCN": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
-      "url": "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/",
-      "date": "2026-12-14",
-      "addedAt": "2026-12-22T06:54:52.391Z",
-      "summaryCN": "本文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人破产》为切入点，借虚构的圣诞老人雪橇致人死亡与遗属索赔故事，考察侵权法中的责任主体认定、注意义务、损害赔偿与诉讼策略等问题。作者通过流行文化叙事展开法学分析，讨论圣诞老人作为侵权行为人是否可诉、其法律身份与责任基础，以及遗属在诉讼中面临的程序与实体障碍，进而反思侵权制度在虚构情境中的适用边界与叙事功能。",
-      "summaryEN": "",
-      "whyMattersCN": "本文的贡献在于以流行文化文本作为侵权法教学与研究的分析素材，将责任主体、注意义务标准、损害赔偿范围与诉讼可行性等核心问题置于虚构但具体的叙事中检验。其方法提示中国侵权法研究可借鉴叙事法学与案例教学路径，借助大众文化情境澄清加害人身份认定、雇主责任或替代责任、精神损害赔偿等争议。对比较法而言，该文亦展示美国侵权法在非现实情境中的论证方式，有助于反思法律规则适用的语境依赖与教义弹性。",
-      "whyMattersEN": "",
-      "tags": [
-        {
-          "name": "侵权法",
-          "class": ""
-        },
-        {
-          "name": "叙事法学",
-          "class": ""
-        }
-      ],
-      "quality_score": 6,
       "journal": "Penn Law Review"
     },
     {
@@ -13781,11 +13873,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-22T06:55:08.778Z",
+    "updatedAt": "2026-12-23T06:23:31.967Z",
     "generator": "ai",
-    "checkedAt": "2026-12-22T06:55:08.778Z"
+    "checkedAt": "2026-12-23T06:23:31.967Z"
   },
   "digests": [
+    {
+      "date": "2026-12-23",
+      "generatedAt": "2026-12-23T06:23:31.959Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "纽约州一名镇村治安法官因就两起待决案件进行未经授权的私下沟通，被州司法行为委员会公开谴责但未被免职。委员会认定其违反禁止单方接触的司法伦理规范，并综合情节、配合程度与无前科等因素以谴责替代撤职，呈现了法官不当沟通的认定标准与惩戒梯度。",
+          "refs": [
+            "https://www.abajournal.com/news/article/ny-judge-censured-but-avoids-removal-for-unauthorized-private-communications/"
+          ],
+          "relevance": "法官与司法行为：基层法官单方接触的认定与惩戒尺度。"
+        },
+        {
+          "text": "论文提出LegalMALR框架，将多智能体查询理解与零样本大语言模型重排序结合，用于中文法条检索。其论证是稠密检索器偏重字面形式、轻量重排序器缺乏法律推理能力，故先拆解并补全查询中的法律要素，再由大模型评估法条适用性，报告显示协同可提升检索准确性。",
+          "refs": [
+            "https://link.springer.com/article/10.1007/s10506-026-09541-6"
+          ],
+          "relevance": "人工智能与法律判断：查询端法律要素还原对法条检索的作用。"
+        },
+        {
+          "text": "田纳西州总检察长Skrmetti在Lawfare播客中梳理总检察长如何借助普通法权限填补强大企业造成的监管空白，并论证这些权限在人工智能时代更为关键；其办公室已运用向私营实体索取信息、代表公众提起诉讼等权限开展执法。",
+          "refs": [
+            "https://www.lawfaremedia.org/article/scaling-laws--tenn.-ag-jonathan-skrmetti-on-the-role-of-ags-in-governing-ai"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "俄亥俄州最高法院裁定该州禁止医生为未成年人开具跨性别激素或青春期阻断药物的法律合宪，认为该法针对特定医疗程序设定年龄限制，未基于性别或跨性别身份作歧视性分类，属于合理的州利益范畴，确认州政府在监管医疗实践与保护未成年人方面的裁量权。",
+          "refs": [
+            "https://www.abajournal.com/news/article/ohio-supreme-court-continues-ban-on-transgender-treatments-for-minors/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Penn Law Review一文以圣诞歌曲及其续作为叙事素材，虚构祖母被雪橇撞死、祖父向圣诞老人索赔的情节，讨论侵权责任、因果关系、损害赔偿与诉讼资格等问题，考察法律如何回应荒诞事实与虚构损害，反思侵权法在节日语境下的适用边界与叙事功能。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://www.abajournal.com/news/article/ohio-supreme-court-continues-ban-on-transgender-treatments-for-minors/",
+        "https://www.lawfaremedia.org/article/scaling-laws--tenn.-ag-jonathan-skrmetti-on-the-role-of-ags-in-governing-ai",
+        "https://link.springer.com/article/10.1007/s10506-026-09541-6",
+        "https://www.abajournal.com/news/article/ny-judge-censured-but-avoids-removal-for-unauthorized-private-communications/",
+        "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+      ]
+    },
     {
       "date": "2026-12-22",
       "generatedAt": "2026-12-22T06:55:08.772Z",
