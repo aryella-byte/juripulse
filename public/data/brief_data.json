@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "The DOJ’s investigation into the Dobbs leak and the inherent powers of federal courts",
+      "titleCN": "The DOJ’s investigation into the Dobbs leak and the inherent powers of federal courts",
+      "url": "https://www.scotusblog.com/2026/12/the-dojs-investigation-into-the-dobbs-leak-and-the-inherent-powers-of-federal-courts/",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-24T06:31:31.525Z",
+      "summaryCN": "《纽约时报》报道美国司法部就2022年多布斯案意见书泄露事件展开调查，与最高法院主张对法院内部刑事调查拥有排他性宪法权力发生正面冲突。首席大法官罗伯茨此前将这一权力称为结论性且排他性的宪法权威。文章聚焦一个此前未被充分讨论的宪政问题：联邦行政分支的刑事调查权与联邦法院固有权力之间的边界如何划定，以及法院能否以固有权力阻止行政分支介入内部泄密调查。",
+      "summaryEN": "",
+      "whyMattersCN": "该争议触及美国三权分立的核心制度张力：联邦法院的固有权力与行政分支刑事执法权的冲突。若最高法院主张对内部泄密调查享有排他性管辖，将实质限制司法部对法院内部犯罪的调查能力，并可能影响未来涉及法官、法院工作人员或大法官的刑事调查。该问题对理解联邦法院自治权、司法保密制度及行政与司法分支的权力边界具有判例意义，也为比较法上法院内部调查权与检察权的关系提供参照。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "联邦法院固有权力",
+          "class": "constitutional"
+        },
+        {
+          "name": "三权分立",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "The Woodward Memo Threatens Congress’s Power of the Purse",
+      "titleCN": "The Woodward Memo Threatens Congress’s Power of the Purse",
+      "url": "https://www.lawfaremedia.org/article/the-woodward-memo-threatens-congress-s-power-of-the-purse",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-24T06:31:31.525Z",
+      "summaryCN": "Lawfare刊文分析所谓的Woodward备忘录：联邦机构与私人当事方达成的和解协议，将资金定向用于总统偏好的项目，实质上绕过了国会拨款程序。文章认为，此类安排使行政部门得以自行决定联邦资金用途，侵蚀宪法第一条赋予国会的钱袋权（power of the purse），并可能违反反赤字法（Antideficiency Act）及拨款法的目的限制。文章主张，国会应通过监督、立法澄清和诉讼挑战此类和解条款，以恢复预算控制。",
+      "summaryEN": "",
+      "whyMattersCN": "本文触及美国宪政体制中拨款权归属的核心争议：行政部门能否通过和解协议将资金导向特定项目，而不经国会拨款。这涉及宪法第一条的拨款条款、反赤字法对超支和目的外支出的禁止，以及国会监督权与总统执行权的边界。若此类做法被普遍采用，将削弱国会对预算的排他性控制，形成事实上的总统拨款权。对中国法而言，可比较预算法的刚性约束、财政资金专款专用原则及人大预算监督机制，思考如何防止行政机关通过合同或和解安排规避预算审批。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "拨款权",
+          "class": "constitutional"
+        },
+        {
+          "name": "行政预算控制",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 7,
+      "source": "Lawfare"
+    },
+    {
+      "title": "Judge censured but avoids removal for unauthorized private communications",
+      "titleCN": "Judge censured but avoids removal for unauthorized private communications",
+      "url": "https://www.abajournal.com/news/article/ny-judge-censured-but-avoids-removal-for-unauthorized-private-communications/",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-24T06:31:31.525Z",
+      "summaryCN": "纽约州一名镇村法官因就两起待决案件进行未经授权的私下沟通，于周一被州司法行为委员会公开谴责，但未被免职。该法官在案件审理期间与一方当事人或相关人士进行单方接触，违反《纽约州司法行为准则》关于法官应避免不当单方沟通及维护司法公正的规定。委员会认定其行为损害公众对司法独立与公正的信任，但考虑其配合调查、无前科等因素，仅处以谴责这一较轻纪律处分。",
+      "summaryEN": "",
+      "whyMattersCN": "本案展示了美国州级司法纪律制度对法官不当单方沟通的规制路径：以司法行为准则为依据，由独立委员会调查并作出公开谴责等分级处分，而非一律免职。其意义在于明确法官与当事人私下接触即使未影响实体裁判，也构成可惩戒的独立违规，强化程序公正与司法公信力。对中国法而言，可比较法官惩戒委员会、法官职业道德准则中关于禁止单方接触与利益冲突的规定，思考纪律处分的比例原则与公开性机制。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "司法纪律",
+          "class": ""
+        },
+        {
+          "name": "法官行为准则",
+          "class": ""
+        }
+      ],
+      "quality_score": 6,
+      "source": "ABA Journal"
+    },
+    {
       "title": "Ohio Supreme Court continues ban on transgender treatments for minors",
       "titleCN": "Ohio Supreme Court continues ban on transgender treatments for minors",
       "url": "https://www.abajournal.com/news/article/ohio-supreme-court-continues-ban-on-transgender-treatments-for-minors/",
@@ -45,29 +114,6 @@
       ],
       "quality_score": 7,
       "source": "Lawfare"
-    },
-    {
-      "title": "Judge censured but avoids removal for unauthorized private communications",
-      "titleCN": "Judge censured but avoids removal for unauthorized private communications",
-      "url": "https://www.abajournal.com/news/article/ny-judge-censured-but-avoids-removal-for-unauthorized-private-communications/",
-      "date": "2026-12-22",
-      "addedAt": "2026-12-23T06:22:37.646Z",
-      "summaryCN": "纽约州一名镇村治安法官因就两起待决案件进行未经授权的私下沟通，于周一被州司法行为委员会公开谴责，但未被免职。该法官在案件审理期间与一方当事人或相关人士私下接触，违反了司法伦理规范中关于禁止单方接触和保持司法公正的要求。委员会认定其行为构成不当司法行为，但考虑到情节、配合程度及无前科等因素，决定以谴责代替撤职。该案体现了州司法纪律机构对基层法官不当沟通行为的惩戒尺度，也凸显了单方接触禁令在维护程序公正中的核心地位。",
-      "summaryEN": "",
-      "whyMattersCN": "本案涉及司法伦理中禁止单方接触这一核心规则，对理解法官不当沟通的认定标准与惩戒梯度具有参考价值。纽约州司法行为委员会以公开谴责替代免职，展示了纪律处分比例原则的适用逻辑，即综合考量行为性质、主观过错与补救态度。对中国法而言，法官法及法官职业道德基本准则同样禁止法官私下会见当事人及其代理人，本案可为完善法官惩戒委员会的量纪标准、区分违纪与违法边界提供比较法素材，也有助于思考基层司法中程序公正保障与惩戒谦抑之间的平衡。",
-      "whyMattersEN": "",
-      "tags": [
-        {
-          "name": "司法伦理",
-          "class": ""
-        },
-        {
-          "name": "法官惩戒",
-          "class": ""
-        }
-      ],
-      "quality_score": 6,
-      "source": "ABA Journal"
     },
     {
       "title": "Should the court find a friend to defend a conviction?",
@@ -8719,14 +8765,37 @@
   ],
   "research": [
     {
+      "title": "Pulp Fiction? A Reappraisal of Ex parte Young",
+      "titleCN": "Pulp Fiction? A Reappraisal of Ex parte Young",
+      "url": "https://harvardlawreview.org/print/vol-140/pulp-fiction-a-reappraisal-of-ex-parte-young/",
+      "date": "2026-12-10",
+      "addedAt": "2026-12-24T06:31:47.812Z",
+      "summaryCN": "本文重新审视 Ex parte Young 案确立的州主权豁免例外规则。该规则允许联邦法院对州官员的违宪行为发出禁令，被视为联邦宪法权利救济的核心机制，但批评者认为其以拟制方式规避了第十一修正案。论文梳理该判例一个多世纪以来的适用脉络与理论争议，评估其在当代宪法诉讼中的正当性基础与制度功能，并回应主权豁免与联邦司法审查之间的张力。",
+      "summaryEN": "",
+      "whyMattersCN": "Ex parte Young 是美国联邦宪法诉讼的支柱性判例，直接决定州官员违宪行为能否在联邦法院获得禁令救济，并与第十一修正案主权豁免、州主权与联邦司法权边界等核心问题交织。本文的系统重估对理解联邦法院管辖权、宪法权利执行机制及主权豁免例外理论具有重要参考价值。对中国法而言，其关于国家豁免与公权力行为司法审查的论证思路，可为行政诉讼法中被告适格、规范性文件审查及国家赔偿责任的制度设计提供比较法启发。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "Ex parte Young",
+          "class": "constitutional"
+        },
+        {
+          "name": "州主权豁免",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Harvard Law Review"
+    },
+    {
       "title": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
       "titleCN": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
       "url": "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/",
       "date": "2026-12-14",
-      "addedAt": "2026-12-23T06:23:01.800Z",
-      "summaryCN": "本文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人破产》为叙事素材，虚构祖母被圣诞老人雪橇撞死、祖父向圣诞老人索赔的情节，借以讨论侵权责任、因果关系、损害赔偿与诉讼资格等法律问题。作者通过流行文化中的圣诞诉讼想象，考察法律如何回应荒诞事实与虚构损害，并反思侵权法在节日语境下的适用边界与叙事功能。",
+      "addedAt": "2026-12-24T06:31:47.812Z",
+      "summaryCN": "本文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人倾家荡产》为叙事起点，将虚构的圣诞老人雪橇致人死亡事件转化为侵权法分析素材。文章围绕幸存配偶向圣诞老人索赔的假设诉讼，讨论过失认定、因果关系、损害赔偿范围以及圣诞老人作为被告的诉讼资格与责任承担等核心侵权法问题，并借流行文化文本反思侵权法在非典型事实情境中的适用边界与论证方法。",
       "summaryEN": "",
-      "whyMattersCN": "该文以流行文化文本为切入点，将侵权法中的因果关系、注意义务、损害赔偿与诉讼资格等核心问题置于虚构情境中检验，具有教学与理论反思价值。其方法提示中国侵权法研究可关注非典型事实与虚构叙事对规则适用的压力测试，尤其对因果关系认定、精神损害赔偿及被告适格等问题的比较法讨论有启发。但论文属随笔式评论，实证与比较法深度有限，制度贡献偏弱。",
+      "whyMattersCN": "本文属于以流行文化为素材的侵权法教学与理论评论，其价值在于用极端假设检验过失标准、因果关系与损害赔偿规则在非典型被告情境下的适用逻辑，并展示叙事文本如何作为法学论证的启发工具。对中国法而言，可比较侵权责任构成要件在虚构或假设事实中的推演方式，以及比较法上对特殊主体责任的讨论路径；但文章偏重趣味性叙事，实证与制度贡献有限，宜作为教学参考而非核心研究文献。",
       "whyMattersEN": "",
       "tags": [
         {
@@ -13873,11 +13942,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-23T06:23:31.967Z",
+    "updatedAt": "2026-12-24T06:32:04.611Z",
     "generator": "ai",
-    "checkedAt": "2026-12-23T06:23:31.967Z"
+    "checkedAt": "2026-12-24T06:32:04.611Z"
   },
   "digests": [
+    {
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-24T06:32:04.606Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "纽约州一名镇村法官因就两起待决案件与一方当事人进行未经授权的私下沟通，被州司法行为委员会公开谴责但未被免职。委员会认定其行为损害公众对司法独立与公正的信任，同时考虑其配合调查等因素从轻处分，显示单方接触即使未影响实体裁判也构成独立违规。",
+          "refs": [
+            "https://www.abajournal.com/news/article/ny-judge-censured-but-avoids-removal-for-unauthorized-private-communications/"
+          ],
+          "relevance": "法官与司法行为：提供法官单方接触的纪律处分案例。"
+        },
+        {
+          "text": "《纽约时报》报道美国司法部就2022年多布斯案意见书泄露展开调查，与最高法院主张对法院内部刑事调查享有排他性宪法权力发生冲突。争议焦点是联邦行政分支刑事调查权与联邦法院固有权力的边界，以及法院能否阻止行政分支介入内部泄密调查。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/the-dojs-investigation-into-the-dobbs-leak-and-the-inherent-powers-of-federal-courts/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Lawfare刊文分析Woodward备忘录：联邦机构与私人当事方达成的和解协议将资金定向用于总统偏好的项目，绕过国会拨款程序。文章认为此类安排侵蚀宪法第一条赋予国会的钱袋权，可能违反反赤字法与拨款法的目的限制，并主张国会通过监督、立法澄清和诉讼加以挑战。",
+          "refs": [
+            "https://www.lawfaremedia.org/article/the-woodward-memo-threatens-congress-s-power-of-the-purse"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Harvard Law Review论文重估Ex parte Young案确立的州主权豁免例外规则，梳理该判例一个多世纪以来的适用脉络与理论争议，评估其在当代宪法诉讼中的正当性基础与制度功能，并回应主权豁免与联邦司法审查之间的张力。",
+          "refs": [
+            "https://harvardlawreview.org/print/vol-140/pulp-fiction-a-reappraisal-of-ex-parte-young/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Penn Law Review论文以圣诞歌曲及其续作为叙事起点，将虚构的圣诞老人雪橇致人死亡事件转化为侵权法分析素材，讨论过失认定、因果关系、损害赔偿范围及被告的诉讼资格与责任承担，借流行文化文本反思侵权法在非典型事实情境中的适用边界。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://harvardlawreview.org/print/vol-140/pulp-fiction-a-reappraisal-of-ex-parte-young/",
+        "https://www.scotusblog.com/2026/12/the-dojs-investigation-into-the-dobbs-leak-and-the-inherent-powers-of-federal-courts/",
+        "https://www.lawfaremedia.org/article/the-woodward-memo-threatens-congress-s-power-of-the-purse",
+        "https://www.abajournal.com/news/article/ny-judge-censured-but-avoids-removal-for-unauthorized-private-communications/",
+        "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+      ]
+    },
     {
       "date": "2026-12-23",
       "generatedAt": "2026-12-23T06:23:31.959Z",
