@@ -1,6 +1,75 @@
 {
   "news": [
     {
+      "title": "Judge censured but avoids removal for unauthorized private communications",
+      "titleCN": "Judge censured but avoids removal for unauthorized private communications",
+      "url": "https://www.abajournal.com/news/article/ny-judge-censured-but-avoids-removal-for-unauthorized-private-communications/",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-25T06:40:39.660Z",
+      "summaryCN": "纽约州一名镇村法官因就两起待决案件进行未经授权的私下沟通，于周一受到公开谴责，但免于被免职。该案涉及司法伦理中法官单方接触与不当私下交流的边界问题，纽约州司法行为委员会认定其行为违反司法行为准则，但考虑到情节与配合态度，未施加最严厉的免职处分。",
+      "summaryEN": "",
+      "whyMattersCN": "该案为司法伦理监管提供了具体裁量样本：法官就待决案件进行未经授权的私下沟通，构成对司法公正与程序正当性的直接威胁。纽约州司法行为委员会在谴责与免职之间作出区分，体现了对不当单方接触行为的梯度化惩戒逻辑，对完善法官行为规范、明确私下沟通的禁止边界及惩戒比例原则具有比较法参考价值，也提示中国在法官职业伦理与惩戒机制中需细化单方接触的认定标准与处分梯度。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "司法伦理",
+          "class": ""
+        },
+        {
+          "name": "法官惩戒",
+          "class": ""
+        }
+      ],
+      "quality_score": 6,
+      "source": "ABA Journal"
+    },
+    {
+      "title": "Why is the interim docket so (relatively) quiet?",
+      "titleCN": "Why is the interim docket so (relatively) quiet?",
+      "url": "https://www.scotusblog.com/2026/12/why-is-the-interim-docket-so-relatively-quiet/",
+      "date": "2026-12-22",
+      "addedAt": "2026-12-25T06:40:39.660Z",
+      "summaryCN": "SCOTUSblog 于2026年12月22日刊文指出，美国最高法院紧急申请（interim docket）显著减少：截至2026年末仅剩一项来自特朗普政府的紧急申请，即请求推翻或暂停加州联邦法院维持对在美委内瑞拉国民保护措施的裁决；该申请距法院批准政府最近一项边境墙复工请求已逾一月。文章对比2025年4月法院曾同时审议六项重大紧急申请，认为这一变化标志着紧急申请审查节奏的明显转变。",
+      "summaryEN": "",
+      "whyMattersCN": "紧急申请（shadow docket）是最高法院在无口头辩论、无完整意见书情况下快速处理政府请求的机制，涉及移民保护、边境墙建设等重大行政措施。其数量与节奏变化直接关系到行政权与司法审查的互动：法院受理紧急申请的频率、批准标准及理由说明程度，会影响下级法院禁令的稳定性与行政机关的预期。对中国法而言，可比较紧急司法救济、行为保全与行政决定暂缓执行制度中程序保障与效率的平衡，并关注法院是否要求说明理由以增强透明度。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "最高法院",
+          "class": "constitutional"
+        },
+        {
+          "name": "紧急申请",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 6,
+      "source": "SCOTUSblog"
+    },
+    {
+      "title": "News Inside Issue 24: Changing the Tune",
+      "titleCN": "News Inside Issue 24: Changing the Tune",
+      "url": "https://www.themarshallproject.org/2026/12/23/news-inside-issue-24",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-25T06:40:39.660Z",
+      "summaryCN": "《The Marshall Project》旗下《News Inside》第24期以“Changing the Tune”为题，聚焦监狱乐队、受刑人声音与大规模减刑（mass commutations）等议题，呈现刑事司法政策与服刑者表达正在发生的转变。该期内容并非单一判决或立法文本，而是以专题报道形式汇集监狱内音乐实践、减刑政策动向及受刑人叙事，反映美国刑事司法改革中量刑与服刑管理层面的持续调整。",
+      "summaryEN": "",
+      "whyMattersCN": "该期报道触及美国刑事司法中的大规模减刑与监狱内文化项目，具有制度观察价值：减刑涉及量刑裁量、假释与行政赦免权的边界，监狱乐队则关联受刑人表达自由、狱政管理与再社会化政策。对中国法而言，可比较减刑假释的实质化审理、监狱教育改造与文化活动的制度定位，以及受刑人权利保障与监管安全的平衡。但该报道属专题汇编而非具体判例或监管执法，法律增量有限，故评分中等。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "刑事司法",
+          "class": "criminal"
+        },
+        {
+          "name": "减刑假释",
+          "class": "criminal"
+        }
+      ],
+      "quality_score": 6,
+      "source": "The Marshall Project"
+    },
+    {
       "title": "The DOJ’s investigation into the Dobbs leak and the inherent powers of federal courts",
       "titleCN": "The DOJ’s investigation into the Dobbs leak and the inherent powers of federal courts",
       "url": "https://www.scotusblog.com/2026/12/the-dojs-investigation-into-the-dobbs-leak-and-the-inherent-powers-of-federal-courts/",
@@ -45,29 +114,6 @@
       ],
       "quality_score": 7,
       "source": "Lawfare"
-    },
-    {
-      "title": "Judge censured but avoids removal for unauthorized private communications",
-      "titleCN": "Judge censured but avoids removal for unauthorized private communications",
-      "url": "https://www.abajournal.com/news/article/ny-judge-censured-but-avoids-removal-for-unauthorized-private-communications/",
-      "date": "2026-12-22",
-      "addedAt": "2026-12-24T06:31:31.525Z",
-      "summaryCN": "纽约州一名镇村法官因就两起待决案件进行未经授权的私下沟通，于周一被州司法行为委员会公开谴责，但未被免职。该法官在案件审理期间与一方当事人或相关人士进行单方接触，违反《纽约州司法行为准则》关于法官应避免不当单方沟通及维护司法公正的规定。委员会认定其行为损害公众对司法独立与公正的信任，但考虑其配合调查、无前科等因素，仅处以谴责这一较轻纪律处分。",
-      "summaryEN": "",
-      "whyMattersCN": "本案展示了美国州级司法纪律制度对法官不当单方沟通的规制路径：以司法行为准则为依据，由独立委员会调查并作出公开谴责等分级处分，而非一律免职。其意义在于明确法官与当事人私下接触即使未影响实体裁判，也构成可惩戒的独立违规，强化程序公正与司法公信力。对中国法而言，可比较法官惩戒委员会、法官职业道德准则中关于禁止单方接触与利益冲突的规定，思考纪律处分的比例原则与公开性机制。",
-      "whyMattersEN": "",
-      "tags": [
-        {
-          "name": "司法纪律",
-          "class": ""
-        },
-        {
-          "name": "法官行为准则",
-          "class": ""
-        }
-      ],
-      "quality_score": 6,
-      "source": "ABA Journal"
     },
     {
       "title": "Ohio Supreme Court continues ban on transgender treatments for minors",
@@ -8765,6 +8811,52 @@
   ],
   "research": [
     {
+      "title": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
+      "titleCN": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
+      "url": "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-25T06:41:00.899Z",
+      "summaryCN": "本文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人裤子都不剩》为切入点，虚构地考察圣诞老人雪橇致人死亡后，遗属在侵权法框架下寻求赔偿所面临的责任认定、因果关系、损害赔偿与被告适格等难题。文章借流行文化叙事展开一场关于圣诞诉讼的思想实验，讨论传统侵权规则在荒诞事实情境中的适用边界与解释弹性，并以轻松笔法提示法律教义在极端假设下的内在张力。",
+      "summaryEN": "",
+      "whyMattersCN": "该文属于以流行文化为素材的法学随笔式评论，方法上采用假设案例与叙事分析，而非实证或比较法研究。其价值在于以极端虚构情境检验侵权责任构成要件、因果关系判断与损害赔偿范围的教义稳定性，可启发中国侵权法教学中关于假设案例教学法与法律解释弹性的讨论。但论文缺乏明确研究问题、系统论证与制度贡献，学术增量有限，仅适合作为教学素材或趣味性阅读，不宜作为核心研究文献收录。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "侵权法",
+          "class": ""
+        },
+        {
+          "name": "假设案例",
+          "class": ""
+        }
+      ],
+      "quality_score": 6,
+      "journal": "Penn Law Review"
+    },
+    {
+      "title": "At the Punitive Edge: Due Process Right to an Immigration Bond Hearing Under 8 U.S.C. § 1226(c)",
+      "titleCN": "At the Punitive Edge: Due Process Right to an Immigration Bond Hearing Under 8 U.S.C. § 1226(c)",
+      "url": "https://harvardlawreview.org/print/vol-140/at-the-punitive-edge-due-process-right-to-an-immigration-bond-hearing-under-8-u-s-c-%c2%a7-1226c/",
+      "date": "2026-12-10",
+      "addedAt": "2026-12-25T06:41:00.899Z",
+      "summaryCN": "本文以 Keisy G.M. 在移民羁押中长达二十一个月未获保释听证为切入点，审视 8 U.S.C. § 1226(c) 强制羁押条款的合宪性。文章梳理该条款的立法沿革与最高法院相关判例，论证当羁押时间超出合理限度、带有惩罚性时，正当程序条款要求被羁押者获得个别化保释听证，并主张以羁押时长与程序保障的平衡作为审查标准，为下级法院区分强制羁押与惩罚性羁押提供分析框架。",
+      "summaryEN": "",
+      "whyMattersCN": "该文直接回应移民羁押制度中强制羁押与正当程序的核心张力，涉及 § 1226(c) 的适用边界、羁押时长合理性审查以及个别化听证请求权的认定，对理解美国移民执法中的行政羁押与宪法约束具有制度意义。其以羁押时长触发程序保障的论证路径，可为比较法上讨论行政羁押的期限控制、羁押必要性审查与听证权保障提供参照，也有助于反思中国行政强制措施中期限与程序救济的衔接问题。",
+      "whyMattersEN": "",
+      "tags": [
+        {
+          "name": "移民羁押",
+          "class": "constitutional"
+        },
+        {
+          "name": "正当程序",
+          "class": "constitutional"
+        }
+      ],
+      "quality_score": 8,
+      "journal": "Harvard Law Review"
+    },
+    {
       "title": "Pulp Fiction? A Reappraisal of Ex parte Young",
       "titleCN": "Pulp Fiction? A Reappraisal of Ex parte Young",
       "url": "https://harvardlawreview.org/print/vol-140/pulp-fiction-a-reappraisal-of-ex-parte-young/",
@@ -8786,29 +8878,6 @@
       ],
       "quality_score": 8,
       "journal": "Harvard Law Review"
-    },
-    {
-      "title": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
-      "titleCN": "Grandma Got Run Over by a Reindeer: An Adventure in Christmas Litigation",
-      "url": "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/",
-      "date": "2026-12-14",
-      "addedAt": "2026-12-24T06:31:47.812Z",
-      "summaryCN": "本文以1979年圣诞歌曲《奶奶被驯鹿撞倒》及其1992年续作《爷爷要告得圣诞老人倾家荡产》为叙事起点，将虚构的圣诞老人雪橇致人死亡事件转化为侵权法分析素材。文章围绕幸存配偶向圣诞老人索赔的假设诉讼，讨论过失认定、因果关系、损害赔偿范围以及圣诞老人作为被告的诉讼资格与责任承担等核心侵权法问题，并借流行文化文本反思侵权法在非典型事实情境中的适用边界与论证方法。",
-      "summaryEN": "",
-      "whyMattersCN": "本文属于以流行文化为素材的侵权法教学与理论评论，其价值在于用极端假设检验过失标准、因果关系与损害赔偿规则在非典型被告情境下的适用逻辑，并展示叙事文本如何作为法学论证的启发工具。对中国法而言，可比较侵权责任构成要件在虚构或假设事实中的推演方式，以及比较法上对特殊主体责任的讨论路径；但文章偏重趣味性叙事，实证与制度贡献有限，宜作为教学参考而非核心研究文献。",
-      "whyMattersEN": "",
-      "tags": [
-        {
-          "name": "侵权法",
-          "class": ""
-        },
-        {
-          "name": "流行文化与法律",
-          "class": ""
-        }
-      ],
-      "quality_score": 6,
-      "journal": "Penn Law Review"
     },
     {
       "title": "LegalMALR: multi-agent query understanding and LLM-based reranking for Chinese statute retrieval",
@@ -13942,11 +14011,60 @@
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-24T06:32:04.611Z",
+    "updatedAt": "2026-12-25T06:41:14.266Z",
     "generator": "ai",
-    "checkedAt": "2026-12-24T06:32:04.611Z"
+    "checkedAt": "2026-12-25T06:41:14.266Z"
   },
   "digests": [
+    {
+      "date": "2026-12-25",
+      "generatedAt": "2026-12-25T06:41:14.261Z",
+      "model": "deepseek-flash",
+      "points": [
+        {
+          "text": "纽约州一名镇村法官因就两起待决案件进行未经授权的私下沟通，被纽约州司法行为委员会公开谴责但免于免职。该案涉及法官单方接触与不当私下交流的边界，委员会在谴责与免职之间作出区分，呈现对不当单方接触行为的梯度化惩戒逻辑。",
+          "refs": [
+            "https://www.abajournal.com/news/article/ny-judge-censured-but-avoids-removal-for-unauthorized-private-communications/"
+          ],
+          "relevance": "法官与司法行为：提供法官单方接触的惩戒裁量样本。"
+        },
+        {
+          "text": "《The Marshall Project》旗下《News Inside》第24期以监狱乐队、受刑人声音与大规模减刑为题，汇集监狱内音乐实践、减刑政策动向及受刑人叙事。减刑涉及量刑裁量、假释与行政赦免权的边界，监狱乐队关联受刑人表达自由、狱政管理与再社会化政策。",
+          "refs": [
+            "https://www.themarshallproject.org/2026/12/23/news-inside-issue-24"
+          ],
+          "relevance": "监狱与矫正：提供减刑政策与监狱文化项目的专题材料。"
+        },
+        {
+          "text": "Harvard Law Review 一文以 Keisy G.M. 在移民羁押中二十一个月未获保释听证为切入点，审视 8 U.S.C. § 1226(c) 强制羁押条款的合宪性，主张羁押超出合理限度并带有惩罚性时，正当程序要求个别化保释听证，并以羁押时长与程序保障的平衡作为审查标准。",
+          "refs": [
+            "https://harvardlawreview.org/print/vol-140/at-the-punitive-edge-due-process-right-to-an-immigration-bond-hearing-under-8-u-s-c-%c2%a7-1226c/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "SCOTUSblog 指出美国最高法院紧急申请显著减少，截至2026年末仅剩一项来自特朗普政府的紧急申请，即请求推翻或暂停加州联邦法院维持对在美委内瑞拉国民保护措施的裁决；文章对比2025年4月法院曾同时审议六项重大紧急申请，认为审查节奏明显转变。",
+          "refs": [
+            "https://www.scotusblog.com/2026/12/why-is-the-interim-docket-so-relatively-quiet/"
+          ],
+          "relevance": ""
+        },
+        {
+          "text": "Penn Law Review 一文以1979年圣诞歌曲及其1992年续作为切入点，虚构考察圣诞老人雪橇致人死亡后遗属在侵权法框架下寻求赔偿所面临的责任认定、因果关系、损害赔偿与被告适格等难题，借流行文化叙事讨论传统侵权规则在荒诞事实情境中的适用边界。",
+          "refs": [
+            "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+          ],
+          "relevance": ""
+        }
+      ],
+      "items": [
+        "https://harvardlawreview.org/print/vol-140/at-the-punitive-edge-due-process-right-to-an-immigration-bond-hearing-under-8-u-s-c-%c2%a7-1226c/",
+        "https://www.abajournal.com/news/article/ny-judge-censured-but-avoids-removal-for-unauthorized-private-communications/",
+        "https://www.scotusblog.com/2026/12/why-is-the-interim-docket-so-relatively-quiet/",
+        "https://www.themarshallproject.org/2026/12/23/news-inside-issue-24",
+        "https://pennlawreview.com/2026/12/14/grandma-got-run-over-by-a-reindeer-an-adventure-in-christmas-litigation/"
+      ]
+    },
     {
       "date": "2026-12-24",
       "generatedAt": "2026-12-24T06:32:04.606Z",
